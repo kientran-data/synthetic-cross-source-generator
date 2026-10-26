@@ -1,0 +1,284 @@
+{
+    "items": [
+        {
+            "code": "01",
+            "name": "Kinh",
+            "type": "ethnicity"
+        },
+        {
+            "code": "02",
+            "name": "Tày",
+            "type": "ethnicity"
+        },
+        {
+            "code": "03",
+            "name": "Thái",
+            "type": "ethnicity"
+        },
+        {
+            "code": "04",
+            "name": "Hoa",
+            "type": "ethnicity"
+        },
+        {
+            "code": "05",
+            "name": "Khơ-me",
+            "type": "ethnicity"
+        },
+        {
+            "code": "06",
+            "name": "Mường",
+            "type": "ethnicity"
+        },
+        {
+            "code": "07",
+            "name": "Nùng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "08",
+            "name": "HMông",
+            "type": "ethnicity"
+        },
+        {
+            "code": "09",
+            "name": "Dao",
+            "type": "ethnicity"
+        },
+        {
+            "code": "10",
+            "name": "Gia-rai",
+            "type": "ethnicity"
+        },
+        {
+            "code": "11",
+            "name": "Ngái",
+            "type": "ethnicity"
+        },
+        {
+            "code": "12",
+            "name": "Ê-đê",
+            "type": "ethnicity"
+        },
+        {
+            "code": "13",
+            "name": "Ba na",
+            "type": "ethnicity"
+        },
+        {
+            "code": "14",
+            "name": "Xơ-Đăng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "15",
+            "name": "Sán Chay",
+            "type": "ethnicity"
+        },
+        {
+            "code": "16",
+            "name": "Cơ-ho",
+            "type": "ethnicity"
+        },
+        {
+            "code": "17",
+            "name": "Chăm",
+            "type": "ethnicity"
+        },
+        {
+            "code": "18",
+            "name": "Sán Dìu",
+            "type": "ethnicity"
+        },
+        {
+            "code": "19",
+            "name": "Hrê",
+            "type": "ethnicity"
+        },
+        {
+            "code": "20",
+            "name": "Mnông",
+            "type": "ethnicity"
+        },
+        {
+            "code": "21",
+            "name": "Ra-glai",
+            "type": "ethnicity"
+        },
+        {
+            "code": "22",
+            "name": "Xtiêng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "23",
+            "name": "Bru-Vân Kiều",
+            "type": "ethnicity"
+        },
+        {
+            "code": "24",
+            "name": "Thổ",
+            "type": "ethnicity"
+        },
+        {
+            "code": "25",
+            "name": "Giáy",
+            "type": "ethnicity"
+        },
+        {
+            "code": "26",
+            "name": "Cơ-tu",
+            "type": "ethnicity"
+        },
+        {
+            "code": "27",
+            "name": "Gié Triêng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "28",
+            "name": "Mạ",
+            "type": "ethnicity"
+        },
+        {
+            "code": "29",
+            "name": "Khơ-mú",
+            "type": "ethnicity"
+        },
+        {
+            "code": "30",
+            "name": "Co",
+            "type": "ethnicity"
+        },
+        {
+            "code": "31",
+            "name": "Tà-ôi",
+            "type": "ethnicity"
+        },
+        {
+            "code": "32",
+            "name": "Chơ-ro",
+            "type": "ethnicity"
+        },
+        {
+            "code": "33",
+            "name": "Kháng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "34",
+            "name": "Xinh-mun",
+            "type": "ethnicity"
+        },
+        {
+            "code": "35",
+            "name": "Hà Nhì",
+            "type": "ethnicity"
+        },
+        {
+            "code": "36",
+            "name": "Chu ru",
+            "type": "ethnicity"
+        },
+        {
+            "code": "37",
+            "name": "Lào",
+            "type": "ethnicity"
+        },
+        {
+            "code": "38",
+            "name": "La Chí",
+            "type": "ethnicity"
+        },
+        {
+            "code": "39",
+            "name": "La Ha",
+            "type": "ethnicity"
+        },
+        {
+            "code": "40",
+            "name": "Phù Lá",
+            "type": "ethnicity"
+        },
+        {
+            "code": "41",
+            "name": "La Hủ",
+            "type": "ethnicity"
+        },
+        {
+            "code": "42",
+            "name": "Lự",
+            "type": "ethnicity"
+        },
+        {
+            "code": "43",
+            "name": "Lô Lô",
+            "type": "ethnicity"
+        },
+        {
+            "code": "44",
+            "name": "Chứt",
+            "type": "ethnicity"
+        },
+        {
+            "code": "45",
+            "name": "Mảng",
+            "type": "ethnicity"
+        },
+        {
+            "code": "46",
+            "name": "Pà Thẻn",
+            "type": "ethnicity"
+        },
+        {
+            "code": "47",
+            "name": "Co Lao",
+            "type": "ethnicity"
+        },
+        {
+            "code": "48",
+            "name": "Cống",
+            "type": "ethnicity"
+        },
+        {
+            "code": "49",
+            "name": "Bố Y",
+            "type": "ethnicity"
+        },
+        {
+            "code": "50",
+            "name": "Si La",
+            "type": "ethnicity"
+        },
+        {
+            "code": "51",
+            "name": "Pu Péo",
+            "type": "ethnicity"
+        },
+        {
+            "code": "52",
+            "name": "Brâu",
+            "type": "ethnicity"
+        },
+        {
+            "code": "53",
+            "name": "Ơ Đu",
+            "type": "ethnicity"
+        },
+        {
+            "code": "54",
+            "name": "Rơ măm",
+            "type": "ethnicity"
+        },
+        {
+            "code": "55",
+            "name": "Người nước ngoài",
+            "type": "foreign"
+        },
+        {
+            "code": "56",
+            "name": "Không rõ",
+            "type": "unknown"
+        }
+    ]
+}

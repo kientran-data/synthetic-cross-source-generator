@@ -1,0 +1,21 @@
+﻿camera_id,camera_name,location_code,camera_coordinates,location_address,road_name
+CAM0001,Camera giả lập 0001,LOC_TEST_0001,"21.01,105.03",Vị trí thử nghiệm 0001,Tuyến thử nghiệm 2
+CAM0002,Camera giả lập 0002,LOC_TEST_0002,"21.02,105.06",Vị trí thử nghiệm 0002,Tuyến thử nghiệm 3
+CAM0003,Camera giả lập 0003,LOC_TEST_0003,"21.03,105.09",Vị trí thử nghiệm 0003,Tuyến thử nghiệm 4
+CAM0004,Camera giả lập 0004,LOC_TEST_0004,"21.04,105.12",Vị trí thử nghiệm 0004,Tuyến thử nghiệm 5
+CAM0005,Camera giả lập 0005,LOC_TEST_0005,"21.05,105.15",Vị trí thử nghiệm 0005,Tuyến thử nghiệm 1
+CAM0006,Camera giả lập 0006,LOC_TEST_0006,"21.06,105.18",Vị trí thử nghiệm 0006,Tuyến thử nghiệm 2
+CAM0007,Camera giả lập 0007,LOC_TEST_0007,"21.07,105.21",Vị trí thử nghiệm 0007,Tuyến thử nghiệm 3
+CAM0008,Camera giả lập 0008,LOC_TEST_0008,"21.08,105.24",Vị trí thử nghiệm 0008,Tuyến thử nghiệm 4
+CAM0009,Camera giả lập 0009,LOC_TEST_0009,"21.09,105.27",Vị trí thử nghiệm 0009,Tuyến thử nghiệm 5
+CAM0010,Camera giả lập 0010,LOC_TEST_0010,"21.10,105.30",Vị trí thử nghiệm 0010,Tuyến thử nghiệm 1
+CAM0011,Camera giả lập 0011,LOC_TEST_0011,"21.11,105.33",Vị trí thử nghiệm 0011,Tuyến thử nghiệm 2
+CAM0012,Camera giả lập 0012,LOC_TEST_0012,"21.12,105.36",Vị trí thử nghiệm 0012,Tuyến thử nghiệm 3
+CAM0013,Camera giả lập 0013,LOC_TEST_0013,"21.13,105.39",Vị trí thử nghiệm 0013,Tuyến thử nghiệm 4
+CAM0014,Camera giả lập 0014,LOC_TEST_0014,"21.14,105.42",Vị trí thử nghiệm 0014,Tuyến thử nghiệm 5
+CAM0015,Camera giả lập 0015,LOC_TEST_0015,"21.15,105.45",Vị trí thử nghiệm 0015,Tuyến thử nghiệm 1
+CAM0016,Camera giả lập 0016,LOC_TEST_0016,"21.16,105.48",Vị trí thử nghiệm 0016,Tuyến thử nghiệm 2
+CAM0017,Camera giả lập 0017,LOC_TEST_0017,"21.17,105.51",Vị trí thử nghiệm 0017,Tuyến thử nghiệm 3
+CAM0018,Camera giả lập 0018,LOC_TEST_0018,"21.18,105.54",Vị trí thử nghiệm 0018,Tuyến thử nghiệm 4
+CAM0019,Camera giả lập 0019,LOC_TEST_0019,"21.19,105.57",Vị trí thử nghiệm 0019,Tuyến thử nghiệm 5
+CAM0020,Camera giả lập 0020,LOC_TEST_0020,"21.20,105.60",Vị trí thử nghiệm 0020,Tuyến thử nghiệm 1

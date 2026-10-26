@@ -1,0 +1,1930 @@
+{
+    "vehicle_inventory": [
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 3",
+            "manufacture_year": 2024,
+            "vin_number": "RLCVF3AXXXXXXXX01",
+            "engine_number": "VF3E-0001",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 5 Plus",
+            "manufacture_year": 2023,
+            "vin_number": "RLCVF5AXXXXXXXX02",
+            "engine_number": "VF5E-0002",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 6",
+            "manufacture_year": 2024,
+            "vin_number": "RLCVF6AXXXXXXXX03",
+            "engine_number": "VF6E-0003",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 7",
+            "manufacture_year": 2024,
+            "vin_number": "RLCVF7AXXXXXXXX04",
+            "engine_number": "VF7E-0004",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 8",
+            "manufacture_year": 2023,
+            "vin_number": "RLCVF8AXXXXXXXX05",
+            "engine_number": "VF8E-0005",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF 9",
+            "manufacture_year": 2023,
+            "vin_number": "RLCVF9AXXXXXXXX06",
+            "engine_number": "VF9E-0006",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "VF e34",
+            "manufacture_year": 2022,
+            "vin_number": "RLCVFEAXXXXXXXX07",
+            "engine_number": "VFEE-0007",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "Fadil",
+            "manufacture_year": 2021,
+            "vin_number": "RLCFADAXXXXXXXX08",
+            "engine_number": "FAD-0008",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "Lux A2.0",
+            "manufacture_year": 2020,
+            "vin_number": "RLCLUXAXXXXXXXX09",
+            "engine_number": "LUXA-0009",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "Lux SA2.0",
+            "manufacture_year": 2021,
+            "vin_number": "RLCLUXSXXXXXXXX10",
+            "engine_number": "LUXS-0010",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "VinFast",
+            "model_name": "President",
+            "manufacture_year": 2020,
+            "vin_number": "RLCPREAXXXXXXXX11",
+            "engine_number": "PRE-0011",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Vios",
+            "manufacture_year": 2023,
+            "vin_number": "JT153VIOXXXXXXX12",
+            "engine_number": "2NR-FE-0012",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Corolla Altis",
+            "manufacture_year": 2022,
+            "vin_number": "JT153CORXXXXXXX13",
+            "engine_number": "2ZR-FE-0013",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Camry",
+            "manufacture_year": 2023,
+            "vin_number": "JT153CAMXXXXXXX14",
+            "engine_number": "A25A-FKS-0014",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Wigo",
+            "manufacture_year": 2024,
+            "vin_number": "JT153WIGXXXXXXX15",
+            "engine_number": "3NR-VE-0015",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Yaris Cross",
+            "manufacture_year": 2024,
+            "vin_number": "JT153YCRXXXXXXX16",
+            "engine_number": "2NR-VE-0016",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Corolla Cross",
+            "manufacture_year": 2023,
+            "vin_number": "JT153CCRXXXXXXX17",
+            "engine_number": "2ZR-FXE-0017",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Raize",
+            "manufacture_year": 2022,
+            "vin_number": "JT153RAIXXXXXXX18",
+            "engine_number": "1KR-VET-0018",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Innova Cross",
+            "manufacture_year": 2024,
+            "vin_number": "JT153INNXXXXXXX19",
+            "engine_number": "M20A-FKS-0019",
+            "paint_color": "Bronze"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Fortuner",
+            "manufacture_year": 2023,
+            "vin_number": "JT153FORXXXXXXX20",
+            "engine_number": "2GD-FTV-0020",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Land Cruiser",
+            "manufacture_year": 2022,
+            "vin_number": "JT153LCRXXXXXXX21",
+            "engine_number": "V35A-FTS-0021",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Land Cruiser Prado",
+            "manufacture_year": 2023,
+            "vin_number": "JT153LCPXXXXXXX22",
+            "engine_number": "2TR-FE-0022",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Hilux",
+            "manufacture_year": 2022,
+            "vin_number": "JT153HILXXXXXXX23",
+            "engine_number": "1GD-FTV-0023",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Alphard",
+            "manufacture_year": 2024,
+            "vin_number": "JT153ALPXXXXXXX24",
+            "engine_number": "2GR-FKS-0024",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Veloz Cross",
+            "manufacture_year": 2023,
+            "vin_number": "JT153VELXXXXXXX25",
+            "engine_number": "2NR-VE-0025",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Toyota",
+            "model_name": "Avanza Premio",
+            "manufacture_year": 2023,
+            "vin_number": "JT153AVAXXXXXXX26",
+            "engine_number": "2NR-VE-0026",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Grand i10",
+            "manufacture_year": 2023,
+            "vin_number": "KMHGI10XXXXXXXX27",
+            "engine_number": "G4LA-0027",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Accent",
+            "manufacture_year": 2023,
+            "vin_number": "KMHACCEXXXXXXXX28",
+            "engine_number": "G4LC-0028",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Elantra",
+            "manufacture_year": 2024,
+            "vin_number": "KMHELAXXXXXXXXX29",
+            "engine_number": "G4FM-0029",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Creta",
+            "manufacture_year": 2023,
+            "vin_number": "KMHCREXXXXXXXXX30",
+            "engine_number": "G4FL-0030",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Tucson",
+            "manufacture_year": 2022,
+            "vin_number": "KMHTUCXXXXXXXXX31",
+            "engine_number": "G4NN-0031",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Santa Fe",
+            "manufacture_year": 2024,
+            "vin_number": "KMHSANXXXXXXXXX32",
+            "engine_number": "D4HB-0032",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Stargazer",
+            "manufacture_year": 2023,
+            "vin_number": "KMHSTAXXXXXXXXX33",
+            "engine_number": "G4FL-0033",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Custin",
+            "manufacture_year": 2024,
+            "vin_number": "KMHCUSXXXXXXXXX34",
+            "engine_number": "G4FS-0034",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Palisade",
+            "manufacture_year": 2023,
+            "vin_number": "KMHPALXXXXXXXXX35",
+            "engine_number": "G6DC-0035",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Venue",
+            "manufacture_year": 2024,
+            "vin_number": "KMHVENXXXXXXXXX36",
+            "engine_number": "G3LC-0036",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Hyundai",
+            "model_name": "Ioniq 5",
+            "manufacture_year": 2023,
+            "vin_number": "KMHIONXXXXXXXXX37",
+            "engine_number": "EM17-0037",
+            "paint_color": "Matte Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Morning",
+            "manufacture_year": 2022,
+            "vin_number": "KNAFAMOXXXXXXXX38",
+            "engine_number": "G4LA-0038",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Soluto",
+            "manufacture_year": 2021,
+            "vin_number": "KNAFASOXXXXXXXX39",
+            "engine_number": "G4LC-0039",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "K3",
+            "manufacture_year": 2023,
+            "vin_number": "KNAFAK3XXXXXXXX40",
+            "engine_number": "G4FM-0040",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "K5",
+            "manufacture_year": 2023,
+            "vin_number": "KNAFAK5XXXXXXXX41",
+            "engine_number": "G4NN-0041",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Sonet",
+            "manufacture_year": 2024,
+            "vin_number": "KNAFASNXXXXXXXX42",
+            "engine_number": "G4FL-0042",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Seltos",
+            "manufacture_year": 2023,
+            "vin_number": "KNAFASEXXXXXXXX43",
+            "engine_number": "G4LD-0043",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Sportage",
+            "manufacture_year": 2024,
+            "vin_number": "KNAFASPXXXXXXXX44",
+            "engine_number": "D4HD-0044",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Sorento",
+            "manufacture_year": 2023,
+            "vin_number": "KNAFASRXXXXXXXX45",
+            "engine_number": "D4HE-0045",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Carnival",
+            "manufacture_year": 2024,
+            "vin_number": "KNAFACAXXXXXXXX46",
+            "engine_number": "D4HB-0046",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Kia",
+            "model_name": "Carens",
+            "manufacture_year": 2023,
+            "vin_number": "KNAFACRXXXXXXXX47",
+            "engine_number": "G4FL-0047",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "Mazda2",
+            "manufacture_year": 2022,
+            "vin_number": "JMZMA2XXXXXXXXX48",
+            "engine_number": "P5-0048",
+            "paint_color": "Soul Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "Mazda3",
+            "manufacture_year": 2023,
+            "vin_number": "JMZMA3XXXXXXXXX49",
+            "engine_number": "PE-0049",
+            "paint_color": "Machine Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "Mazda6",
+            "manufacture_year": 2022,
+            "vin_number": "JMZMA6XXXXXXXXX50",
+            "engine_number": "PY-0050",
+            "paint_color": "Snowflake White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "CX-3",
+            "manufacture_year": 2023,
+            "vin_number": "JMZCX3XXXXXXXXX51",
+            "engine_number": "PE-0051",
+            "paint_color": "Soul Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "CX-30",
+            "manufacture_year": 2023,
+            "vin_number": "JMZCX30XXXXXXXX52",
+            "engine_number": "PE-0052",
+            "paint_color": "Polymetal Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "CX-5",
+            "manufacture_year": 2024,
+            "vin_number": "JMZCX5XXXXXXXXX53",
+            "engine_number": "PY-0053",
+            "paint_color": "Soul Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "CX-8",
+            "manufacture_year": 2023,
+            "vin_number": "JMZCX8XXXXXXXXX54",
+            "engine_number": "PY-0054",
+            "paint_color": "Jet Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mazda",
+            "model_name": "BT-50",
+            "manufacture_year": 2022,
+            "vin_number": "JMZBT5XXXXXXXXX55",
+            "engine_number": "4JJ3-0055",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "City",
+            "manufacture_year": 2024,
+            "vin_number": "MRHCIXXXXXXXXXX56",
+            "engine_number": "L15Z-0056",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "Civic",
+            "manufacture_year": 2023,
+            "vin_number": "MRHCIVXXXXXXXXX57",
+            "engine_number": "L15B7-0057",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "Accord",
+            "manufacture_year": 2022,
+            "vin_number": "MRHACCXXXXXXXXX58",
+            "engine_number": "L15BE-0058",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "HR-V",
+            "manufacture_year": 2023,
+            "vin_number": "MRHHRVXXXXXXXXX59",
+            "engine_number": "L15BG-0059",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "BR-V",
+            "manufacture_year": 2024,
+            "vin_number": "MRHBRVXXXXXXXXX60",
+            "engine_number": "L15ZF-0060",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "CR-V",
+            "manufacture_year": 2024,
+            "vin_number": "MRHCRVXXXXXXXXX61",
+            "engine_number": "L15BE-0061",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Honda",
+            "model_name": "Brio",
+            "manufacture_year": 2021,
+            "vin_number": "MRHBRIXXXXXXXXX62",
+            "engine_number": "L12B-0062",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Attrage",
+            "manufacture_year": 2023,
+            "vin_number": "MMBATTXXXXXXXXX63",
+            "engine_number": "3A92-0063",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Xpander",
+            "manufacture_year": 2024,
+            "vin_number": "MMBXPAXXXXXXXXX64",
+            "engine_number": "4A91-0064",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Xpander Cross",
+            "manufacture_year": 2023,
+            "vin_number": "MMBXPCXXXXXXXXX65",
+            "engine_number": "4A91-0065",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Outlander",
+            "manufacture_year": 2022,
+            "vin_number": "MMBOUTXXXXXXXXX66",
+            "engine_number": "4B12-0066",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Pajero Sport",
+            "manufacture_year": 2023,
+            "vin_number": "MMBPAJXXXXXXXXX67",
+            "engine_number": "4N15-0067",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Triton",
+            "manufacture_year": 2024,
+            "vin_number": "MMBTRIXXXXXXXXX68",
+            "engine_number": "4N16-0068",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mitsubishi",
+            "model_name": "Xforce",
+            "manufacture_year": 2024,
+            "vin_number": "MMBXFOXXXXXXXXX69",
+            "engine_number": "4A91-0069",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Ford",
+            "model_name": "Ranger",
+            "manufacture_year": 2024,
+            "vin_number": "1FDRANXXXXXXXXX70",
+            "engine_number": "PUMA-0070",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Ford",
+            "model_name": "Everest",
+            "manufacture_year": 2024,
+            "vin_number": "1FDEVEXXXXXXXXX71",
+            "engine_number": "PANTHER-0071",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Ford",
+            "model_name": "Explorer",
+            "manufacture_year": 2023,
+            "vin_number": "1FDEXPXXXXXXXXX72",
+            "engine_number": "ECOBOOST-0072",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Ford",
+            "model_name": "Territory",
+            "manufacture_year": 2023,
+            "vin_number": "1FDTERXXXXXXXXX73",
+            "engine_number": "ECOBOOST-0073",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Ford",
+            "model_name": "Transit",
+            "manufacture_year": 2024,
+            "vin_number": "1FDTRAXXXXXXXXX74",
+            "engine_number": "DURATORQ-0074",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "XL7",
+            "manufacture_year": 2023,
+            "vin_number": "MHYXL7XXXXXXXXX75",
+            "engine_number": "K15B-0075",
+            "paint_color": "Khaki"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Ertiga",
+            "manufacture_year": 2023,
+            "vin_number": "MHYERTXXXXXXXXX76",
+            "engine_number": "K15B-0076",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Swift",
+            "manufacture_year": 2022,
+            "vin_number": "MHYSWIXXXXXXXXX77",
+            "engine_number": "K12M-0077",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Jimny",
+            "manufacture_year": 2024,
+            "vin_number": "MHYJIMXXXXXXXXX78",
+            "engine_number": "K15B-0078",
+            "paint_color": "Kinetic Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Ciaz",
+            "manufacture_year": 2021,
+            "vin_number": "MHYCIAXXXXXXXXX79",
+            "engine_number": "K14B-0079",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Blind Van",
+            "manufacture_year": 2023,
+            "vin_number": "MHYBLIXXXXXXXXX80",
+            "engine_number": "F10A-0080",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Suzuki",
+            "model_name": "Carry",
+            "manufacture_year": 2024,
+            "vin_number": "MHYCARXXXXXXXXX81",
+            "engine_number": "F10A-0081",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Nissan",
+            "model_name": "Almera",
+            "manufacture_year": 2023,
+            "vin_number": "JN1ALMXXXXXXXXX82",
+            "engine_number": "HRA0-0082",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Nissan",
+            "model_name": "Kicks",
+            "manufacture_year": 2023,
+            "vin_number": "JN1KICXXXXXXXXX83",
+            "engine_number": "HR12DE-0083",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Nissan",
+            "model_name": "Navara",
+            "manufacture_year": 2022,
+            "vin_number": "JN1NAVXXXXXXXXX84",
+            "engine_number": "YS23DDTT-0084",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Isuzu",
+            "model_name": "mu-X",
+            "manufacture_year": 2023,
+            "vin_number": "JAA-MUXXXXXXXXX85",
+            "engine_number": "RZ4E-0085",
+            "paint_color": "Brown"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Isuzu",
+            "model_name": "D-MAX",
+            "manufacture_year": 2023,
+            "vin_number": "JAA-DMAXXXXXXXX86",
+            "engine_number": "RZ4E-0086",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Subaru",
+            "model_name": "Forester",
+            "manufacture_year": 2023,
+            "vin_number": "JF1FORXXXXXXXXX87",
+            "engine_number": "FB20-0087",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Subaru",
+            "model_name": "Outback",
+            "manufacture_year": 2022,
+            "vin_number": "JF1OUTXXXXXXXXX88",
+            "engine_number": "FB25-0088",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Subaru",
+            "model_name": "BRZ",
+            "manufacture_year": 2024,
+            "vin_number": "JF1BRZXXXXXXXXX89",
+            "engine_number": "FA24-0089",
+            "paint_color": "WR Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Subaru",
+            "model_name": "WRX",
+            "manufacture_year": 2023,
+            "vin_number": "JF1WRXXXXXXXXXX90",
+            "engine_number": "FA24-0090",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Peugeot",
+            "model_name": "2008",
+            "manufacture_year": 2023,
+            "vin_number": "VF3200XXXXXXXXX91",
+            "engine_number": "EB2ADTX-0091",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Peugeot",
+            "model_name": "3008",
+            "manufacture_year": 2024,
+            "vin_number": "VF3300XXXXXXXXX92",
+            "engine_number": "EP6FDT-0092",
+            "paint_color": "Emerald"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Peugeot",
+            "model_name": "5008",
+            "manufacture_year": 2023,
+            "vin_number": "VF3500XXXXXXXXX93",
+            "engine_number": "EP6FDT-0093",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Peugeot",
+            "model_name": "408",
+            "manufacture_year": 2024,
+            "vin_number": "VF3408XXXXXXXXX94",
+            "engine_number": "EP6FDT-0094",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "C-Class",
+            "manufacture_year": 2024,
+            "vin_number": "WDDCCCXXXXXXXXX95",
+            "engine_number": "M254-0095",
+            "paint_color": "Polar White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "E-Class",
+            "manufacture_year": 2023,
+            "vin_number": "WDDEECXXXXXXXXX96",
+            "engine_number": "M254-0096",
+            "paint_color": "Obsidian Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "S-Class",
+            "manufacture_year": 2024,
+            "vin_number": "WDDSSCXXXXXXXXX97",
+            "engine_number": "M256-0097",
+            "paint_color": "High-tech Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "GLC",
+            "manufacture_year": 2024,
+            "vin_number": "WDDGLCXXXXXXXXX98",
+            "engine_number": "M254-0098",
+            "paint_color": "Selenite Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "GLE",
+            "manufacture_year": 2023,
+            "vin_number": "WDDGLEXXXXXXXXX99",
+            "engine_number": "M256-0099",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "GLS",
+            "manufacture_year": 2024,
+            "vin_number": "WDDGLSXXXXXXXXX100",
+            "engine_number": "M256-0100",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "G-Class",
+            "manufacture_year": 2023,
+            "vin_number": "WDDGCCXXXXXXXXX101",
+            "engine_number": "M177-0101",
+            "paint_color": "Matte Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "Maybach S-Class",
+            "manufacture_year": 2024,
+            "vin_number": "WDDMYSXXXXXXXXX102",
+            "engine_number": "M176-0102",
+            "paint_color": "Two-Tone"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "Maybach GLS",
+            "manufacture_year": 2024,
+            "vin_number": "WDDMYGXXXXXXXXX103",
+            "engine_number": "M177-0103",
+            "paint_color": "Two-Tone"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "EQS",
+            "manufacture_year": 2023,
+            "vin_number": "WDDEQSXXXXXXXXX104",
+            "engine_number": "EQ-0104",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "Mercedes-Benz",
+            "model_name": "EQB",
+            "manufacture_year": 2023,
+            "vin_number": "WDDEQBXXXXXXXXX105",
+            "engine_number": "EQ-0105",
+            "paint_color": "Rose Gold"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "3 Series",
+            "manufacture_year": 2023,
+            "vin_number": "WBA3SRXXXXXXXXX106",
+            "engine_number": "B48-0106",
+            "paint_color": "Alpine White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "4 Series",
+            "manufacture_year": 2022,
+            "vin_number": "WBA4SRXXXXXXXXX107",
+            "engine_number": "B48-0107",
+            "paint_color": "Black Sapphire"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "5 Series",
+            "manufacture_year": 2024,
+            "vin_number": "WBA5SRXXXXXXXXX108",
+            "engine_number": "B48-0108",
+            "paint_color": "Phytonic Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "7 Series",
+            "manufacture_year": 2024,
+            "vin_number": "WBA7SRXXXXXXXXX109",
+            "engine_number": "B58-0109",
+            "paint_color": "Carbon Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "8 Series",
+            "manufacture_year": 2023,
+            "vin_number": "WBA8SRXXXXXXXXX110",
+            "engine_number": "B58-0110",
+            "paint_color": "Mineral White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X1",
+            "manufacture_year": 2023,
+            "vin_number": "WBAX1SXXXXXXXXX111",
+            "engine_number": "B38-0111",
+            "paint_color": "Utah Orange"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X3",
+            "manufacture_year": 2024,
+            "vin_number": "WBAX3SXXXXXXXXX112",
+            "engine_number": "B48-0112",
+            "paint_color": "Sophisto Grey"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X4",
+            "manufacture_year": 2023,
+            "vin_number": "WBAX4SXXXXXXXXX113",
+            "engine_number": "B48-0113",
+            "paint_color": "Flamenco Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X5",
+            "manufacture_year": 2024,
+            "vin_number": "WBAX5SXXXXXXXXX114",
+            "engine_number": "B58-0114",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X6",
+            "manufacture_year": 2023,
+            "vin_number": "WBAX6SXXXXXXXXX115",
+            "engine_number": "B58-0115",
+            "paint_color": "Riverside Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "X7",
+            "manufacture_year": 2024,
+            "vin_number": "WBAX7SXXXXXXXXX116",
+            "engine_number": "B58-0116",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "Z4",
+            "manufacture_year": 2022,
+            "vin_number": "WBAZ4SXXXXXXXXX117",
+            "engine_number": "B48-0117",
+            "paint_color": "San Francisco Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "i4",
+            "manufacture_year": 2023,
+            "vin_number": "WBAI4SXXXXXXXXX118",
+            "engine_number": "ED-0118",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "i7",
+            "manufacture_year": 2024,
+            "vin_number": "WBAI7SXXXXXXXXX119",
+            "engine_number": "ED-0119",
+            "paint_color": "Two-Tone Silver"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BMW",
+            "model_name": "iX3",
+            "manufacture_year": 2023,
+            "vin_number": "WBAIX3XXXXXXXXX120",
+            "engine_number": "ED-0120",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BYD",
+            "model_name": "Dolphin",
+            "manufacture_year": 2024,
+            "vin_number": "LGEBYDXXXXXXXXX121",
+            "engine_number": "BYD-E-0121",
+            "paint_color": "Pink"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BYD",
+            "model_name": "Atto 3",
+            "manufacture_year": 2024,
+            "vin_number": "LGEBYDXXXXXXXXX122",
+            "engine_number": "BYD-E-0122",
+            "paint_color": "Ski White"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "BYD",
+            "model_name": "Seal",
+            "manufacture_year": 2024,
+            "vin_number": "LGEBYDXXXXXXXXX123",
+            "engine_number": "BYD-E-0123",
+            "paint_color": "Ocean Blue"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "MG",
+            "model_name": "MG5",
+            "manufacture_year": 2023,
+            "vin_number": "LSJMG5XXXXXXXXX124",
+            "engine_number": "15S4C-0124",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "MG",
+            "model_name": "MG ZS",
+            "manufacture_year": 2023,
+            "vin_number": "LSJMZSXXXXXXXXX125",
+            "engine_number": "NSE-0125",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "MG",
+            "model_name": "MG HS",
+            "manufacture_year": 2024,
+            "vin_number": "LSJMHSXXXXXXXXX126",
+            "engine_number": "NLE-0126",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "car",
+            "brand": "MG",
+            "model_name": "MG RX5",
+            "manufacture_year": 2023,
+            "vin_number": "LSJMRXXXXXXXXXX127",
+            "engine_number": "15E4E-0127",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Wave Alpha",
+            "manufacture_year": 2024,
+            "vin_number": "RLHWAXXXXXXXXXX128",
+            "engine_number": "JA39E-0128",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Wave RSX",
+            "manufacture_year": 2023,
+            "vin_number": "RLHWRXXXXXXXXXX129",
+            "engine_number": "JA42E-0129",
+            "paint_color": "Red Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Blade",
+            "manufacture_year": 2022,
+            "vin_number": "RLHBLXXXXXXXXXX130",
+            "engine_number": "JA38E-0130",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Future",
+            "manufacture_year": 2024,
+            "vin_number": "RLHFUXXXXXXXXXX131",
+            "engine_number": "JC79E-0131",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Vision",
+            "manufacture_year": 2024,
+            "vin_number": "RLHVIXXXXXXXXXX132",
+            "engine_number": "JF66E-0132",
+            "paint_color": "Matte Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Lead",
+            "manufacture_year": 2023,
+            "vin_number": "RLHLEXXXXXXXXXX133",
+            "engine_number": "JF45E-0133",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Air Blade",
+            "manufacture_year": 2024,
+            "vin_number": "RLHABXXXXXXXXXX134",
+            "engine_number": "KF35E-0134",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "SH Mode",
+            "manufacture_year": 2023,
+            "vin_number": "RLHSMXXXXXXXXXX135",
+            "engine_number": "JF51E-0135",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "SH 125i/160i",
+            "manufacture_year": 2024,
+            "vin_number": "RLHSHXXXXXXXXXX136",
+            "engine_number": "KF53E-0136",
+            "paint_color": "Matte Grey"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "SH350i",
+            "manufacture_year": 2023,
+            "vin_number": "RLHS3XXXXXXXXXX137",
+            "engine_number": "NF12E-0137",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Winner X",
+            "manufacture_year": 2024,
+            "vin_number": "RLHWEXXXXXXXXXX138",
+            "engine_number": "KC38E-0138",
+            "paint_color": "Tricolor"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "CBR150R",
+            "manufacture_year": 2022,
+            "vin_number": "RLHCBXXXXXXXXXX139",
+            "engine_number": "KC91E-0139",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "CBR250RR",
+            "manufacture_year": 2023,
+            "vin_number": "RLHC2XXXXXXXXXX140",
+            "engine_number": "MC51E-0140",
+            "paint_color": "Matte Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Rebel 300/500",
+            "manufacture_year": 2023,
+            "vin_number": "RLHREXXXXXXXXXX141",
+            "engine_number": "NC56E-0141",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Honda",
+            "model_name": "Super Cub C125",
+            "manufacture_year": 2024,
+            "vin_number": "RLHSCXXXXXXXXXX142",
+            "engine_number": "JA48E-0142",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Sirius",
+            "manufacture_year": 2023,
+            "vin_number": "RLYSIXXXXXXXXXX143",
+            "engine_number": "E31CE-0143",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Sirius FI",
+            "manufacture_year": 2024,
+            "vin_number": "RLYSFXXXXXXXXXX144",
+            "engine_number": "E32CE-0144",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Jupiter",
+            "manufacture_year": 2022,
+            "vin_number": "RLYJUXXXXXXXXXX145",
+            "engine_number": "E33CE-0145",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Jupiter Finn",
+            "manufacture_year": 2023,
+            "vin_number": "RLYJFXXXXXXXXXX146",
+            "engine_number": "E34CE-0146",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Exciter 150",
+            "manufacture_year": 2021,
+            "vin_number": "RLYEXXXXXXXXXXX147",
+            "engine_number": "G3D5E-0147",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Exciter 155 VVA",
+            "manufacture_year": 2024,
+            "vin_number": "RLYE5XXXXXXXXXX148",
+            "engine_number": "G3J4E-0148",
+            "paint_color": "Monster Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Janus",
+            "manufacture_year": 2023,
+            "vin_number": "RLYJAXXXXXXXXXX149",
+            "engine_number": "E31TE-0149",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Grande",
+            "manufacture_year": 2024,
+            "vin_number": "RLYGRXXXXXXXXXX150",
+            "engine_number": "E32TE-0150",
+            "paint_color": "Cyan"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "Latte",
+            "manufacture_year": 2022,
+            "vin_number": "RLYLAXXXXXXXXXX151",
+            "engine_number": "E33TE-0151",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "FreeGo",
+            "manufacture_year": 2023,
+            "vin_number": "RLYFRXXXXXXXXXX152",
+            "engine_number": "E34TE-0152",
+            "paint_color": "Matte Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "NVX",
+            "manufacture_year": 2024,
+            "vin_number": "RLYNVXXXXXXXXXX153",
+            "engine_number": "G3G1E-0153",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "PG-1",
+            "manufacture_year": 2024,
+            "vin_number": "RLYPGXXXXXXXXXX154",
+            "engine_number": "E35CE-0154",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "MT-15",
+            "manufacture_year": 2023,
+            "vin_number": "RLYMTXXXXXXXXXX155",
+            "engine_number": "G3H2E-0155",
+            "paint_color": "Ice Fluo"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "R15",
+            "manufacture_year": 2024,
+            "vin_number": "RLYR1XXXXXXXXXX156",
+            "engine_number": "G3H3E-0156",
+            "paint_color": "Racing Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yamaha",
+            "model_name": "XSR155",
+            "manufacture_year": 2023,
+            "vin_number": "RLYXSXXXXXXXXXX157",
+            "engine_number": "G3H4E-0157",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Piaggio",
+            "model_name": "Liberty",
+            "manufacture_year": 2023,
+            "vin_number": "ZAPLIXXXXXXXXXX158",
+            "engine_number": "M681M-0158",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Piaggio",
+            "model_name": "Medley",
+            "manufacture_year": 2024,
+            "vin_number": "ZAPMEXXXXXXXXXX159",
+            "engine_number": "M682M-0159",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Piaggio",
+            "model_name": "Zip",
+            "manufacture_year": 2021,
+            "vin_number": "ZAPZIXXXXXXXXXX160",
+            "engine_number": "M683M-0160",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Vespa",
+            "model_name": "Primavera",
+            "manufacture_year": 2024,
+            "vin_number": "ZAPPRXXXXXXXXXX161",
+            "engine_number": "M811M-0161",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Vespa",
+            "model_name": "Sprint",
+            "manufacture_year": 2024,
+            "vin_number": "ZAPSPXXXXXXXXXX162",
+            "engine_number": "M812M-0162",
+            "paint_color": "Matte Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Vespa",
+            "model_name": "GTS",
+            "manufacture_year": 2023,
+            "vin_number": "ZAPGTXXXXXXXXXX163",
+            "engine_number": "M813M-0163",
+            "paint_color": "Silver"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Vespa",
+            "model_name": "Sei Giorni",
+            "manufacture_year": 2022,
+            "vin_number": "ZAPSGXXXXXXXXXX164",
+            "engine_number": "M814M-0164",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Vespa",
+            "model_name": "946",
+            "manufacture_year": 2023,
+            "vin_number": "ZAP94XXXXXXXXXX165",
+            "engine_number": "M815M-0165",
+            "paint_color": "Bunny Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Suzuki",
+            "model_name": "Raider R150",
+            "manufacture_year": 2024,
+            "vin_number": "RLSRAXXXXXXXXXX166",
+            "engine_number": "F433-0166",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Suzuki",
+            "model_name": "Satria F150",
+            "manufacture_year": 2023,
+            "vin_number": "RLSSAXXXXXXXXXX167",
+            "engine_number": "F434-0167",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Suzuki",
+            "model_name": "Burgman Street",
+            "manufacture_year": 2022,
+            "vin_number": "RLSBUXXXXXXXXXX168",
+            "engine_number": "AF11-0168",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Suzuki",
+            "model_name": "V-Strom 250SX",
+            "manufacture_year": 2024,
+            "vin_number": "RLSVSXXXXXXXXXX169",
+            "engine_number": "J521-0169",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Suzuki",
+            "model_name": "Gixxer 250",
+            "manufacture_year": 2023,
+            "vin_number": "RLSGIXXXXXXXXXX170",
+            "engine_number": "J522-0170",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Elegant",
+            "manufacture_year": 2023,
+            "vin_number": "RLMELXXXXXXXXXX171",
+            "engine_number": "SY1E-0171",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Angela",
+            "manufacture_year": 2022,
+            "vin_number": "RLMANXXXXXXXXXX172",
+            "engine_number": "SY2E-0172",
+            "paint_color": "Pink"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Galaxy",
+            "manufacture_year": 2024,
+            "vin_number": "RLMGAXXXXXXXXXX173",
+            "engine_number": "SY3E-0173",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Star SR",
+            "manufacture_year": 2023,
+            "vin_number": "RLMSTXXXXXXXXXX174",
+            "engine_number": "SY4E-0174",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Attila",
+            "manufacture_year": 2021,
+            "vin_number": "RLMATXXXXXXXXXX175",
+            "engine_number": "SY5E-0175",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Shark",
+            "manufacture_year": 2020,
+            "vin_number": "RLMSHXXXXXXXXXX176",
+            "engine_number": "SY6E-0176",
+            "paint_color": "Brown"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "SYM",
+            "model_name": "Passing",
+            "manufacture_year": 2022,
+            "vin_number": "RLMPAXXXXXXXXXX177",
+            "engine_number": "SY7E-0177",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Ludo",
+            "manufacture_year": 2021,
+            "vin_number": "RLVLUXXXXXXXXXX178",
+            "engine_number": "VFL-0178",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Impes",
+            "manufacture_year": 2021,
+            "vin_number": "RLVIMXXXXXXXXXX179",
+            "engine_number": "VFI-0179",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Evo200",
+            "manufacture_year": 2024,
+            "vin_number": "RLVE2XXXXXXXXXX180",
+            "engine_number": "VFE2-0180",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Evo200 Lite",
+            "manufacture_year": 2024,
+            "vin_number": "RLVELXXXXXXXXXX181",
+            "engine_number": "VFEL-0181",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Feliz S",
+            "manufacture_year": 2023,
+            "vin_number": "RLVFSXXXXXXXXXX182",
+            "engine_number": "VFFS-0182",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Klara S",
+            "manufacture_year": 2023,
+            "vin_number": "RLVKSXXXXXXXXXX183",
+            "engine_number": "VFKS-0183",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Vento S",
+            "manufacture_year": 2024,
+            "vin_number": "RLVVSXXXXXXXXXX184",
+            "engine_number": "VFVS-0184",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "VinFast",
+            "model_name": "Theon S",
+            "manufacture_year": 2024,
+            "vin_number": "RLVTSXXXXXXXXXX185",
+            "engine_number": "VFTS-0185",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Dat Bike",
+            "model_name": "Weaver",
+            "manufacture_year": 2021,
+            "vin_number": "RLDWEXXXXXXXXXX186",
+            "engine_number": "DBW-0186",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Dat Bike",
+            "model_name": "Weaver 200",
+            "manufacture_year": 2022,
+            "vin_number": "RLDW2XXXXXXXXXX187",
+            "engine_number": "DBW2-0187",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Dat Bike",
+            "model_name": "Weaver++",
+            "manufacture_year": 2023,
+            "vin_number": "RLDWPXXXXXXXXXX188",
+            "engine_number": "DBWP-0188",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Dat Bike",
+            "model_name": "Quantum",
+            "manufacture_year": 2024,
+            "vin_number": "RLDQUXXXXXXXXXX189",
+            "engine_number": "DBQ-0189",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "Odora",
+            "manufacture_year": 2023,
+            "vin_number": "RLYODXXXXXXXXXX190",
+            "engine_number": "YD1E-0190",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "M6i",
+            "manufacture_year": 2022,
+            "vin_number": "RLYM6XXXXXXXXXX191",
+            "engine_number": "YD2E-0191",
+            "paint_color": "Pink"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "BuyE",
+            "manufacture_year": 2023,
+            "vin_number": "RLYBUXXXXXXXXXX192",
+            "engine_number": "YD3E-0192",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "X5",
+            "manufacture_year": 2024,
+            "vin_number": "RLYX5XXXXXXXXXX193",
+            "engine_number": "YD4E-0193",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "Ulike",
+            "manufacture_year": 2021,
+            "vin_number": "RLYULXXXXXXXXXX194",
+            "engine_number": "YD5E-0194",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "Xbull",
+            "manufacture_year": 2024,
+            "vin_number": "RLYXBXXXXXXXXXX195",
+            "engine_number": "YD6E-0195",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "iGo",
+            "manufacture_year": 2022,
+            "vin_number": "RLYIGXXXXXXXXXX196",
+            "engine_number": "YD7E-0196",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "i5",
+            "manufacture_year": 2023,
+            "vin_number": "RLYI5XXXXXXXXXX197",
+            "engine_number": "YD8E-0197",
+            "paint_color": "Blue"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Yadea",
+            "model_name": "Orla",
+            "manufacture_year": 2024,
+            "vin_number": "RLYORXXXXXXXXXX198",
+            "engine_number": "YD9E-0198",
+            "paint_color": "Cream"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Ninja 400",
+            "manufacture_year": 2023,
+            "vin_number": "JKAN4XXXXXXXXXX199",
+            "engine_number": "EX400G-0199",
+            "paint_color": "KRT Edition"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Ninja 650",
+            "manufacture_year": 2024,
+            "vin_number": "JKAN6XXXXXXXXXX200",
+            "engine_number": "ER650K-0200",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Ninja ZX-10R",
+            "manufacture_year": 2023,
+            "vin_number": "JKAZXXXXXXXXXXX201",
+            "engine_number": "ZX1002-0201",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Z400",
+            "manufacture_year": 2022,
+            "vin_number": "JKAZ4XXXXXXXXXX202",
+            "engine_number": "ER400D-0202",
+            "paint_color": "Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Z650",
+            "manufacture_year": 2024,
+            "vin_number": "JKAZ6XXXXXXXXXX203",
+            "engine_number": "ER650H-0203",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Z900",
+            "manufacture_year": 2023,
+            "vin_number": "JKAZ9XXXXXXXXXX204",
+            "engine_number": "ZR900B-0204",
+            "paint_color": "Grey"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Z1000",
+            "manufacture_year": 2021,
+            "vin_number": "JKAZ1XXXXXXXXXX205",
+            "engine_number": "ZR1000H-0205",
+            "paint_color": "Black Green"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Vulcan S",
+            "manufacture_year": 2024,
+            "vin_number": "JKAVUXXXXXXXXXX206",
+            "engine_number": "EN650D-0206",
+            "paint_color": "Matte Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Kawasaki",
+            "model_name": "Versys",
+            "manufacture_year": 2023,
+            "vin_number": "JKAVEXXXXXXXXXX207",
+            "engine_number": "KLE650F-0207",
+            "paint_color": "Orange"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Scrambler",
+            "manufacture_year": 2023,
+            "vin_number": "ZDMSXXXXXXXXXXX208",
+            "engine_number": "DUB-0208",
+            "paint_color": "Yellow"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Monster",
+            "manufacture_year": 2024,
+            "vin_number": "ZDMMXXXXXXXXXXX209",
+            "engine_number": "DUB-0209",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Hypermotard",
+            "manufacture_year": 2024,
+            "vin_number": "ZDMHXXXXXXXXXXX210",
+            "engine_number": "DUB-0210",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Multistrada",
+            "manufacture_year": 2023,
+            "vin_number": "ZDMMUXXXXXXXXXX211",
+            "engine_number": "DUB-0211",
+            "paint_color": "White"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Panigale",
+            "manufacture_year": 2024,
+            "vin_number": "ZDMPAXXXXXXXXXX212",
+            "engine_number": "DUB-0212",
+            "paint_color": "Red"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Streetfighter",
+            "manufacture_year": 2023,
+            "vin_number": "ZDMSTXXXXXXXXXX213",
+            "engine_number": "DUB-0213",
+            "paint_color": "Black"
+        },
+        {
+            "vehicle_type": "motorcycle",
+            "brand": "Ducati",
+            "model_name": "Diavel",
+            "manufacture_year": 2024,
+            "vin_number": "ZDMDXXXXXXXXXXX214",
+            "engine_number": "DUB-0214",
+            "paint_color": "Matte Black"
+        }
+    ]
+}
