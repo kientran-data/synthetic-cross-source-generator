@@ -1,0 +1,65 @@
+{
+  "country_code": "+84",
+  "national_prefix": "0",
+  "mobile_phone_length": 10,
+  "standards": {
+    "domestic_format": "0[prefix:2][subscriber:7] (tổng 10 số, đồng nhất từ năm 2018)",
+    "itu_t_e164_format": "+84[prefix:2][subscriber:7] (bỏ số 0 đầu, thay bằng +84)",
+    "international_display_format": "+84 [prefix:2] [subscriber_part1:3] [subscriber_part2:4]",
+    "common_invalid_format": "+84 0... (giữ nguyên số 0 đầu sau mã quốc gia khiến tổng đài không định tuyến được)",
+    "fixed_line_format": "0 + Mã vùng + Số máy cố định (quốc tế: +84 + Mã vùng bỏ 0 + Số máy cố định)",
+    "sim_verification_syntax": "TTTB gửi 1414 hoặc tra cứu VNeID (Ví giấy tờ -> Số điện thoại/Thuê bao di động)"
+  },
+  "operators": [
+    {
+      "operator_name": "Viettel",
+      "operator_code": "VTL",
+      "market_share_weight": 0.45,
+      "prefixes": [
+        "032", "033", "034", "035", "036", "037", "038", "039",
+        "086", "096", "097", "098"
+      ]
+    },
+    {
+      "operator_name": "VinaPhone",
+      "operator_code": "VNP",
+      "market_share_weight": 0.30,
+      "prefixes": [
+        "081", "082", "083", "084", "085", "088", "091", "094"
+      ]
+    },
+    {
+      "operator_name": "MobiFone",
+      "operator_code": "VMS",
+      "market_share_weight": 0.20,
+      "prefixes": [
+        "070", "076", "077", "078", "079", "089", "090", "093"
+      ]
+    },
+    {
+      "operator_name": "Vietnamobile",
+      "operator_code": "VNM",
+      "market_share_weight": 0.03,
+      "prefixes": [
+        "052", "056", "058", "092"
+      ]
+    },
+    {
+      "operator_name": "Gmobile",
+      "operator_code": "GMB",
+      "market_share_weight": 0.01,
+      "prefixes": [
+        "059", "099"
+      ]
+    },
+    {
+      "operator_name": "MVNO",
+      "operator_code": "MVNO",
+      "market_share_weight": 0.01,
+      "prefixes": [
+        "087", "055"
+      ],
+      "note": "Mạng ảo di động (087 Wintel, 055 Reddi/FPT...)"
+    }
+  ]
+}

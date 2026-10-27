@@ -3,282 +3,326 @@
         {
             "code": "01",
             "name": "Kinh",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "85.32%"
         },
         {
             "code": "02",
             "name": "Tày",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.92%"
         },
         {
             "code": "03",
             "name": "Thái",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.89%"
         },
         {
             "code": "04",
             "name": "Hoa",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.78%"
         },
         {
             "code": "05",
             "name": "Khơ-me",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.37%"
         },
         {
             "code": "06",
             "name": "Mường",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.51%"
         },
         {
             "code": "07",
             "name": "Nùng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.13%"
         },
         {
             "code": "08",
             "name": "HMông",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "1.45%"
         },
         {
             "code": "09",
             "name": "Dao",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.93%"
         },
         {
             "code": "10",
             "name": "Gia-rai",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.53%"
         },
         {
             "code": "11",
             "name": "Ngái",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "12",
             "name": "Ê-đê",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.41%"
         },
         {
             "code": "13",
             "name": "Ba na",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.3%"
         },
         {
             "code": "14",
             "name": "Xơ-Đăng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.22%"
         },
         {
             "code": "15",
             "name": "Sán Chay",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.21%"
         },
         {
             "code": "16",
             "name": "Cơ-ho",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.21%"
         },
         {
             "code": "17",
             "name": "Chăm",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.19%"
         },
         {
             "code": "18",
             "name": "Sán Dìu",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.19%"
         },
         {
             "code": "19",
             "name": "Hrê",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.16%"
         },
         {
             "code": "20",
             "name": "Mnông",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.13%"
         },
         {
             "code": "21",
             "name": "Ra-glai",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.15%"
         },
         {
             "code": "22",
             "name": "Xtiêng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.1%"
         },
         {
             "code": "23",
             "name": "Bru-Vân Kiều",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.1%"
         },
         {
             "code": "24",
             "name": "Thổ",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.1%"
         },
         {
             "code": "25",
             "name": "Giáy",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.07%"
         },
         {
             "code": "26",
             "name": "Cơ-tu",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.08%"
         },
         {
             "code": "27",
             "name": "Gié Triêng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.07%"
         },
         {
             "code": "28",
             "name": "Mạ",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.05%"
         },
         {
             "code": "29",
             "name": "Khơ-mú",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.09%"
         },
         {
             "code": "30",
             "name": "Co",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.04%"
         },
         {
             "code": "31",
             "name": "Tà-ôi",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.05%"
         },
         {
             "code": "32",
             "name": "Chơ-ro",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.03%"
         },
         {
             "code": "33",
             "name": "Kháng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.02%"
         },
         {
             "code": "34",
             "name": "Xinh-mun",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.03%"
         },
         {
             "code": "35",
             "name": "Hà Nhì",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.03%"
         },
         {
             "code": "36",
             "name": "Chu ru",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.02%"
         },
         {
             "code": "37",
             "name": "Lào",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.02%"
         },
         {
             "code": "38",
             "name": "La Chí",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.02%"
         },
         {
             "code": "39",
             "name": "La Ha",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "40",
             "name": "Phù Lá",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "41",
             "name": "La Hủ",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "42",
             "name": "Lự",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "43",
             "name": "Lô Lô",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "44",
             "name": "Chứt",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "45",
             "name": "Mảng",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "46",
             "name": "Pà Thẻn",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "0.01%"
         },
         {
             "code": "47",
             "name": "Co Lao",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "48",
             "name": "Cống",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "49",
             "name": "Bố Y",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "50",
             "name": "Si La",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "51",
             "name": "Pu Péo",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "52",
             "name": "Brâu",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "53",
             "name": "Ơ Đu",
-            "type": "ethnicity"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         },
         {
             "code": "54",
             "name": "Rơ măm",
-            "type": "ethnicity"
-        },
-        {
-            "code": "55",
-            "name": "Người nước ngoài",
-            "type": "foreign"
-        },
-        {
-            "code": "56",
-            "name": "Không rõ",
-            "type": "unknown"
+            "type": "ethnicity",
+            "percentage": "<0.005%"
         }
     ]
 }

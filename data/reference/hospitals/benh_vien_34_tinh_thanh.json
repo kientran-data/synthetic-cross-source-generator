@@ -1,0 +1,1886 @@
+{
+  "tieu_de": "Danh sách bệnh viện có khả năng tiếp nhận khám chữa bệnh BHYT theo 34 tỉnh/thành Việt Nam",
+  "ngay_tao": "2026-10-27",
+  "canh_bao": "KHÔNG PHẢI DANH MỤC CHÍNH THỨC ĐÃ XÁC MINH HỢP ĐỒNG BHYT NĂM 2026. Những mục chua_xac_minh chỉ là ứng viên, chap_nhan_bhyt=null (không kết luận). Các mục có nguồn cũ cũng cần kiểm tra lại.",
+  "tieu_chi_loc": "Chỉ giữ bệnh viện trong file gốc: bệnh viện công lập/khác (ứng viên), cùng bệnh viện tư nhân có tài liệu BHYT được tìm thấy. Loại một trung tâm không phải bệnh viện và bệnh viện tư nhân chưa tìm được bằng chứng trong phạm vi tra cứu.",
+  "cach_kiem_tra_chinh_thuc": "https://baohiemxahoi.gov.vn/tracuu/pages/cskcb-ky-hop-dong-kham-chua-benh-bhyt.aspx",
+  "tong_so_co_so_nguon": 222,
+  "tong_so_benh_vien_duoc_loc": 120,
+  "so_tinh_thanh": 34,
+  "so_co_so_co_nguon_bhyt": 12,
+  "so_co_so_co_nguon_2026": 22,
+  "so_co_so_chua_xac_minh": 108,
+  "so_co_so_loai": 102,
+  "tinh_thanh": [
+    {
+      "ten": "Thành phố Hà Nội",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "pho-ha-noi-benh-vien-bach-mai",
+          "ten_benh_vien": "Bệnh viện Bạch Mai",
+          "ten_day_du_trong_nguon": "Bệnh viện Bạch Mai - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 78 Đường Giải Phóng, Phường Kim Liên, Thành phố Hà Nội",
+          "dien_thoai": "1900 888 866",
+          "chuyen_khoa": "Đa khoa hoàn chỉnh tuyến cuối, Tim mạch, Hồi sức tích cực, Thần kinh, Tiêu hóa, Thận - Tiết niệu, Nội tiết, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-ha-noi-benh-vien-huu-nghi-viet-duc",
+          "ten_benh_vien": "Bệnh viện Hữu nghị Việt Đức",
+          "ten_day_du_trong_nguon": "Bệnh viện Hữu nghị Việt Đức - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 40 Tràng Thi, Phường Hoàn Kiếm, Thành phố Hà Nội",
+          "dien_thoai": "1900 1902",
+          "chuyen_khoa": "Ngoại khoa đầu ngành, Phẫu thuật thần kinh, Chấn thương chỉnh hình, Phẫu thuật tim mạch - lồng ngực, Ghép tạng, Tiêu hóa - gan mật",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-ha-noi-benh-vien-da-khoa-xanh-pon",
+          "ten_benh_vien": "Bệnh viện Đa khoa Xanh Pôn",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Xanh Pôn - Tuyến tỉnh/thành phố",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 12 Chu Văn An, quận Ba Đình, Thành phố Hà Nội",
+          "dien_thoai": "024 3823 3075",
+          "chuyen_khoa": "Đa khoa hạng I tuyến thành phố, Ngoại khoa, Nhi, Chấn thương chỉnh hình, Phẫu thuật tạo hình, Phẫu thuật thần kinh, Kỹ thuật cao tiêu hóa",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Thành phố Huế",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "pho-hue-benh-vien-trung-uong-hue",
+          "ten_benh_vien": "Bệnh viện Trung ương Huế",
+          "ten_day_du_trong_nguon": "Bệnh viện Trung ương Huế - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "16 Lê Lợi, phường Vĩnh Ninh, Thành phố Huế (Cơ sở 1)",
+          "dien_thoai": "0234 3822 325",
+          "chuyen_khoa": "Tim mạch, Ung bướu, Huyết học - Truyền máu, Nhi khoa, Chấn thương chỉnh hình - Phẫu thuật tạo hình, Ngoại tổng quát, Hồi sức cấp cứu, Ghép tạng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-hue-benh-vien-trung-uong-hue-co-so-2",
+          "ten_benh_vien": "Bệnh viện Trung ương Huế - Cơ sở 2",
+          "ten_day_du_trong_nguon": "Bệnh viện Trung ương Huế - Cơ sở 2 - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Quốc lộ 1A, TDP Thượng An 2, phường Phong An, thị xã Phong Điền (cũ), Thành phố Huế",
+          "dien_thoai": "0234 3824 162",
+          "chuyen_khoa": "Đa khoa hoàn chỉnh, Sản phụ khoa, Nhi khoa, Ngoại khoa, Nội khoa, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thoibaotaichinhvietnam.vn/benh-vien-tuyen-trung-uong-va-tuyen-tinh-nao-chi-tra-50-bao-hiem-y-te-kham-trai-tuyen-200014.html",
+              "nam": 2026,
+              "mo_ta": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "pho-hue-benh-vien-truong-dai-hoc-y-duoc-hue",
+          "ten_benh_vien": "Bệnh viện Trường Đại học Y Dược Huế",
+          "ten_day_du_trong_nguon": "Bệnh viện Trường Đại học Y Dược Huế - Tuyến tỉnh/Trực thuộc Đại học Huế",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "41 & 51 Nguyễn Huệ, phường Thuận Hòa, Thành phố Huế",
+          "dien_thoai": "0234 3837 777",
+          "chuyen_khoa": "Đa khoa, Nội tổng quát, Ngoại khoa, Sản phụ khoa, Nhi khoa, Chẩn đoán hình ảnh, Khám và điều trị theo yêu cầu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-hue-benh-vien-da-khoa-tinh-thua-thien-hue",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Thừa Thiên Huế",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Thừa Thiên Huế - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Phường Phú Mỹ, huyện Phú Vang (cũ), Thành phố Huế",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa, Nội khoa, Ngoại khoa, Sản, Nhi, Hồi sức cấp cứu (quy mô 500 giường, 35 khoa/đơn vị)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-hue-benh-vien-y-hoc-co-truyen-thua-thien-hue",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Thừa Thiên Huế",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Thừa Thiên Huế - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "322 Nguyễn Trãi, phường Tây Lộc, Thành phố Huế",
+          "dien_thoai": "0234 3523 969",
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, Châm cứu, Dưỡng sinh, Kết hợp Đông - Tây y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Thành phố Hải Phòng",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Hải Phòng + Hải Dương.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "pho-hai-phong-benh-vien-huu-nghi-viet-tiep",
+          "ten_benh_vien": "Bệnh viện Hữu nghị Việt Tiệp",
+          "ten_day_du_trong_nguon": "Bệnh viện Hữu nghị Việt Tiệp - Tuyến tỉnh/thành (hạng đặc biệt - tuyến cuối khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Cơ sở 1: Số 1 phố Nhà Thương, phường Lê Chân, thành phố Hải Phòng. Cơ sở 2: Tổ dân phố Cái Tắt, phường An Hải, thành phố Hải Phòng",
+          "dien_thoai": "1900 23 23 61",
+          "chuyen_khoa": "Đa khoa hạng đặc biệt, Tim mạch, Ngoại - Chấn thương chỉnh hình, Ung bướu, Hồi sức cấp cứu, Ghép tạng, Ngoại thần kinh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-hai-phong-benh-vien-da-khoa-tinh-hai-duong",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hải Dương",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hải Dương - Tuyến tỉnh (Bệnh viện đa khoa của tỉnh Hải Dương cũ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "225 Nguyễn Lương Bằng, phường Thanh Bình, thành phố Hải Dương (nay thuộc thành phố Hải Phòng)",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa, Tim mạch, Ngoại tiết niệu, Chấn thương chỉnh hình, Ung thư, Huyết học - Truyền máu, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Thành phố Đà Nẵng",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Đà Nẵng + Quảng Nam.",
+      "so_benh_vien": 8,
+      "benh_vien": [
+        {
+          "id": "pho-da-nang-benh-vien-da-nang",
+          "ten_benh_vien": "Bệnh viện Đà Nẵng",
+          "ten_day_du_trong_nguon": "Bệnh viện Đà Nẵng - Tuyến tỉnh (Hạng I, quy mô ~1.250 giường)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "124 Hải Phòng, phường Thạch Thang, quận Hải Châu, thành phố Đà Nẵng",
+          "dien_thoai": "0236.3821118",
+          "chuyen_khoa": "Đa khoa hạng I, Tim mạch, Ngoại thần kinh, Hồi sức cấp cứu, Ung bướu, Ngoại tổng hợp, Nội tổng hợp",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-da-nang-benh-vien-c-da-nang",
+          "ten_benh_vien": "Bệnh viện C Đà Nẵng",
+          "ten_day_du_trong_nguon": "Bệnh viện C Đà Nẵng - Trung ương (trực thuộc Bộ Y tế)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "122 Hải Phòng, phường Thạch Thang, quận Hải Châu, thành phố Đà Nẵng",
+          "dien_thoai": "0236.3821480",
+          "chuyen_khoa": "Đa khoa, Tim mạch, Ung bướu, Nội tiết, Ngoại khoa, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-da-nang-benh-vien-199-bo-cong-an",
+          "ten_benh_vien": "Bệnh viện 199 - Bộ Công an",
+          "ten_day_du_trong_nguon": "Bệnh viện 199 - Bộ Công an - Trung ương (trực thuộc Bộ Công an)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "216 Nguyễn Công Trứ, quận Sơn Trà, thành phố Đà Nẵng",
+          "dien_thoai": "1900 3367",
+          "chuyen_khoa": "Đa khoa, Ngoại khoa, Nội khoa, Y học cổ truyền - Phục hồi chức năng, Khám sức khỏe, Y học du lịch",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-da-nang-benh-vien-da-khoa-tinh-quang-nam",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Quảng Nam",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Quảng Nam - Tuyến tỉnh (khu vực Quảng Nam cũ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "01 Nguyễn Du, thành phố Tam Kỳ (khu vực Quảng Nam cũ), thành phố Đà Nẵng",
+          "dien_thoai": "0235.3851429",
+          "chuyen_khoa": "Đa khoa, Ngoại khoa, Nội khoa, Sản, Nhi, Hồi sức cấp cứu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-da-nang-benh-vien-da-khoa-trung-uong-quang-nam",
+          "ten_benh_vien": "Bệnh viện Đa khoa Trung ương Quảng Nam",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Trung ương Quảng Nam - Trung ương (trực thuộc Bộ Y tế)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thôn Nam Sơn, xã Tam Hiệp, huyện Núi Thành (khu vực Quảng Nam cũ), thành phố Đà Nẵng",
+          "dien_thoai": "0235.3474688",
+          "chuyen_khoa": "Đa khoa, Ngoại tổng hợp, Tim mạch can thiệp, Hồi sức cấp cứu, Sản, Nhi, Ung bướu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thoibaotaichinhvietnam.vn/benh-vien-tuyen-trung-uong-va-tuyen-tinh-nao-chi-tra-50-bao-hiem-y-te-kham-trai-tuyen-200014.html",
+              "nam": 2026,
+              "mo_ta": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "pho-da-nang-benh-vien-da-khoa-khu-vuc-quang-nam",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Quảng Nam",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Quảng Nam - Tuyến tỉnh/khu vực (khu vực Quảng Nam cũ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Khu vực Quảng Nam cũ, thành phố Đà Nẵng",
+          "dien_thoai": "0235.3867388",
+          "chuyen_khoa": "Đa khoa, Ngoại khoa, Nội khoa, Sản, Nhi, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Thành phố Hồ Chí Minh",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: TP.HCM + Bình Dương + Bà Rịa-Vũng Tàu.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "pho-ho-chi-minh-benh-vien-cho-ray",
+          "ten_benh_vien": "Bệnh viện Chợ Rẫy",
+          "ten_day_du_trong_nguon": "Bệnh viện Chợ Rẫy - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "201B Nguyễn Chí Thanh, Phường 12, Quận 5, Thành phố Hồ Chí Minh",
+          "dien_thoai": "(028) 3855 4137",
+          "chuyen_khoa": "Đa khoa hạng đặc biệt, Ngoại Thần kinh, Tim mạch, Ghép tạng, Hồi sức cấp cứu, Ung bướu, Tiêu hóa - Gan mật",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-ho-chi-minh-benh-vien-nhan-dan-115",
+          "ten_benh_vien": "Bệnh viện Nhân dân 115",
+          "ten_day_du_trong_nguon": "Bệnh viện Nhân dân 115 - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "527 Sư Vạn Hạnh, Phường Hòa Hưng, Thành phố Hồ Chí Minh (Khu Kỹ thuật cao: 818 Sư Vạn Hạnh)",
+          "dien_thoai": "(028) 38683496",
+          "chuyen_khoa": "Đa khoa hạng I tuyến cuối, Thần kinh - Đột quỵ, Tim mạch, Thận - Niệu, Can thiệp Mạch máu - Thần kinh, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://vbpl.freshdesk.com/support/solutions/articles/16000238154-c%C3%B4ng-v%C4%83n-4241-tb-bhxh-ng%C3%A0y-12-06-2026-danh-s%C3%A1ch-c%C6%A1-s%E1%BB%9F-kh%C3%A1m-ch%E1%BB%AFa-b%E1%BB%87nh-nh%E1%BA%ADn-%C4%91%C4%83ng-k%C3%BD-kh%C3%A1m-ch%E1%BB%AFa-b%E1%BB%87nh-b%E1%BA%A3o-",
+              "nam": 2026,
+              "mo_ta": "Thông báo BHXH thành phố về nơi đăng ký KCB BHYT ban đầu quý III/2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo BHXH thành phố về nơi đăng ký KCB BHYT ban đầu quý III/2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "pho-ho-chi-minh-benh-vien-da-khoa-binh-duong-benh-vien-da-khoa-tinh-binh-duong-cu",
+          "ten_benh_vien": "Bệnh viện Đa khoa Bình Dương (Bệnh viện Đa khoa tỉnh Bình Dương cũ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Bình Dương (Bệnh viện Đa khoa tỉnh Bình Dương cũ) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 5 Phạm Ngọc Thạch, Phường Phú Lợi (Hiệp Thành cũ, TP. Thủ Dầu Một cũ), Thành phố Hồ Chí Minh",
+          "dien_thoai": "1900 8087",
+          "chuyen_khoa": "Đa khoa tuyến tỉnh, Nội tổng quát, Ngoại tổng quát, Sản, Nhi, Tim mạch, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-ho-chi-minh-benh-vien-da-khoa-ba-ria",
+          "ten_benh_vien": "Bệnh viện Đa khoa Bà Rịa",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Bà Rịa - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 686 đường Võ Văn Kiệt, phường Long Tâm, Thành phố Bà Rịa (cũ), Thành phố Hồ Chí Minh",
+          "dien_thoai": "0254 3731115",
+          "chuyen_khoa": "Đa khoa trung tâm tuyến tỉnh, Nội tim mạch, Ngoại, Sản, Truyền nhiễm, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Thành phố Cần Thơ",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Cần Thơ + Sóc Trăng + Hậu Giang.",
+      "so_benh_vien": 8,
+      "benh_vien": [
+        {
+          "id": "pho-can-tho-benh-vien-da-khoa-trung-uong-can-tho",
+          "ten_benh_vien": "Bệnh viện Đa khoa Trung ương Cần Thơ",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Trung ương Cần Thơ - Trung ương (trực thuộc Bộ Y tế, hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "315 Nguyễn Văn Linh, phường An Khánh (Ninh Kiều cũ), Thành phố Cần Thơ",
+          "dien_thoai": "0292 3820 071",
+          "chuyen_khoa": "Đa khoa hạng I, Ngoại thần kinh, Hồi sức tích cực - chống độc, Tim mạch can thiệp, Ngoại tổng quát, Nội soi, Bệnh nhiệt đới, Mắt, Bỏng - tạo hình thẩm mỹ",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-can-tho-benh-vien-da-khoa-thanh-pho-can-tho",
+          "ten_benh_vien": "Bệnh viện Đa khoa thành phố Cần Thơ",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa thành phố Cần Thơ - Tuyến tỉnh/thành (trực thuộc Sở Y tế)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 4 Châu Văn Liêm, phường Tân An (Ninh Kiều cũ), Thành phố Cần Thơ",
+          "dien_thoai": "0902 703 337",
+          "chuyen_khoa": "Đa khoa, Nội tổng hợp, Ngoại tổng hợp, Sản, Cấp cứu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-can-tho-benh-vien-da-khoa-tinh-soc-trang",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Sóc Trăng",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Sóc Trăng - Tuyến tỉnh (đơn vị thuộc tỉnh Sóc Trăng cũ đã sáp nhập)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "378 Lê Duẩn, khóm 5, phường 9 (TP Sóc Trăng cũ), Thành phố Cần Thơ",
+          "dien_thoai": "0299 3825 251",
+          "chuyen_khoa": "Đa khoa, Nội, Ngoại, Sản, Nhi, Cấp cứu, Hồi sức, Chẩn đoán hình ảnh, Dược lâm sàng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-can-tho-benh-vien-da-khoa-tinh-hau-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hậu Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hậu Giang - Tuyến tỉnh (đơn vị thuộc tỉnh Hậu Giang cũ đã sáp nhập)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "647 Trần Hưng Đạo, khu vực 4, phường 3 (TP Vị Thanh, Hậu Giang cũ), Thành phố Cần Thơ",
+          "dien_thoai": "0293 3876 333",
+          "chuyen_khoa": "Đa khoa, Nội, Ngoại, Sản, Nhi, Cấp cứu, Chẩn đoán hình ảnh, Xét nghiệm",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "pho-can-tho-benh-vien-truong-dai-hoc-y-duoc-can-tho",
+          "ten_benh_vien": "Bệnh viện Trường Đại học Y Dược Cần Thơ",
+          "ten_day_du_trong_nguon": "Bệnh viện Trường Đại học Y Dược Cần Thơ - Bệnh viện trường đại học (công lập)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "179 Nguyễn Văn Cừ, phường An Khánh (Ninh Kiều cũ), Thành phố Cần Thơ",
+          "dien_thoai": "0292 3899 444",
+          "chuyen_khoa": "Đa khoa, Nội, Ngoại, Tim mạch, Nội soi, Chẩn đoán hình ảnh, đào tạo - thực hành y khoa",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Cao Bằng",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 3,
+      "benh_vien": [
+        {
+          "id": "cao-bang-benh-vien-da-khoa-tinh-cao-bang",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Cao Bằng",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Cao Bằng - Tuyến tỉnh (Cấp cơ bản, quy mô 560 giường, ~38 khoa/phòng/trung tâm)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 13, đường Đông Khê, phường Tân Giang, thành phố Cao Bằng, tỉnh Cao Bằng",
+          "dien_thoai": "0206 3957 271",
+          "chuyen_khoa": "Cấp cứu, Tim mạch, Sản phụ khoa, Nhi, Ngoại chấn thương, Tai Mũi Họng, Mắt, Truyền nhiễm, Ung bướu, Hồi sức tích cực, Y học cổ truyền, Phục hồi chức năng",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/danh-sach-78-co-so-kcb-bhyt-tai-cao-bang-nhan-dang-ky-kcb-ban-dau-nam-2026-the-nao-138076288.html",
+              "nam": 2026,
+              "mo_ta": "Danh sách 78 cơ sở KCB BHYT do BHXH Cao Bằng công bố cho năm 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Danh sách 78 cơ sở KCB BHYT do BHXH Cao Bằng công bố cho năm 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Điện Biên",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "dien-bien-benh-vien-da-khoa-tinh-dien-bien",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Điện Biên",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Điện Biên - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 12, Phường Noong Bua, Thành phố Điện Biên Phủ, tỉnh Điện Biên",
+          "dien_thoai": "02153.827.267",
+          "chuyen_khoa": "Đa khoa hạng I; Cấp cứu, Hồi sức tích cực, Tim mạch - Lão khoa, Ngoại - Chấn thương chỉnh hình - Bỏng, Ung bướu, Sản, Nhi, Mắt, Tai Mũi Họng, Răng Hàm Mặt, Thận nhân tạo, Truyền nhiễm",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dien-bien-benh-vien-da-khoa-khu-vuc-thi-xa-muong-lay",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Thị xã Mường Lay",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Thị xã Mường Lay - Tuyến tỉnh (khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 2, Phường Sông Đà, Thị xã Mường Lay, tỉnh Điện Biên",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa khu vực; Nội, Ngoại, Sản, Nhi, Cấp cứu - phục vụ khu vực phía Bắc tỉnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Hà Tĩnh",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "ha-tinh-benh-vien-da-khoa-tinh-ha-tinh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hà Tĩnh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hà Tĩnh - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 75 đường Hải Thượng Lãn Ông, phường Thành Sen, tỉnh Hà Tĩnh",
+          "dien_thoai": "02393 855569",
+          "chuyen_khoa": "Đa khoa hạng I; Ngoại, Nội, Tim mạch, Hồi sức cấp cứu, Ung bướu, Chấn thương chỉnh hình, Sản, Nhi (bệnh viện hạt nhân tuyến tỉnh, 1.360 giường)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ha-tinh-benh-vien-da-khoa-thanh-pho-ha-tinh",
+          "ten_benh_vien": "Bệnh viện Đa khoa thành phố Hà Tĩnh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa thành phố Hà Tĩnh - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 456 đường Hải Thượng Lãn Ông (kéo dài), thành phố Hà Tĩnh, tỉnh Hà Tĩnh",
+          "dien_thoai": "02393 855120",
+          "chuyen_khoa": "Đa khoa; Khám chữa bệnh tổng quát, Nội, Ngoại, Sản, Nhi, cấp cứu 24/7",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ha-tinh-benh-vien-da-khoa-thi-xa-ky-anh",
+          "ten_benh_vien": "Bệnh viện Đa khoa thị xã Kỳ Anh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa thị xã Kỳ Anh - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "TDP Hưng Hòa, phường Hưng Trí, thị xã Kỳ Anh, tỉnh Hà Tĩnh",
+          "dien_thoai": "02393 966028",
+          "chuyen_khoa": "Đa khoa khu vực phía Nam tỉnh; Nội, Ngoại, Sản, Nhi, cấp cứu, khám sức khỏe có yếu tố nước ngoài",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ha-tinh-benh-vien-y-hoc-co-truyen-ha-tinh",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Hà Tĩnh",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Hà Tĩnh - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Hà Hoàng, Đoài Thịnh, Thạch Trung, thành phố Hà Tĩnh, tỉnh Hà Tĩnh",
+          "dien_thoai": "02393 856663",
+          "chuyen_khoa": "Y học cổ truyền (hạng II); Châm cứu, phục hồi chức năng bằng đông y, kết hợp đông - tây y, cơ sở YHCT tuyến cao nhất tỉnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Lai Châu",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 4,
+      "benh_vien": [
+        {
+          "id": "lai-chau-benh-vien-da-khoa-tinh-lai-chau",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Lai Châu",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Lai Châu - Tuyến tỉnh (Hạng II)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 22, phường Đông Phong, thành phố Lai Châu, tỉnh Lai Châu",
+          "dien_thoai": "0213 3875 185",
+          "chuyen_khoa": "Đa khoa (Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Chẩn đoán hình ảnh, Xét nghiệm); tuyến cao nhất của tỉnh với 27 khoa phòng, 340 giường bệnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lai-chau-benh-vien-y-hoc-co-truyen-tinh-lai-chau",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền tỉnh Lai Châu",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền tỉnh Lai Châu - Chuyên khoa (Tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 11, phường Đoàn Kết, thành phố Lai Châu, tỉnh Lai Châu",
+          "dien_thoai": null,
+          "chuyen_khoa": "Y học cổ truyền, phục hồi chức năng, châm cứu, kết hợp y học cổ truyền với y học hiện đại",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lai-chau-benh-vien-da-khoa-tan-uyen-trung-tam-y-te-huyen-tan-uyen",
+          "ten_benh_vien": "Bệnh viện Đa khoa Tân Uyên (Trung tâm Y tế huyện Tân Uyên)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Tân Uyên (Trung tâm Y tế huyện Tân Uyên) - Tuyến huyện",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ dân phố 2, thị trấn Tân Uyên, huyện Tân Uyên, tỉnh Lai Châu",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa tuyến huyện (Nội, Ngoại, Sản, Nhi, cấp cứu); cơ sở khám chữa bệnh khu vực phía nam tỉnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Lạng Sơn",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "lang-son-benh-vien-da-khoa-tinh-lang-son",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Lạng Sơn",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Lạng Sơn - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Khối Đại Sơn, phường Kỳ Lừa, tỉnh Lạng Sơn (trước đây: thôn Đại Sơn, xã Hợp Thành, huyện Cao Lộc)",
+          "dien_thoai": "02053.870.039",
+          "chuyen_khoa": "Đa khoa hạng I, khoảng 650 giường, 37 khoa phòng; Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Chẩn đoán hình ảnh, Phẫu thuật kỹ thuật cao; Cấp cứu 24/24: 02053.800.115",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lang-son-benh-vien-y-hoc-co-truyen-tinh-lang-son",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền tỉnh Lạng Sơn",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền tỉnh Lạng Sơn - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thôn Hoàng Trung, phường Tam Thanh (khu vực Hoàng Đồng), thành phố Lạng Sơn, tỉnh Lạng Sơn",
+          "dien_thoai": null,
+          "chuyen_khoa": "Y học cổ truyền kết hợp y học hiện đại; điều trị xương khớp, thoái hóa cột sống, đột quỵ/tai biến, phục hồi chức năng bằng đông y; thành lập 1982",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lang-son-benh-vien-da-khoa-huyen-bac-son-trung-tam-y-te-huyen-bac-son",
+          "ten_benh_vien": "Bệnh viện Đa khoa huyện Bắc Sơn (Trung tâm Y tế huyện Bắc Sơn)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa huyện Bắc Sơn (Trung tâm Y tế huyện Bắc Sơn) - Tuyến huyện",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thị trấn Bắc Sơn, huyện Bắc Sơn, tỉnh Lạng Sơn",
+          "dien_thoai": null,
+          "chuyen_khoa": "Khám chữa bệnh đa khoa tuyến huyện khu vực phía Tây tỉnh; Nội, Ngoại, Sản, Nhi, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Nghệ An",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "nghe-an-benh-vien-huu-nghi-da-khoa-nghe-an",
+          "ten_benh_vien": "Bệnh viện Hữu nghị Đa khoa Nghệ An",
+          "ten_day_du_trong_nguon": "Bệnh viện Hữu nghị Đa khoa Nghệ An - Tuyến tỉnh (hạng I, tuyến cuối khu vực Bắc Trung Bộ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Km5, Đại lộ Lê Nin, TP Vinh, Tỉnh Nghệ An",
+          "dien_thoai": "0238 397 6666",
+          "chuyen_khoa": "Đa khoa tuyến cuối khu vực Bắc Trung Bộ, Tim mạch, Ngoại khoa, Ung bướu, Hồi sức cấp cứu, Chấn thương chỉnh hình",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "nghe-an-benh-vien-y-hoc-co-truyen-nghe-an",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Nghệ An",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Nghệ An - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 01 Đường Tuệ Tĩnh, Phường Vinh Phú, Tỉnh Nghệ An",
+          "dien_thoai": "0238 3522 444",
+          "chuyen_khoa": "Y học cổ truyền, Châm cứu, Phục hồi chức năng, Dưỡng sinh, Kết hợp Đông - Tây y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "nghe-an-benh-vien-da-khoa-thanh-pho-vinh",
+          "ten_benh_vien": "Bệnh viện Đa khoa Thành phố Vinh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Thành phố Vinh - Tuyến tỉnh/thành",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 178 Trần Phú, Phường Trường Vinh, Tỉnh Nghệ An (Cơ sở 1)",
+          "dien_thoai": "1900 9218",
+          "chuyen_khoa": "Đa khoa, Nội khoa, Ngoại khoa, Sản, Nhi, Cấp cứu, Khám sức khỏe",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "nghe-an-benh-vien-da-khoa-khu-vuc-tay-bac-nghe-an",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Tây Bắc Nghệ An",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Tây Bắc Nghệ An - Tuyến tỉnh (đa khoa khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "ĐT545, Phường/xã Nghĩa Tiến, TX Thái Hòa, Tỉnh Nghệ An",
+          "dien_thoai": "0868 555 213",
+          "chuyen_khoa": "Đa khoa, phục vụ khu vực Tây Bắc Nghệ An; Nội, Ngoại, Sản, Nhi, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Quảng Ninh",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "quang-ninh-benh-vien-da-khoa-tinh-quang-ninh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Quảng Ninh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Quảng Ninh - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Phố Tuệ Tĩnh, Phường Hồng Gai (Bạch Đằng cũ), tỉnh Quảng Ninh",
+          "dien_thoai": "02033 825499",
+          "chuyen_khoa": "Đa khoa hạng I; Phẫu thuật thần kinh, Tim mạch can thiệp, Ngoại chấn thương - chỉnh hình, Hồi sức cấp cứu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ninh-benh-vien-da-khoa-khu-vuc-bai-chay",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Bãi Cháy",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Bãi Cháy - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Quốc lộ 279, phường Giếng Đáy, TP. Hạ Long, tỉnh Quảng Ninh",
+          "dien_thoai": "02033 846566",
+          "chuyen_khoa": "Đa khoa hạng I; Trung tâm Ung bướu và Xạ trị lớn nhất tỉnh, Nội - Ngoại tổng hợp, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ninh-benh-vien-viet-nam-thuy-dien-uong-bi",
+          "ten_benh_vien": "Bệnh viện Việt Nam - Thụy Điển Uông Bí",
+          "ten_day_du_trong_nguon": "Bệnh viện Việt Nam - Thụy Điển Uông Bí - Tuyến tỉnh (nguyên là BV trực thuộc Bộ Y tế, đã chuyển về UBND tỉnh Quảng Ninh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Tuệ Tĩnh, phường Uông Bí, tỉnh Quảng Ninh",
+          "dien_thoai": "02033 854038",
+          "chuyen_khoa": "Đa khoa loại I, bệnh viện vùng khu vực Đông Bắc; Ngoại khoa, Sản khoa, Tim mạch, Ung bướu, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ninh-benh-vien-da-khoa-khu-vuc-cam-pha",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Cẩm Phả",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Cẩm Phả - Tuyến tỉnh (khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 1, khu 3, phường Cẩm Thịnh, TP. Cẩm Phả, tỉnh Quảng Ninh",
+          "dien_thoai": "02033 950745",
+          "chuyen_khoa": "Đa khoa khu vực; Nội - Ngoại - Sản - Nhi, Hồi sức cấp cứu, phục vụ vùng Đông tỉnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ninh-benh-vien-y-duoc-co-truyen-quang-ninh",
+          "ten_benh_vien": "Bệnh viện Y dược cổ truyền Quảng Ninh",
+          "ten_day_du_trong_nguon": "Bệnh viện Y dược cổ truyền Quảng Ninh - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 5, khu phố 7, phường Hạ Long, tỉnh Quảng Ninh",
+          "dien_thoai": "0203 3838103",
+          "chuyen_khoa": "Chuyên khoa Y học cổ truyền - Phục hồi chức năng; Châm cứu, Dưỡng sinh, kết hợp Đông - Tây y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Thanh Hóa",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "thanh-hoa-benh-vien-da-khoa-tinh-thanh-hoa",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Thanh Hóa",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Thanh Hóa - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "181 Hải Thượng Lãn Ông, Phường Đông Vệ, TP. Thanh Hóa, Tỉnh Thanh Hóa",
+          "dien_thoai": "1900 1536 - 02373 951 467",
+          "chuyen_khoa": "Đa khoa hạng I tuyến tỉnh (1.200 giường); Chấn thương chỉnh hình, Ngoại khoa, Nội khoa, Thận học, Phẫu thuật tạo hình thẩm mỹ, Cấp cứu 24/7",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Sơn La",
+      "ghi_chu_sap_nhap": "Giữ nguyên đơn vị hành chính sau đợt sáp nhập 2025.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "son-la-benh-vien-da-khoa-tinh-son-la",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Sơn La",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Sơn La - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 21 Đường Lò Văn Giá, Tổ 4, Phường Chiềng Lề, Thành phố Sơn La, Tỉnh Sơn La",
+          "dien_thoai": "0212.3852326",
+          "chuyen_khoa": "Đa khoa tuyến cuối của tỉnh (quy mô ~550 giường): Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Chấn thương chỉnh hình, Mắt, Y học cổ truyền, Phục hồi chức năng",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/danh-sach-co-so-kcb-tai-son-la-nhan-dang-ky-kcb-ban-dau-ngoai-tinh-nam-2026-the-nao-138076282.html",
+              "nam": 2026,
+              "mo_ta": "Danh sách KCB BHYT ban đầu tại Sơn La năm 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Danh sách KCB BHYT ban đầu tại Sơn La năm 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "son-la-benh-vien-y-duoc-co-truyen-tinh-son-la",
+          "ten_benh_vien": "Bệnh viện Y Dược cổ truyền tỉnh Sơn La",
+          "ten_day_du_trong_nguon": "Bệnh viện Y Dược cổ truyền tỉnh Sơn La - Chuyên khoa (Tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 339A, Tổ 6, Phường Chiềng Lề, Thành phố Sơn La, Tỉnh Sơn La",
+          "dien_thoai": "0212.3852322",
+          "chuyen_khoa": "Y học cổ truyền, kết hợp Y học cổ truyền với Y học hiện đại, châm cứu, phục hồi chức năng, điều trị bằng dược liệu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "son-la-benh-vien-noi-tiet-tinh-son-la",
+          "ten_benh_vien": "Bệnh viện Nội tiết tỉnh Sơn La",
+          "ten_day_du_trong_nguon": "Bệnh viện Nội tiết tỉnh Sơn La - Chuyên khoa (Tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Vũ Xuân Thiều, Phường Chiềng An, Thành phố Sơn La, Tỉnh Sơn La",
+          "dien_thoai": null,
+          "chuyen_khoa": "Nội tiết, đái tháo đường, rối loạn chuyển hóa, bệnh lý tuyến giáp",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "son-la-benh-vien-phong-va-da-lieu-son-la",
+          "ten_benh_vien": "Bệnh viện Phong và Da liễu Sơn La",
+          "ten_day_du_trong_nguon": "Bệnh viện Phong và Da liễu Sơn La - Chuyên khoa (Tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thành phố Sơn La, Tỉnh Sơn La",
+          "dien_thoai": "0984.064115",
+          "chuyen_khoa": "Da liễu, phòng chống và điều trị bệnh phong, các bệnh ngoài da",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Tuyên Quang",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Tuyên Quang + Hà Giang.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "tuyen-quang-benh-vien-da-khoa-tinh-tuyen-quang",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Tuyên Quang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Tuyên Quang - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 44, đường Lê Duẩn, phường Minh Xuân, tỉnh Tuyên Quang (cơ sở chính); cơ sở mới khu vực đường Tuệ Tĩnh, phường Tân Hà)",
+          "dien_thoai": "0207.3822.693",
+          "chuyen_khoa": "Đa khoa hạng I: Nội, Ngoại, Sản, Nhi, Ung bướu, Tim mạch, Hồi sức cấp cứu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "tuyen-quang-benh-vien-da-khoa-tinh-ha-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hà Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hà Giang - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 10, phường Minh Khai, khu vực thành phố Hà Giang (cũ), tỉnh Tuyên Quang",
+          "dien_thoai": "02193.866.411",
+          "chuyen_khoa": "Đa khoa: Sản phụ khoa, Nhi, Tim mạch, Ung bướu, Răng hàm mặt, Chẩn đoán hình ảnh (MRI, DSA), Y học cổ truyền, Tâm thần",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "tuyen-quang-benh-vien-y-duoc-co-truyen-tinh-tuyen-quang",
+          "ten_benh_vien": "Bệnh viện Y dược cổ truyền tỉnh Tuyên Quang",
+          "ten_day_du_trong_nguon": "Bệnh viện Y dược cổ truyền tỉnh Tuyên Quang - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 38, đường Tuệ Tĩnh, phường Tân Hà, thành phố Tuyên Quang, tỉnh Tuyên Quang",
+          "dien_thoai": "0207.3822.870",
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, châm cứu, kết hợp y học cổ truyền và hiện đại, Ngoại Phụ",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Lào Cai",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Lào Cai + Yên Bái.",
+      "so_benh_vien": 8,
+      "benh_vien": [
+        {
+          "id": "lao-cai-benh-vien-da-khoa-so-1-tinh-lao-cai-nguyen-benh-vien-da-khoa-tinh-yen-bai",
+          "ten_benh_vien": "Bệnh viện Đa khoa số 1 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa tỉnh Yên Bái)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa số 1 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa tỉnh Yên Bái) - Tuyến tỉnh (Đa khoa hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thôn Tiền Phong, xã Giới Phiên (nay thuộc phường/khu vực TP Yên Bái cũ), tỉnh Lào Cai",
+          "dien_thoai": "02166252007",
+          "chuyen_khoa": "Đa khoa hạng I; Hồi sức cấp cứu, Nội tổng hợp, Ngoại, Sản, Chẩn đoán hình ảnh, Ung bướu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lao-cai-benh-vien-da-khoa-so-2-tinh-lao-cai-nguyen-benh-vien-da-khoa-tinh-lao-cai",
+          "ten_benh_vien": "Bệnh viện Đa khoa số 2 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa tỉnh Lào Cai)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa số 2 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa tỉnh Lào Cai) - Tuyến tỉnh (Đa khoa hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Chiềng On (giao Võ Nguyên Giáp), phường Bình Minh, thành phố Lào Cai, tỉnh Lào Cai",
+          "dien_thoai": "02143758993",
+          "chuyen_khoa": "Đa khoa hạng I, ~800 giường; Hồi sức cấp cứu, Ngoại - Gây mê, Nội, Sản, Nội soi tiêu hóa, Chẩn đoán hình ảnh; can thiệp tim mạch, ERCP, TACE điều trị ung thư gan",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lao-cai-benh-vien-da-khoa-so-3-tinh-lao-cai-nguyen-benh-vien-da-khoa-khu-vuc-nghia-lo",
+          "ten_benh_vien": "Bệnh viện Đa khoa số 3 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa khu vực Nghĩa Lộ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa số 3 tỉnh Lào Cai (nguyên Bệnh viện Đa khoa khu vực Nghĩa Lộ) - Tuyến tỉnh (Đa khoa khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Thị xã Nghĩa Lộ cũ (nay thuộc khu vực Nghĩa Lộ), tỉnh Lào Cai",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa khu vực; Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu - phục vụ vùng phía Tây tỉnh, đồng bào dân tộc thiểu số",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lao-cai-benh-vien-noi-tiet-tinh-yen-bai-nay-thuoc-tinh-lao-cai",
+          "ten_benh_vien": "Bệnh viện Nội tiết tỉnh Yên Bái (nay thuộc tỉnh Lào Cai)",
+          "ten_day_du_trong_nguon": "Bệnh viện Nội tiết tỉnh Yên Bái (nay thuộc tỉnh Lào Cai) - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 150 đường Yên Ninh, phường Nguyễn Thái Học, thành phố Yên Bái (cũ), tỉnh Lào Cai",
+          "dien_thoai": "02163867205",
+          "chuyen_khoa": "Chuyên khoa Nội tiết - Đái tháo đường, bệnh lý tuyến giáp, rối loạn chuyển hóa",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lao-cai-benh-vien-y-hoc-co-truyen-tinh-lao-cai",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền tỉnh Lào Cai",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền tỉnh Lào Cai - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường K3, Tiểu khu đô thị 5, phường Bắc Cường, thành phố Lào Cai, tỉnh Lào Cai",
+          "dien_thoai": "02143852239",
+          "chuyen_khoa": "Y học cổ truyền kết hợp y học hiện đại, phục hồi chức năng, châm cứu, điều trị bằng thuốc nam/bắc",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Thái Nguyên",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Thái Nguyên + Bắc Kạn.",
+      "so_benh_vien": 8,
+      "benh_vien": [
+        {
+          "id": "thai-nguyen-benh-vien-trung-uong-thai-nguyen",
+          "ten_benh_vien": "Bệnh viện Trung ương Thái Nguyên",
+          "ten_day_du_trong_nguon": "Bệnh viện Trung ương Thái Nguyên - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 479, đường Lương Ngọc Quyến, phường Phan Đình Phùng, tỉnh Thái Nguyên",
+          "dien_thoai": "0208 3855 125",
+          "chuyen_khoa": "Đa khoa tuyến cuối, Tim mạch, Ung bướu, Nhi khoa, Sản phụ khoa, Ngoại khoa, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://storage-vnportal.vnpt.vn/gov-tnn/11227/FileQuanTriTinTuc/SYT5481%20-%20T%20B%20KCB%20BHYT%20BAN%20DAU%202026%20%28S%E1%BB%ADa%29.signed.signed.signed.pdf",
+              "nam": 2026,
+              "mo_ta": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "thai-nguyen-benh-vien-a-thai-nguyen",
+          "ten_benh_vien": "Bệnh viện A Thái Nguyên",
+          "ten_day_du_trong_nguon": "Bệnh viện A Thái Nguyên - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Quang Trung, phường Quyết Thắng, tỉnh Thái Nguyên",
+          "dien_thoai": "0208 3846112",
+          "chuyen_khoa": "Đa khoa hạng I, mũi nhọn Sản khoa và Nhi khoa, Ngoại khoa, Nội khoa",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://storage-vnportal.vnpt.vn/gov-tnn/11227/FileQuanTriTinTuc/SYT5481%20-%20T%20B%20KCB%20BHYT%20BAN%20DAU%202026%20%28S%E1%BB%ADa%29.signed.signed.signed.pdf",
+              "nam": 2026,
+              "mo_ta": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "thai-nguyen-benh-vien-c-thai-nguyen",
+          "ten_benh_vien": "Bệnh viện C Thái Nguyên",
+          "ten_day_du_trong_nguon": "Bệnh viện C Thái Nguyên - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 595, đường Trần Hưng Đạo, phường Phố Cò, TP Sông Công, tỉnh Thái Nguyên",
+          "dien_thoai": "0208 3862224",
+          "chuyen_khoa": "Đa khoa hạng I, Gây mê hồi sức, Ngoại khoa, Nội khoa, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://storage-vnportal.vnpt.vn/gov-tnn/11227/FileQuanTriTinTuc/SYT5481%20-%20T%20B%20KCB%20BHYT%20BAN%20DAU%202026%20%28S%E1%BB%ADa%29.signed.signed.signed.pdf",
+              "nam": 2026,
+              "mo_ta": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "thai-nguyen-benh-vien-gang-thep-thai-nguyen",
+          "ten_benh_vien": "Bệnh viện Gang Thép Thái Nguyên",
+          "ten_day_du_trong_nguon": "Bệnh viện Gang Thép Thái Nguyên - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "TDP Trung Thành 15, phường Tích Lương, tỉnh Thái Nguyên",
+          "dien_thoai": "0208 3832255",
+          "chuyen_khoa": "Đa khoa, Nội khoa, Ngoại khoa, Sản khoa, Khám sức khỏe",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://storage-vnportal.vnpt.vn/gov-tnn/11227/FileQuanTriTinTuc/SYT5481%20-%20T%20B%20KCB%20BHYT%20BAN%20DAU%202026%20%28S%E1%BB%ADa%29.signed.signed.signed.pdf",
+              "nam": 2026,
+              "mo_ta": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "thai-nguyen-benh-vien-da-khoa-tinh-bac-kan",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Bắc Kạn",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Bắc Kạn - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 12, phường Nguyễn Thị Minh Khai, thành phố Bắc Kạn, tỉnh Thái Nguyên (nguyên tỉnh Bắc Kạn cũ)",
+          "dien_thoai": "02813 870324",
+          "chuyen_khoa": "Đa khoa hạng II, Nội khoa, Ngoại khoa, Sản khoa, Nhi khoa, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://storage-vnportal.vnpt.vn/gov-tnn/11227/FileQuanTriTinTuc/SYT5481%20-%20T%20B%20KCB%20BHYT%20BAN%20DAU%202026%20%28S%E1%BB%ADa%29.signed.signed.signed.pdf",
+              "nam": 2026,
+              "mo_ta": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Thông báo 5481/TB-SYT của Sở Y tế Thái Nguyên, phụ lục danh sách đủ điều kiện KCB BHYT 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Phú Thọ",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Phú Thọ + Vĩnh Phúc + Hòa Bình.",
+      "so_benh_vien": 4,
+      "benh_vien": [
+        {
+          "id": "phu-tho-benh-vien-da-khoa-tinh-phu-tho",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Phú Thọ",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Phú Thọ - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Nguyễn Tất Thành, phường Việt Trì, tỉnh Phú Thọ (trước đây thuộc TP. Việt Trì, tỉnh Phú Thọ cũ)",
+          "dien_thoai": "1800888989",
+          "chuyen_khoa": "Tim mạch (can thiệp tim mạch), Ung bướu, Đột quỵ, Ngoại thần kinh, Hồi sức cấp cứu, Nội tổng hợp; hạng I, quy mô ~1.650 giường, 42 khoa/phòng và 13 trung tâm chuyên sâu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "phu-tho-benh-vien-da-khoa-tinh-vinh-phuc",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Vĩnh Phúc",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Vĩnh Phúc - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 1 Tôn Thất Tùng, phường Liên Bảo, TP. Vĩnh Yên (nay thuộc địa bàn tỉnh Phú Thọ sau sáp nhập)",
+          "dien_thoai": "1800969626",
+          "chuyen_khoa": "Trung tâm Tim mạch (can thiệp mạch), Ngoại thần kinh, Ngoại Ung bướu, Đột quỵ, Chấn thương chỉnh hình, Hồi sức (ECMO), nội soi ít xâm lấn; bệnh viện hạng I",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "phu-tho-benh-vien-da-khoa-tinh-hoa-binh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hòa Bình",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hòa Bình - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 27, phường Đồng Tiến, TP. Hòa Bình (nay thuộc địa bàn tỉnh Phú Thọ sau sáp nhập)",
+          "dien_thoai": "0218.389.6546",
+          "chuyen_khoa": "Nội tổng hợp, Ngoại tổng hợp, Truyền nhiễm, Hồi sức cấp cứu, Sản, Nhi; bệnh viện đa khoa hạng I trực thuộc Sở Y tế",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Bắc Ninh",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Bắc Ninh + Bắc Giang.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "bac-ninh-benh-vien-da-khoa-bac-ninh-so-1-tien-than-la-benh-vien-da-khoa-tinh-bac-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa Bắc Ninh Số 1 (tiền thân là Bệnh viện Đa khoa tỉnh Bắc Giang)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Bắc Ninh Số 1 (tiền thân là Bệnh viện Đa khoa tỉnh Bắc Giang) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Lê Lợi, phường Bắc Giang, tỉnh Bắc Ninh (cơ sở cũ tại TP Bắc Giang)",
+          "dien_thoai": "19000232",
+          "chuyen_khoa": "Đa khoa hoàn chỉnh: Ngoại khoa, Nội khoa (tim mạch, hô hấp, thần kinh), Sản khoa, Nhi khoa, Mắt, Tai Mũi Họng, Da liễu, Chẩn đoán hình ảnh, Cấp cứu 115",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "bac-ninh-benh-vien-da-khoa-bac-ninh-so-2-tien-than-la-benh-vien-da-khoa-tinh-bac-ninh",
+          "ten_benh_vien": "Bệnh viện Đa khoa Bắc Ninh Số 2 (tiền thân là Bệnh viện Đa khoa tỉnh Bắc Ninh)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Bắc Ninh Số 2 (tiền thân là Bệnh viện Đa khoa tỉnh Bắc Ninh) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Nguyễn Quyền, phường Võ Cường, TP Bắc Ninh, tỉnh Bắc Ninh",
+          "dien_thoai": "02223821242",
+          "chuyen_khoa": "Bệnh viện hạng I, 1.130 giường: Trung tâm Ung bướu (xạ trị, hóa trị), Trung tâm Tim mạch (can thiệp), Phẫu thuật gan - sọ não - nội soi, Chẩn đoán hình ảnh CT/MRI",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "bac-ninh-benh-vien-y-hoc-co-truyen-bac-giang-nay-thuoc-tinh-bac-ninh",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Bắc Giang (nay thuộc tỉnh Bắc Ninh)",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Bắc Giang (nay thuộc tỉnh Bắc Ninh) - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 73, đường Nguyễn Văn Cừ, phường Hoàng Văn Thụ, TP Bắc Giang (cũ), tỉnh Bắc Ninh",
+          "dien_thoai": null,
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, Điều trị kết hợp đông - tây y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Hưng Yên",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Hưng Yên + Thái Bình.",
+      "so_benh_vien": 8,
+      "benh_vien": [
+        {
+          "id": "hung-yen-benh-vien-da-khoa-tinh-hung-yen",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hưng Yên",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hưng Yên - Tuyến tỉnh (Bệnh viện hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Hải Thượng Lãn Ông, phường Phố Hiến, tỉnh Hưng Yên (cơ sở thành phố Hưng Yên cũ)",
+          "dien_thoai": "0221 3862406",
+          "chuyen_khoa": "Đa khoa, Hồi sức cấp cứu, Ngoại, Nội, Sản, Tim mạch, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "hung-yen-benh-vien-da-khoa-tinh-thai-binh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Thái Bình",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Thái Bình - Tuyến tỉnh (Bệnh viện hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 530 Lý Bôn, phường Quang Trung, tỉnh Hưng Yên (thành phố Thái Bình cũ)",
+          "dien_thoai": "0346360808",
+          "chuyen_khoa": "Đa khoa, Ngoại khoa, Nội khoa, Hồi sức cấp cứu, Tim mạch, Ung bướu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "hung-yen-benh-vien-dai-hoc-y-thai-binh",
+          "ten_benh_vien": "Bệnh viện Đại học Y Thái Bình",
+          "ten_day_du_trong_nguon": "Bệnh viện Đại học Y Thái Bình - Trung ương (trực thuộc Trường Đại học Y Dược Thái Bình - Bộ Y tế)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 373 Lý Bôn, phường Trần Lãm, tỉnh Hưng Yên (thành phố Thái Bình cũ)",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa, Phụ sản, Chấn thương chỉnh hình, Mắt, Tai mũi họng, Răng hàm mặt, Y học cổ truyền, Phục hồi chức năng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "hung-yen-benh-vien-y-hoc-co-truyen-thai-binh",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Thái Bình",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Thái Bình - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 219 Lê Đại Hành, phường Trần Lãm, tỉnh Hưng Yên (thành phố Thái Bình cũ)",
+          "dien_thoai": null,
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, Châm cứu, Dưỡng sinh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Ninh Bình",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Ninh Bình + Hà Nam + Nam Định.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "ninh-binh-benh-vien-da-khoa-tinh-ninh-binh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Ninh Bình",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Ninh Bình - Tuyến tỉnh (Hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Tuệ Tĩnh, phường Nam Thành, thành phố Hoa Lư (TP Ninh Bình cũ), tỉnh Ninh Bình",
+          "dien_thoai": "1900 56 15 52",
+          "chuyen_khoa": "Đa khoa hạng I: Nội, Ngoại, Sản, Nhi, Mắt, Tai Mũi Họng, Hô hấp, Tiêu hóa, Ung bướu (xạ trị IMRT), Dinh dưỡng, Y học cổ truyền",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ninh-binh-benh-vien-da-khoa-tinh-nam-dinh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Nam Định",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Nam Định - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 2 đường Trần Quốc Toản, phường Ngô Quyền, thành phố Nam Định (nay thuộc tỉnh Ninh Bình)",
+          "dien_thoai": "0228 386 8171",
+          "chuyen_khoa": "Đa khoa: Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Chẩn đoán hình ảnh, Xét nghiệm",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ninh-binh-benh-vien-da-khoa-tinh-ha-nam",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Hà Nam",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Hà Nam - Tuyến tỉnh (Hạng II)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 158 đường Trường Chinh, phường Minh Khai, thành phố Phủ Lý (nay thuộc tỉnh Ninh Bình)",
+          "dien_thoai": "0226 3851 228",
+          "chuyen_khoa": "Đa khoa hạng II: Nội, Ngoại, Sản, Nhi, Cấp cứu, Truyền nhiễm, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Quảng Trị",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Quảng Trị + Quảng Bình.",
+      "so_benh_vien": 4,
+      "benh_vien": [
+        {
+          "id": "quang-tri-benh-vien-huu-nghi-viet-nam-cuba-dong-hoi",
+          "ten_benh_vien": "Bệnh viện Hữu nghị Việt Nam - Cuba Đồng Hới",
+          "ten_day_du_trong_nguon": "Bệnh viện Hữu nghị Việt Nam - Cuba Đồng Hới - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Nguyễn Du, phường Đồng Hới, tỉnh Quảng Trị (TP Đồng Hới cũ, Quảng Bình)",
+          "dien_thoai": "0962451414",
+          "chuyen_khoa": "Đa khoa hạng I tuyến Trung ương; Tim mạch, Thần kinh, Ngoại tiết niệu (laser), Sản khoa chuyên sâu, Hồi sức tích cực - Chống độc, Y học hạt nhân, Mắt",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thoibaotaichinhvietnam.vn/benh-vien-tuyen-trung-uong-va-tuyen-tinh-nao-chi-tra-50-bao-hiem-y-te-kham-trai-tuyen-200014.html",
+              "nam": 2026,
+              "mo_ta": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Nguồn báo dẫn danh sách áp dụng BHYT ngoại trú trái tuyến 7/2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "quang-tri-benh-vien-da-khoa-tinh-quang-tri",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Quảng Trị",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Quảng Trị - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "266 Hùng Vương, phường Nam Đông Hà (TP Đông Hà cũ), tỉnh Quảng Trị",
+          "dien_thoai": "0233.3852209",
+          "chuyen_khoa": "Bệnh viện đa khoa hạng I, quy mô ~1.178 giường; đa khoa toàn diện Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-tri-benh-vien-da-khoa-khu-vuc-bac-quang-tri-nguyen-benh-vien-dkkv-bac-quang-binh",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Bắc Quảng Trị (nguyên Bệnh viện ĐKKV Bắc Quảng Bình)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Bắc Quảng Trị (nguyên Bệnh viện ĐKKV Bắc Quảng Bình) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ dân phố Minh Phượng, phường Bắc Gianh (thị xã Ba Đồn cũ), tỉnh Quảng Trị",
+          "dien_thoai": "0523.513517",
+          "chuyen_khoa": "Bệnh viện đa khoa khu vực, quy mô ~520 giường (đang mở rộng); đa khoa Nội, Ngoại, Sản, Nhi, Cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Quảng Ngãi",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Quảng Ngãi + Kon Tum.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "quang-ngai-benh-vien-da-khoa-tinh-quang-ngai",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Quảng Ngãi",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Quảng Ngãi - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Lê Hữu Trác, phường Nghĩa Lộ, thành phố Quảng Ngãi, tỉnh Quảng Ngãi",
+          "dien_thoai": "0255 3827 899",
+          "chuyen_khoa": "Đa khoa, Hồi sức cấp cứu, Nội, Ngoại, Tim mạch, Chấn thương chỉnh hình, Ung bướu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ngai-benh-vien-da-khoa-tinh-quang-ngai-2-nguyen-benh-vien-da-khoa-tinh-kon-tum",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Quảng Ngãi 2 (nguyên Bệnh viện Đa khoa tỉnh Kon Tum)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Quảng Ngãi 2 (nguyên Bệnh viện Đa khoa tỉnh Kon Tum) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "224 Bà Triệu, phường Kon Tum, tỉnh Quảng Ngãi (địa bàn tỉnh Kon Tum cũ)",
+          "dien_thoai": "0260 3862 573",
+          "chuyen_khoa": "Đa khoa hạng I, Hồi sức (ECMO, lọc máu liên tục), Tim mạch, Ngoại tiêu hóa, Sản, Ung bướu, Phẫu thuật nội soi, Chấn thương chỉnh hình (thay khớp háng, khớp gối)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ngai-benh-vien-da-khoa-khu-vuc-dang-thuy-tram",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Đặng Thùy Trâm",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Đặng Thùy Trâm - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "112 Phạm Văn Đồng, phường Đức Phổ, tỉnh Quảng Ngãi (thị xã Đức Phổ cũ)",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa khu vực, Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Chẩn đoán hình ảnh, Xét nghiệm",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "quang-ngai-benh-vien-da-khoa-khu-vuc-ngoc-hoi",
+          "ten_benh_vien": "Bệnh viện Đa khoa khu vực Ngọc Hồi",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa khu vực Ngọc Hồi - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ dân phố 6, thị trấn Plei Cần, huyện Ngọc Hồi, tỉnh Quảng Ngãi (địa bàn tỉnh Kon Tum cũ)",
+          "dien_thoai": "0260 3881 758",
+          "chuyen_khoa": "Đa khoa khu vực, Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Gia Lai",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Gia Lai + Bình Định.",
+      "so_benh_vien": 4,
+      "benh_vien": [
+        {
+          "id": "gia-lai-benh-vien-da-khoa-trung-tam-tinh-gia-lai-nguyen-benh-vien-da-khoa-tinh-binh-dinh",
+          "ten_benh_vien": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai (nguyên Bệnh viện Đa khoa tỉnh Bình Định)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Trung tâm tỉnh Gia Lai (nguyên Bệnh viện Đa khoa tỉnh Bình Định) - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "106 Nguyễn Huệ, Phường Quy Nhơn, Tỉnh Gia Lai",
+          "dien_thoai": "0256 3822 184",
+          "chuyen_khoa": "Đa khoa hạng I, quy mô ~1.600 giường; tim mạch, ngoại khoa, sản phụ khoa, nội tổng hợp, hồi sức cấp cứu, chẩn đoán hình ảnh kỹ thuật cao",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "gia-lai-benh-vien-da-khoa-gia-lai",
+          "ten_benh_vien": "Bệnh viện Đa khoa Gia Lai",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Gia Lai - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "132 Tôn Thất Tùng, Phường Pleiku, Tỉnh Gia Lai (TP. Pleiku cũ)",
+          "dien_thoai": "0942 675 115",
+          "chuyen_khoa": "Tim mạch - Nội tiết, Ung bướu, Thần kinh, Ngoại khoa, Sản phụ khoa, Gây mê - Hồi sức, Y học cổ truyền",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Khánh Hòa",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Khánh Hòa + Ninh Thuận.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "khanh-hoa-benh-vien-da-khoa-khanh-hoa-benh-vien-da-khoa-tinh-khanh-hoa",
+          "ten_benh_vien": "Bệnh viện Đa khoa Khánh Hòa (Bệnh viện Đa khoa tỉnh Khánh Hòa)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Khánh Hòa (Bệnh viện Đa khoa tỉnh Khánh Hòa) - Tuyến tỉnh (Bệnh viện hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "19 Yersin, phường Nha Trang, tỉnh Khánh Hòa",
+          "dien_thoai": "0258 3822 175",
+          "chuyen_khoa": "Tim mạch, Chấn thương chỉnh hình - Bỏng, Huyết học - Truyền máu, Tiết niệu, Sản phụ khoa, Ngoại tổng hợp, Nội khoa",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "khanh-hoa-benh-vien-da-khoa-ninh-thuan-benh-vien-da-khoa-tinh-ninh-thuan-cu",
+          "ten_benh_vien": "Bệnh viện Đa khoa Ninh Thuận (Bệnh viện Đa khoa tỉnh Ninh Thuận cũ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Ninh Thuận (Bệnh viện Đa khoa tỉnh Ninh Thuận cũ) - Tuyến tỉnh (BV đa khoa của tỉnh Ninh Thuận cũ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Nguyễn Văn Cừ, phường Ninh Chử, tỉnh Khánh Hòa (cơ sở 2: 46 Bác Ái, phường Đô Vinh)",
+          "dien_thoai": "0259 3831 799",
+          "chuyen_khoa": "Cấp cứu, Tim mạch can thiệp, Phụ sản, Nhi, Ngoại tổng hợp, Chấn thương chỉnh hình, Truyền nhiễm, Tai - Mũi - Họng, Mắt, Ung bướu - Y học hạt nhân, Y dược cổ truyền",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "khanh-hoa-benh-vien-da-lieu-tinh-khanh-hoa",
+          "ten_benh_vien": "Bệnh viện Da liễu tỉnh Khánh Hòa",
+          "ten_day_du_trong_nguon": "Bệnh viện Da liễu tỉnh Khánh Hòa - Chuyên khoa (Da liễu)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "165 Nguyễn Khuyến, phường Vĩnh Hải, Nha Trang, tỉnh Khánh Hòa",
+          "dien_thoai": null,
+          "chuyen_khoa": "Da liễu: khám và điều trị các bệnh về da, hoa liễu, thẩm mỹ da",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Lâm Đồng",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Lâm Đồng + Đắk Nông + Bình Thuận.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "lam-dong-benh-vien-da-khoa-tinh-lam-dong",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Lâm Đồng",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Lâm Đồng - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 01 Phạm Ngọc Thạch, Phường 6 (nay thuộc Phường Cam Ly), TP. Đà Lạt, Tỉnh Lâm Đồng",
+          "dien_thoai": "0263 3827528",
+          "chuyen_khoa": "Đa khoa hoàn chỉnh, Tim mạch, Ngoại, Nội, Hồi sức cấp cứu, Chẩn đoán hình ảnh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lam-dong-benh-vien-ii-lam-dong",
+          "ten_benh_vien": "Bệnh viện II Lâm Đồng",
+          "ten_day_du_trong_nguon": "Bệnh viện II Lâm Đồng - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "263 Trần Quốc Toản, Phường B'Lao (TP. Bảo Lộc cũ), Tỉnh Lâm Đồng",
+          "dien_thoai": "0263 3860088",
+          "chuyen_khoa": "Đa khoa, Ngoại, Nội, Sản, Nhi, Hồi sức cấp cứu (quy mô ~450 giường, phục vụ khu vực phía Nam tỉnh)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lam-dong-benh-vien-da-khoa-tinh-binh-thuan",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Bình Thuận",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Bình Thuận - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Đường Tôn Thất Bách, Phường Bình Thuận (TP. Phan Thiết cũ), Tỉnh Lâm Đồng",
+          "dien_thoai": "0252 3822733",
+          "chuyen_khoa": "Đa khoa với 24 khoa lâm sàng: Nội, Ngoại, Sản, Nhi, Tim mạch, Hồi sức tích cực - Chống độc, Mắt, Tai mũi họng, Răng hàm mặt",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "lam-dong-benh-vien-da-khoa-tinh-dak-nong",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Đắk Nông",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Đắk Nông - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Tổ 4, Phường Đông Gia Nghĩa (TP. Gia Nghĩa cũ), Tỉnh Lâm Đồng",
+          "dien_thoai": "0261 3259277",
+          "chuyen_khoa": "Đa khoa: Nội, Ngoại, Sản, Nhi, Xét nghiệm, Chẩn đoán hình ảnh (quy mô ~320 giường)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Đắk Lắk",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Đắk Lắk + Phú Yên.",
+      "so_benh_vien": 6,
+      "benh_vien": [
+        {
+          "id": "dak-lak-benh-vien-da-khoa-vung-tay-nguyen",
+          "ten_benh_vien": "Bệnh viện Đa khoa vùng Tây Nguyên",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa vùng Tây Nguyên - Tuyến tỉnh (hạng I, bệnh viện vùng Tây Nguyên)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "184 đường Trần Quý Cáp, phường Tự An, TP. Buôn Ma Thuột, Tỉnh Đắk Lắk",
+          "dien_thoai": "0262 3919009",
+          "chuyen_khoa": "Đa khoa hạng I tuyến vùng, Cấp cứu, Hồi sức tích cực, Ngoại tổng quát, Nội tim mạch, Chấn thương chỉnh hình, Ung bướu, Sản phụ khoa",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dak-lak-benh-vien-da-khoa-tinh-phu-yen-nay-thuoc-tinh-dak-lak-sau-sap-nhap",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Phú Yên (nay thuộc Tỉnh Đắk Lắk sau sáp nhập)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Phú Yên (nay thuộc Tỉnh Đắk Lắk sau sáp nhập) - Tuyến tỉnh (bệnh viện đa khoa của tỉnh Phú Yên cũ)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "15 Nguyễn Hữu Thọ, Phường 9, TP. Tuy Hòa, tỉnh Phú Yên (cũ)",
+          "dien_thoai": "0257 3823219",
+          "chuyen_khoa": "Đa khoa, Nội tim mạch, Ngoại tổng quát, Mắt, Tai Mũi Họng, Răng Hàm Mặt, Truyền nhiễm, Y học cổ truyền",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dak-lak-benh-vien-y-hoc-co-truyen-tinh-dak-lak",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền tỉnh Đắk Lắk",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền tỉnh Đắk Lắk - Chuyên khoa (Y học cổ truyền), tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "07 Nguyễn Chí Thanh, TP. Buôn Ma Thuột, Tỉnh Đắk Lắk",
+          "dien_thoai": "0262 3950418",
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, Châm cứu, Dưỡng sinh, kết hợp Đông - Tây y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Đồng Nai",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Đồng Nai + Bình Phước.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "dong-nai-benh-vien-da-khoa-dong-nai",
+          "ten_benh_vien": "Bệnh viện Đa khoa Đồng Nai",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Đồng Nai - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 02 đường Đồng Khởi, phường Tam Hiệp (Tam Hòa cũ), thành phố Biên Hòa, tỉnh Đồng Nai",
+          "dien_thoai": "1900 5199",
+          "chuyen_khoa": "Phụ sản, Chấn thương chỉnh hình, Nội tổng hợp, Tim mạch, Lọc máu - Thận nhân tạo, Chẩn đoán hình ảnh (CT 128/256, MRI 3 Tesla)",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-nai-benh-vien-da-khoa-thong-nhat-dong-nai",
+          "ten_benh_vien": "Bệnh viện Đa khoa Thống Nhất Đồng Nai",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Thống Nhất Đồng Nai - Tuyến tỉnh (hạng I)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 234 Quốc lộ 1, phường Long Bình (Tân Biên cũ), thành phố Biên Hòa, tỉnh Đồng Nai",
+          "dien_thoai": "1900 2345 95",
+          "chuyen_khoa": "Tim mạch can thiệp, Ngoại thần kinh, Ngoại tiết niệu, Gây mê hồi sức, Đa khoa chuyên sâu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-nai-benh-vien-da-khoa-tinh-binh-phuoc",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Bình Phước",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Bình Phước - Tuyến tỉnh (hạng II)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Quốc lộ 14, phường Tiến Thành, thành phố Đồng Xoài, tỉnh Bình Phước (cũ), nay thuộc tỉnh Đồng Nai",
+          "dien_thoai": "0271 3870 704",
+          "chuyen_khoa": "Cấp cứu, Hồi sức tích cực - Chống độc, Nội, Ngoại, Lão khoa, Chẩn đoán hình ảnh, Xét nghiệm",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-nai-benh-vien-y-hoc-co-truyen-tinh-binh-phuoc",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền tỉnh Bình Phước",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền tỉnh Bình Phước - Chuyên khoa (tuyến tỉnh)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Hẻm 21, đường Nguyễn Huệ, phường Tân Thiện, thành phố Đồng Xoài, tỉnh Bình Phước (cũ), nay thuộc tỉnh Đồng Nai",
+          "dien_thoai": "0271 3884 605",
+          "chuyen_khoa": "Y học cổ truyền, Châm cứu, Phục hồi chức năng, Dưỡng sinh, Nội đông y",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Tây Ninh",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Tây Ninh + Long An.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "tay-ninh-benh-vien-da-khoa-tinh-tay-ninh",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Tây Ninh",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Tây Ninh - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "326 Đường 30 Tháng 4, Khu phố 5, Phường Tân Ninh, Tỉnh Tây Ninh (địa bàn TP Tây Ninh cũ)",
+          "dien_thoai": "0276 3822145",
+          "chuyen_khoa": "Đa khoa, Cấp cứu 24/24, Nội, Ngoại, Sản, Nhi, Hồi sức tích cực",
+          "trang_thai_bhyt": "da_co_bang_chung_2026",
+          "chap_nhan_bhyt": true,
+          "nguon_bhyt": [
+            {
+              "url": "https://thuvienphapluat.vn/hoi-dap-phap-luat/danh-sach-co-so-kham-chua-benh-ban-dau-ngoai-tinh-tay-ninh-2026-chi-tiet-nhu-the-nao-138076311.html",
+              "nam": 2026,
+              "mo_ta": "Danh sách BHYT ban đầu tỉnh Tây Ninh 2026."
+            }
+          ],
+          "ghi_chu_bhyt": "Danh sách BHYT ban đầu tỉnh Tây Ninh 2026. Xác nhận lần cuối qua nguồn 2026; điều kiện thanh toán tùy hồ sơ và dịch vụ."
+        },
+        {
+          "id": "tay-ninh-benh-vien-da-khoa-long-an-benh-vien-da-khoa-tinh-long-an-cu",
+          "ten_benh_vien": "Bệnh viện Đa khoa Long An (Bệnh viện Đa khoa tỉnh Long An cũ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Long An (Bệnh viện Đa khoa tỉnh Long An cũ) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "211 Nguyễn Thông, Phường 3, TP Tân An, Long An (nay thuộc Tỉnh Tây Ninh)",
+          "dien_thoai": "0272 3826330",
+          "chuyen_khoa": "Đa khoa, Nội, Ngoại, Sản, Nhi, Cấp cứu, Hồi sức",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "tay-ninh-benh-vien-y-duoc-co-truyen-tay-ninh",
+          "ten_benh_vien": "Bệnh viện Y Dược Cổ Truyền Tây Ninh",
+          "ten_day_du_trong_nguon": "Bệnh viện Y Dược Cổ Truyền Tây Ninh - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "233 Đường Nguyễn Hữu Thọ, KP Hiệp Thạnh, Phường Hiệp Ninh, TP Tây Ninh, Tỉnh Tây Ninh",
+          "dien_thoai": "0276 3841183",
+          "chuyen_khoa": "Y học cổ truyền, Phục hồi chức năng, Châm cứu, Nội, Ngoại",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Vĩnh Long",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Vĩnh Long + Bến Tre + Trà Vinh.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "vinh-long-benh-vien-da-khoa-tinh-vinh-long",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Vĩnh Long",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Vĩnh Long - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "301 Trần Phú, Phường Phước Hậu (trước đây Phường 4, TP. Vĩnh Long), tỉnh Vĩnh Long",
+          "dien_thoai": "0270 3823520",
+          "chuyen_khoa": "Đa khoa hạng I: Cấp cứu, Nội, Ngoại tổng quát, Sản, Nhi, Nội soi tiêu hóa, Chẩn đoán hình ảnh, khám chữa bệnh theo yêu cầu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "vinh-long-benh-vien-nguyen-dinh-chieu-benh-vien-da-khoa-tinh-khu-vuc-ben-tre-cu",
+          "ten_benh_vien": "Bệnh viện Nguyễn Đình Chiểu (Bệnh viện Đa khoa tỉnh - khu vực Bến Tre cũ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Nguyễn Đình Chiểu (Bệnh viện Đa khoa tỉnh - khu vực Bến Tre cũ) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "109 Đoàn Hoàng Minh, Phường An Hội (trước đây Phường 5, TP. Bến Tre), tỉnh Vĩnh Long",
+          "dien_thoai": "0275 3817555",
+          "chuyen_khoa": "Đa khoa hạng I, quy mô ~1.398 giường, 36 khoa phòng: Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Tim mạch, Ngoại thần kinh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "vinh-long-benh-vien-da-khoa-tinh-tra-vinh-khu-vuc-tra-vinh-cu",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Trà Vinh (khu vực Trà Vinh cũ)",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Trà Vinh (khu vực Trà Vinh cũ) - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 27 Điện Biên Phủ, Phường 6, TP. Trà Vinh (cũ), tỉnh Vĩnh Long",
+          "dien_thoai": "0294 3862553",
+          "chuyen_khoa": "Đa khoa hạng II, ~776 giường, 18 khoa lâm sàng: Nội, Ngoại, Sản, Nhi, Cấp cứu, Cận lâm sàng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "vinh-long-benh-vien-y-duoc-co-truyen-tinh-vinh-long",
+          "ten_benh_vien": "Bệnh viện Y dược cổ truyền tỉnh Vĩnh Long",
+          "ten_day_du_trong_nguon": "Bệnh viện Y dược cổ truyền tỉnh Vĩnh Long - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 37 Trần Phú, Phường 4 (TP. Vĩnh Long cũ), tỉnh Vĩnh Long",
+          "dien_thoai": "0270 3823420",
+          "chuyen_khoa": "Y học cổ truyền: châm cứu, phục hồi chức năng, vật lý trị liệu, kết hợp y học cổ truyền và hiện đại",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Đồng Tháp",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Đồng Tháp + Tiền Giang.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "dong-thap-benh-vien-da-khoa-dong-thap",
+          "ten_benh_vien": "Bệnh viện Đa khoa Đồng Tháp",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Đồng Tháp - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 39 Nguyễn Văn Tre, Phường Mỹ Ngãi (cơ sở mới; trước thuộc xã Mỹ Tân, TP. Cao Lãnh), Tỉnh Đồng Tháp",
+          "dien_thoai": "0277 3851 130",
+          "chuyen_khoa": "Đa khoa hạng I (~1.000 giường); Ngoại khoa (phẫu thuật nội soi đại trực tràng, cắt u thận, cắt lách), Nội khoa (tiêu sợi huyết nhồi máu não cấp), Sản khoa, Chẩn đoán hình ảnh, Cấp cứu 24/7",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-thap-benh-vien-da-khoa-trung-tam-tien-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa Trung tâm Tiền Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Trung tâm Tiền Giang - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 315 Quốc lộ 1A, ấp Long Hưng, xã Phước Thạnh, TP. Mỹ Tho, Tỉnh Đồng Tháp (cơ sở mới; cơ sở cũ tại số 02 Hùng Vương, Phường 1)",
+          "dien_thoai": "0273 3872 363",
+          "chuyen_khoa": "Đa khoa hạng I (~780 giường); Ngoại tổng quát, Ngoại thần kinh, Ung bướu, Chấn thương chỉnh hình, Nội tim mạch, Nhi, Tai-Mũi-Họng, Cấp cứu 24/7",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-thap-benh-vien-da-khoa-khu-vuc-go-cong",
+          "ten_benh_vien": "Bệnh viện Đa khoa Khu vực Gò Công",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Khu vực Gò Công - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 93 Thủ Khoa Huân, KP4, Phường 5, Thị xã Gò Công (cũ), Tỉnh Đồng Tháp",
+          "dien_thoai": "0273 3841 617",
+          "chuyen_khoa": "Đa khoa hạng II tuyến khu vực phía Đông; Nội, Ngoại, Sản, Nhi, Cấp cứu, phục vụ khu vực Gò Công",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-thap-benh-vien-y-hoc-co-truyen-dong-thap",
+          "ten_benh_vien": "Bệnh viện Y học cổ truyền Đồng Tháp",
+          "ten_day_du_trong_nguon": "Bệnh viện Y học cổ truyền Đồng Tháp - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "TP. Cao Lãnh (cũ), Tỉnh Đồng Tháp (trực thuộc Sở Y tế)",
+          "dien_thoai": "0277 3854 364",
+          "chuyen_khoa": "Chuyên khoa Y học cổ truyền: châm cứu, phục hồi chức năng, điều trị kết hợp đông - tây y, dược liệu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "dong-thap-benh-vien-quan-y-120",
+          "ten_benh_vien": "Bệnh viện Quân y 120",
+          "ten_day_du_trong_nguon": "Bệnh viện Quân y 120 - Trung ương",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 518 Nguyễn Thị Thập, Phường 6, TP. Mỹ Tho, Tỉnh Đồng Tháp",
+          "dien_thoai": "0273 3873 489",
+          "chuyen_khoa": "Đa khoa hạng II trực thuộc Cục Hậu cần - Quân khu 9; Nội, Ngoại, Y học cổ truyền, phục vụ quân và dân",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh Cà Mau",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: Cà Mau + Bạc Liêu.",
+      "so_benh_vien": 5,
+      "benh_vien": [
+        {
+          "id": "ca-mau-benh-vien-da-khoa-tinh-ca-mau",
+          "ten_benh_vien": "Bệnh viện Đa khoa tỉnh Cà Mau",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa tỉnh Cà Mau - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 16 Hải Thượng Lãn Ông, Khóm 6, Phường 6, TP Cà Mau, tỉnh Cà Mau",
+          "dien_thoai": "0290 3831 015",
+          "chuyen_khoa": "Đa khoa, Ngoại tổng quát, Nội, Hồi sức cấp cứu, Tim mạch, Chấn thương chỉnh hình, Sản, Cận lâm sàng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ca-mau-benh-vien-da-khoa-bac-lieu",
+          "ten_benh_vien": "Bệnh viện Đa khoa Bạc Liêu",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Bạc Liêu - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 06 Nguyễn Huệ, Phường Bạc Liêu (Phường 3 cũ), tỉnh Cà Mau",
+          "dien_thoai": "0291 3822 285",
+          "chuyen_khoa": "Đa khoa, Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu, Cận lâm sàng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "ca-mau-benh-vien-da-khoa-cai-nuoc",
+          "ten_benh_vien": "Bệnh viện Đa khoa Cái Nước",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Cái Nước - Tuyến tỉnh (Đa khoa khu vực)",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Khóm 2, thị trấn Cái Nước, huyện Cái Nước (cũ), tỉnh Cà Mau",
+          "dien_thoai": null,
+          "chuyen_khoa": "Đa khoa khu vực, Nội, Ngoại, Sản, Nhi, Hồi sức cấp cứu",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    },
+    {
+      "ten": "Tỉnh An Giang",
+      "ghi_chu_sap_nhap": "Đơn vị hành chính mới sau sáp nhập 2025 - gồm: An Giang + Kiên Giang.",
+      "so_benh_vien": 7,
+      "benh_vien": [
+        {
+          "id": "an-giang-benh-vien-da-khoa-trung-tam-an-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa Trung tâm An Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Trung tâm An Giang - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "60 Ung Văn Khiêm, phường Mỹ Phước, TP Long Xuyên (khu vực An Giang cũ), Tỉnh An Giang",
+          "dien_thoai": "0296 3852989",
+          "chuyen_khoa": "Đa khoa hạng I, cấp chuyên sâu; Ngoại tổng quát, Nội, Tim mạch can thiệp, Hồi sức cấp cứu, Y học cổ truyền - Phục hồi chức năng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "an-giang-benh-vien-da-khoa-kien-giang",
+          "ten_benh_vien": "Bệnh viện Đa khoa Kiên Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Đa khoa Kiên Giang - Tuyến tỉnh",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 13, đường Nam Kỳ Khởi Nghĩa, phường Rạch Giá (khu vực Kiên Giang cũ), Tỉnh An Giang",
+          "dien_thoai": "02978 552002",
+          "chuyen_khoa": "Đa khoa tuyến tỉnh; Ngoại, Nội, Sản, Cấp cứu, Tim mạch, Ngoại thần kinh",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "an-giang-benh-vien-tim-mach-an-giang",
+          "ten_benh_vien": "Bệnh viện Tim mạch An Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Tim mạch An Giang - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 08 Nguyễn Du, phường Long Xuyên (khu vực An Giang cũ), Tỉnh An Giang",
+          "dien_thoai": "0296 3954832",
+          "chuyen_khoa": "Tim mạch, Tim mạch can thiệp, Nội tim mạch",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        },
+        {
+          "id": "an-giang-benh-vien-y-duoc-co-truyen-kien-giang",
+          "ten_benh_vien": "Bệnh viện Y dược cổ truyền Kiên Giang",
+          "ten_day_du_trong_nguon": "Bệnh viện Y dược cổ truyền Kiên Giang - Chuyên khoa",
+          "loai_hinh": "cong_lap_hoac_khac_chua_xac_minh",
+          "dia_chi": "Số 64 đường Đống Đa, phường Vĩnh Lạc, TP Rạch Giá (khu vực Kiên Giang cũ), Tỉnh An Giang",
+          "dien_thoai": "0297 3862023",
+          "chuyen_khoa": "Y học cổ truyền, Y dược cổ truyền, Phục hồi chức năng",
+          "trang_thai_bhyt": "chua_xac_minh",
+          "chap_nhan_bhyt": null,
+          "nguon_bhyt": [],
+          "ghi_chu_bhyt": "Không có thông tin hợp đồng BHYT trong file gốc; cần đối chiếu BHXH Việt Nam hoặc cơ sở."
+        }
+      ]
+    }
+  ]
+}

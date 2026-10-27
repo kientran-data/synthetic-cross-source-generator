@@ -1,0 +1,2764 @@
+{
+    "metadata": {
+        "purpose": "Danh mục tham chiếu tạo dữ liệu giả lập BHXH, không phải thông tin nhân sự thực tế",
+        "bls_source_file": "bls_jobs_vietnam.json",
+        "bls_occupation_total": 328,
+        "company_total": 12,
+        "matching_notes": [
+            "core_occupations được chọn theo hoạt động kinh doanh; shared_support_occupations là các nghề hỗ trợ có thể tồn tại ở nhiều lĩnh vực",
+            "Nếu employer là công ty mẹ/tập đoàn, các nghề thuộc công ty thành viên cần được gắn employer pháp nhân phù hợp trước khi dùng cho dữ liệu BHXH thực tế",
+            "Không suy ra nghề nghiệp thực tế từ mã ngành doanh nghiệp và không xem đây là danh mục tuyển dụng đã được xác minh",
+            "Chỉ các mã slug tồn tại trong file BLS gốc mới được phép xuất hiện",
+            "Các mã số thuế giữ nguyên dữ liệu mã số thuế từ code nguồn do người dùng cung cấp, chưa kiểm tra đối chiếu pháp lý"
+        ],
+        "default_core_weight": 0.8,
+        "default_shared_support_weight": 0.2,
+        "unique_occupations_in_mapping": 124,
+        "excluded_bls_occupations_count": 204
+    },
+    "shared_support_occupations": [
+        {
+            "slug": "accountants-and-auditors",
+            "title": "Kế toán viên và kiểm toán viên",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "budget-analysts",
+            "title": "Chuyên viên phân tích ngân sách",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "financial-analysts",
+            "title": "Chuyên viên phân tích tài chính",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "human-resources-specialists",
+            "title": "Chuyên viên nhân sự",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "compensation-benefits-and-job-analysis-specialists",
+            "title": "Chuyên viên lương thưởng, phúc lợi và phân tích công việc",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "compliance-officers",
+            "title": "Chuyên viên tuân thủ",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "project-management-specialists",
+            "title": "Chuyên viên quản lý dự án",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "purchasing-managers-buyers-and-purchasing-agents",
+            "title": "Quản lý thu mua và chuyên viên mua hàng",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "administrative-services-managers",
+            "title": "Quản lý hành chính và cơ sở vật chất",
+            "category": "management"
+        },
+        {
+            "slug": "human-resources-managers",
+            "title": "Quản lý nhân sự",
+            "category": "management"
+        },
+        {
+            "slug": "financial-managers",
+            "title": "Quản lý tài chính",
+            "category": "management"
+        },
+        {
+            "slug": "secretaries-and-administrative-assistants",
+            "title": "Thư ký và trợ lý hành chính",
+            "category": "office-and-administrative-support"
+        },
+        {
+            "slug": "general-office-clerks",
+            "title": "Nhân viên văn phòng",
+            "category": "office-and-administrative-support"
+        },
+        {
+            "slug": "customer-service-representatives",
+            "title": "Nhân viên chăm sóc khách hàng",
+            "category": "office-and-administrative-support"
+        },
+        {
+            "slug": "computer-support-specialists",
+            "title": "Chuyên viên hỗ trợ kỹ thuật máy tính",
+            "category": "computer-and-information-technology"
+        },
+        {
+            "slug": "training-and-development-specialists",
+            "title": "Chuyên viên đào tạo và phát triển",
+            "category": "business-and-financial"
+        },
+        {
+            "slug": "public-relations-specialists",
+            "title": "Chuyên viên quan hệ công chúng",
+            "category": "media-and-communication"
+        }
+    ],
+    "companies": [
+        {
+            "employer_name": "Tập đoàn Công nghiệp - Viễn thông Quân đội (Viettel)",
+            "employer_tax_token_from_user_code": "0100109106",
+            "primary_industry": "Viễn thông, CNTT, công nghệ cao và dịch vụ số",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://tuyendung.viettel.vn/recruitment-information/search?checkOrg=1&keywords=&lstOrgId=++++++++++++++++++++++++++++++++++++9007544&recruitmentInfomationId=40225",
+            "business_areas": [
+                {
+                    "area": "Viễn thông và hạ tầng mạng",
+                    "occupations": [
+                        {
+                            "slug": "computer-network-architects",
+                            "title": "Kiến trúc sư mạng máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "network-and-computer-systems-administrators",
+                            "title": "Quản trị viên mạng và hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị viễn thông",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "line-installers-and-repairers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa đường dây điện",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineers",
+                            "title": "Kỹ sư điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineering-technicians",
+                            "title": "Kỹ thuật viên điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "computer-support-specialists",
+                            "title": "Chuyên viên hỗ trợ kỹ thuật máy tính",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                },
+                {
+                    "area": "Phần mềm, dữ liệu, an ninh mạng",
+                    "occupations": [
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-programmers",
+                            "title": "Lập trình viên",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-systems-analysts",
+                            "title": "Chuyên viên phân tích hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "information-security-analysts",
+                            "title": "Chuyên viên phân tích an ninh thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "database-administrators",
+                            "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-and-information-research-scientists",
+                            "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "operations-research-analysts",
+                            "title": "Chuyên viên phân tích nghiên cứu vận trù",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "web-developers",
+                            "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                },
+                {
+                    "area": "Nghiên cứu và chế tạo thiết bị",
+                    "occupations": [
+                        {
+                            "slug": "computer-hardware-engineers",
+                            "title": "Kỹ sư phần cứng máy tính",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineers",
+                            "title": "Kỹ sư điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-engineers",
+                            "title": "Kỹ sư công nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-designers",
+                            "title": "Nhà thiết kế công nghiệp",
+                            "category": "arts-and-design"
+                        },
+                        {
+                            "slug": "quality-control-inspectors",
+                            "title": "Nhân viên kiểm tra chất lượng",
+                            "category": "production"
+                        }
+                    ]
+                },
+                {
+                    "area": "Vận chuyển và dịch vụ khách hàng",
+                    "occupations": [
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "transportation-storage-and-distribution-managers",
+                            "title": "Quản lý vận tải, kho bãi và phân phối",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "customer-service-representatives",
+                            "title": "Nhân viên chăm sóc khách hàng",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "sales-engineers",
+                            "title": "Kỹ sư kinh doanh",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "market-research-analysts",
+                            "title": "Chuyên viên nghiên cứu thị trường",
+                            "category": "business-and-financial"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "computer-network-architects",
+                    "title": "Kiến trúc sư mạng máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "network-and-computer-systems-administrators",
+                    "title": "Quản trị viên mạng và hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị viễn thông",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "line-installers-and-repairers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa đường dây điện",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "electrical-and-electronics-engineers",
+                    "title": "Kỹ sư điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "electrical-and-electronics-engineering-technicians",
+                    "title": "Kỹ thuật viên điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "computer-support-specialists",
+                    "title": "Chuyên viên hỗ trợ kỹ thuật máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-programmers",
+                    "title": "Lập trình viên",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "title": "Chuyên viên phân tích hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "information-security-analysts",
+                    "title": "Chuyên viên phân tích an ninh thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "database-administrators",
+                    "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-and-information-research-scientists",
+                    "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "operations-research-analysts",
+                    "title": "Chuyên viên phân tích nghiên cứu vận trù",
+                    "category": "math"
+                },
+                {
+                    "slug": "web-developers",
+                    "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-hardware-engineers",
+                    "title": "Kỹ sư phần cứng máy tính",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-engineers",
+                    "title": "Kỹ sư công nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-designers",
+                    "title": "Nhà thiết kế công nghiệp",
+                    "category": "arts-and-design"
+                },
+                {
+                    "slug": "quality-control-inspectors",
+                    "title": "Nhân viên kiểm tra chất lượng",
+                    "category": "production"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "transportation-storage-and-distribution-managers",
+                    "title": "Quản lý vận tải, kho bãi và phân phối",
+                    "category": "management"
+                },
+                {
+                    "slug": "customer-service-representatives",
+                    "title": "Nhân viên chăm sóc khách hàng",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "sales-engineers",
+                    "title": "Kỹ sư kinh doanh",
+                    "category": "sales"
+                },
+                {
+                    "slug": "market-research-analysts",
+                    "title": "Chuyên viên nghiên cứu thị trường",
+                    "category": "business-and-financial"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 25
+        },
+        {
+            "employer_name": "Tập đoàn Dầu khí Việt Nam (PVN)",
+            "employer_tax_token_from_user_code": "0100104714",
+            "primary_industry": "Dầu khí, công nghiệp khí, lọc hóa dầu và năng lượng",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://pvn.vn/gioi-thieu",
+            "business_areas": [
+                {
+                    "area": "Thăm dò và khai thác",
+                    "occupations": [
+                        {
+                            "slug": "petroleum-engineers",
+                            "title": "Kỹ sư dầu khí",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "mining-and-geological-engineers",
+                            "title": "Kỹ sư khai thác mỏ và địa chất",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "geological-and-petroleum-technicians",
+                            "title": "Kỹ thuật viên địa chất và thủy văn",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "geoscientists",
+                            "title": "Nhà khoa học địa chất",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "oil-and-gas-workers",
+                            "title": "Công nhân khai thác dầu khí",
+                            "category": "construction-and-extraction"
+                        }
+                    ]
+                },
+                {
+                    "area": "Chế biến, vận hành và năng lượng",
+                    "occupations": [
+                        {
+                            "slug": "chemical-engineers",
+                            "title": "Kỹ sư hóa học",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "chemists-and-materials-scientists",
+                            "title": "Nhà hóa học và khoa học vật liệu",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "mechanical-engineers",
+                            "title": "Kỹ sư cơ khí",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-engineers",
+                            "title": "Kỹ sư công nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "power-plant-operators-distributors-and-dispatchers",
+                            "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                            "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "electricians",
+                            "title": "Thợ điện",
+                            "category": "construction-and-extraction"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineers",
+                            "title": "Kỹ sư điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        }
+                    ]
+                },
+                {
+                    "area": "An toàn và môi trường",
+                    "occupations": [
+                        {
+                            "slug": "health-and-safety-engineers",
+                            "title": "Kỹ sư an toàn và sức khỏe nghề nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "occupational-health-and-safety-specialists-and-technicians",
+                            "title": "Chuyên viên và kỹ thuật viên an toàn, vệ sinh lao động",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "environmental-engineers",
+                            "title": "Kỹ sư môi trường",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "environmental-scientists-and-specialists",
+                            "title": "Chuyên gia khoa học môi trường",
+                            "category": "life-physical-and-social-science"
+                        }
+                    ]
+                },
+                {
+                    "area": "Dự án và cung ứng",
+                    "occupations": [
+                        {
+                            "slug": "project-management-specialists",
+                            "title": "Chuyên viên quản lý dự án",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "cost-estimators",
+                            "title": "Chuyên viên dự toán chi phí",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "purchasing-managers-buyers-and-purchasing-agents",
+                            "title": "Quản lý thu mua và chuyên viên mua hàng",
+                            "category": "business-and-financial"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "petroleum-engineers",
+                    "title": "Kỹ sư dầu khí",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "mining-and-geological-engineers",
+                    "title": "Kỹ sư khai thác mỏ và địa chất",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "geological-and-petroleum-technicians",
+                    "title": "Kỹ thuật viên địa chất và thủy văn",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "geoscientists",
+                    "title": "Nhà khoa học địa chất",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "oil-and-gas-workers",
+                    "title": "Công nhân khai thác dầu khí",
+                    "category": "construction-and-extraction"
+                },
+                {
+                    "slug": "chemical-engineers",
+                    "title": "Kỹ sư hóa học",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "chemists-and-materials-scientists",
+                    "title": "Nhà hóa học và khoa học vật liệu",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "mechanical-engineers",
+                    "title": "Kỹ sư cơ khí",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-engineers",
+                    "title": "Kỹ sư công nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "power-plant-operators-distributors-and-dispatchers",
+                    "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                    "category": "production"
+                },
+                {
+                    "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                    "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "electricians",
+                    "title": "Thợ điện",
+                    "category": "construction-and-extraction"
+                },
+                {
+                    "slug": "electrical-and-electronics-engineers",
+                    "title": "Kỹ sư điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "health-and-safety-engineers",
+                    "title": "Kỹ sư an toàn và sức khỏe nghề nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "occupational-health-and-safety-specialists-and-technicians",
+                    "title": "Chuyên viên và kỹ thuật viên an toàn, vệ sinh lao động",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "environmental-engineers",
+                    "title": "Kỹ sư môi trường",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "environmental-scientists-and-specialists",
+                    "title": "Chuyên gia khoa học môi trường",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "project-management-specialists",
+                    "title": "Chuyên viên quản lý dự án",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "cost-estimators",
+                    "title": "Chuyên viên dự toán chi phí",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "purchasing-managers-buyers-and-purchasing-agents",
+                    "title": "Quản lý thu mua và chuyên viên mua hàng",
+                    "category": "business-and-financial"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 21
+        },
+        {
+            "employer_name": "Tập đoàn Điện lực Việt Nam (EVN)",
+            "employer_tax_token_from_user_code": "0100100079",
+            "primary_industry": "Sản xuất, truyền tải và phân phối điện",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://www.evn.com.vn/vi-VN/tong-quan/Gioi-thieu-60-3002",
+            "business_areas": [
+                {
+                    "area": "Vận hành hệ thống điện",
+                    "occupations": [
+                        {
+                            "slug": "electrical-and-electronics-engineers",
+                            "title": "Kỹ sư điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineering-technicians",
+                            "title": "Kỹ thuật viên điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "power-plant-operators-distributors-and-dispatchers",
+                            "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "line-installers-and-repairers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa đường dây điện",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "electricians",
+                            "title": "Thợ điện",
+                            "category": "construction-and-extraction"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-installers-and-repairers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị điện, điện tử",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Bảo trì, xây dựng công trình điện",
+                    "occupations": [
+                        {
+                            "slug": "mechanical-engineers",
+                            "title": "Kỹ sư cơ khí",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                            "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "electro-mechanical-technicians",
+                            "title": "Kỹ thuật viên cơ điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "construction-managers",
+                            "title": "Quản lý xây dựng",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "civil-engineers",
+                            "title": "Kỹ sư xây dựng",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "calibration-technologists-and-technicians",
+                            "title": "Kỹ thuật viên hiệu chuẩn thiết bị",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Năng lượng mới và điều độ",
+                    "occupations": [
+                        {
+                            "slug": "solar-photovoltaic-installers",
+                            "title": "Kỹ thuật viên lắp đặt điện mặt trời",
+                            "category": "construction-and-extraction"
+                        },
+                        {
+                            "slug": "wind-turbine-technicians",
+                            "title": "Kỹ thuật viên tuabin gió",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "industrial-engineers",
+                            "title": "Kỹ sư công nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "computer-systems-analysts",
+                            "title": "Chuyên viên phân tích hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "network-and-computer-systems-administrators",
+                            "title": "Quản trị viên mạng và hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "electrical-and-electronics-engineers",
+                    "title": "Kỹ sư điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "electrical-and-electronics-engineering-technicians",
+                    "title": "Kỹ thuật viên điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "power-plant-operators-distributors-and-dispatchers",
+                    "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                    "category": "production"
+                },
+                {
+                    "slug": "line-installers-and-repairers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa đường dây điện",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "electricians",
+                    "title": "Thợ điện",
+                    "category": "construction-and-extraction"
+                },
+                {
+                    "slug": "electrical-and-electronics-installers-and-repairers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị điện, điện tử",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "mechanical-engineers",
+                    "title": "Kỹ sư cơ khí",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                    "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "electro-mechanical-technicians",
+                    "title": "Kỹ thuật viên cơ điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "construction-managers",
+                    "title": "Quản lý xây dựng",
+                    "category": "management"
+                },
+                {
+                    "slug": "civil-engineers",
+                    "title": "Kỹ sư xây dựng",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "calibration-technologists-and-technicians",
+                    "title": "Kỹ thuật viên hiệu chuẩn thiết bị",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "solar-photovoltaic-installers",
+                    "title": "Kỹ thuật viên lắp đặt điện mặt trời",
+                    "category": "construction-and-extraction"
+                },
+                {
+                    "slug": "wind-turbine-technicians",
+                    "title": "Kỹ thuật viên tuabin gió",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "industrial-engineers",
+                    "title": "Kỹ sư công nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "title": "Chuyên viên phân tích hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "network-and-computer-systems-administrators",
+                    "title": "Quản trị viên mạng và hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 17
+        },
+        {
+            "employer_name": "Công ty Cổ phần Sữa Việt Nam (Vinamilk)",
+            "employer_tax_token_from_user_code": "0300588569",
+            "primary_industry": "Sản xuất sữa, thực phẩm, đồ uống và chăn nuôi bò sữa",
+            "is_group_or_has_subsidiaries": false,
+            "reference_url": "https://www.vinamilk.com.vn/en/about-us/",
+            "business_areas": [
+                {
+                    "area": "Chế biến sữa và kiểm soát chất lượng",
+                    "occupations": [
+                        {
+                            "slug": "agricultural-and-food-scientists",
+                            "title": "Nhà khoa học nông nghiệp và thực phẩm",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "agricultural-and-food-science-technicians",
+                            "title": "Kỹ thuật viên nông nghiệp và khoa học thực phẩm",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "food-and-tobacco-processing-workers",
+                            "title": "Công nhân vận hành thiết bị chế biến thực phẩm",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "quality-control-inspectors",
+                            "title": "Nhân viên kiểm tra chất lượng",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "microbiologists",
+                            "title": "Nhà vi sinh vật học",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "chemical-technicians",
+                            "title": "Kỹ thuật viên hóa học",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "industrial-production-managers",
+                            "title": "Quản lý sản xuất công nghiệp",
+                            "category": "management"
+                        }
+                    ]
+                },
+                {
+                    "area": "Trang trại và nghiên cứu dinh dưỡng",
+                    "occupations": [
+                        {
+                            "slug": "agricultural-workers",
+                            "title": "Lao động nông nghiệp",
+                            "category": "farming-fishing-and-forestry"
+                        },
+                        {
+                            "slug": "veterinarians",
+                            "title": "Bác sĩ thú y",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "veterinary-technologists-and-technicians",
+                            "title": "Kỹ thuật viên thú y",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "dietitians-and-nutritionists",
+                            "title": "Chuyên gia dinh dưỡng",
+                            "category": "healthcare"
+                        }
+                    ]
+                },
+                {
+                    "area": "Phân phối và vận hành",
+                    "occupations": [
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "material-moving-machine-operators",
+                            "title": "Người vận hành máy nâng và thiết bị vận chuyển hàng",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                            "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "wholesale-and-manufacturing-sales-representatives",
+                            "title": "Nhân viên kinh doanh bán buôn và sản xuất",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "market-research-analysts",
+                            "title": "Chuyên viên nghiên cứu thị trường",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "advertising-promotions-and-marketing-managers",
+                            "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                            "category": "management"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "agricultural-and-food-scientists",
+                    "title": "Nhà khoa học nông nghiệp và thực phẩm",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "agricultural-and-food-science-technicians",
+                    "title": "Kỹ thuật viên nông nghiệp và khoa học thực phẩm",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "food-and-tobacco-processing-workers",
+                    "title": "Công nhân vận hành thiết bị chế biến thực phẩm",
+                    "category": "production"
+                },
+                {
+                    "slug": "quality-control-inspectors",
+                    "title": "Nhân viên kiểm tra chất lượng",
+                    "category": "production"
+                },
+                {
+                    "slug": "microbiologists",
+                    "title": "Nhà vi sinh vật học",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "chemical-technicians",
+                    "title": "Kỹ thuật viên hóa học",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "industrial-production-managers",
+                    "title": "Quản lý sản xuất công nghiệp",
+                    "category": "management"
+                },
+                {
+                    "slug": "agricultural-workers",
+                    "title": "Lao động nông nghiệp",
+                    "category": "farming-fishing-and-forestry"
+                },
+                {
+                    "slug": "veterinarians",
+                    "title": "Bác sĩ thú y",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "veterinary-technologists-and-technicians",
+                    "title": "Kỹ thuật viên thú y",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "dietitians-and-nutritionists",
+                    "title": "Chuyên gia dinh dưỡng",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "material-moving-machine-operators",
+                    "title": "Người vận hành máy nâng và thiết bị vận chuyển hàng",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                    "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "wholesale-and-manufacturing-sales-representatives",
+                    "title": "Nhân viên kinh doanh bán buôn và sản xuất",
+                    "category": "sales"
+                },
+                {
+                    "slug": "market-research-analysts",
+                    "title": "Chuyên viên nghiên cứu thị trường",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "advertising-promotions-and-marketing-managers",
+                    "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                    "category": "management"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 17
+        },
+        {
+            "employer_name": "Tập đoàn Vingroup - Công ty CP",
+            "employer_tax_token_from_user_code": "0101245486",
+            "primary_industry": "Đa ngành: công nghệ, công nghiệp, bất động sản, du lịch và dịch vụ",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://vingroup.net/vi/linh-vuc-hoat-dong/cong-nghe-br-cong-nghiep",
+            "business_areas": [
+                {
+                    "area": "Công nghệ, ô tô và sản xuất",
+                    "occupations": [
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-programmers",
+                            "title": "Lập trình viên",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "information-security-analysts",
+                            "title": "Chuyên viên phân tích an ninh thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-engineers",
+                            "title": "Kỹ sư điện và điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "mechanical-engineers",
+                            "title": "Kỹ sư cơ khí",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-engineers",
+                            "title": "Kỹ sư công nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "automotive-service-technicians-and-mechanics",
+                            "title": "Kỹ thuật viên và thợ sửa chữa ô tô",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "industrial-production-managers",
+                            "title": "Quản lý sản xuất công nghiệp",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "quality-control-inspectors",
+                            "title": "Nhân viên kiểm tra chất lượng",
+                            "category": "production"
+                        }
+                    ]
+                },
+                {
+                    "area": "Bất động sản và xây dựng",
+                    "occupations": [
+                        {
+                            "slug": "architects",
+                            "title": "Kiến trúc sư",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "civil-engineers",
+                            "title": "Kỹ sư xây dựng",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "construction-managers",
+                            "title": "Quản lý xây dựng",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "urban-and-regional-planners",
+                            "title": "Chuyên gia quy hoạch đô thị và vùng",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "property-real-estate-and-community-association-managers",
+                            "title": "Quản lý bất động sản và tòa nhà",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "real-estate-brokers-and-sales-agents",
+                            "title": "Môi giới và nhân viên kinh doanh bất động sản",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "landscape-architects",
+                            "title": "Kiến trúc sư cảnh quan",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "interior-designers",
+                            "title": "Nhà thiết kế nội thất",
+                            "category": "arts-and-design"
+                        }
+                    ]
+                },
+                {
+                    "area": "Du lịch, khách sạn và dịch vụ",
+                    "occupations": [
+                        {
+                            "slug": "lodging-managers",
+                            "title": "Quản lý khách sạn và cơ sở lưu trú",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "food-service-managers",
+                            "title": "Quản lý nhà hàng và dịch vụ ăn uống",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "concierges",
+                            "title": "Nhân viên hỗ trợ và chăm sóc khách hàng tại khách sạn",
+                            "category": "personal-care-and-service"
+                        },
+                        {
+                            "slug": "recreation-workers",
+                            "title": "Nhân viên tổ chức hoạt động vui chơi, giải trí",
+                            "category": "personal-care-and-service"
+                        },
+                        {
+                            "slug": "tour-and-travel-guides",
+                            "title": "Hướng dẫn viên du lịch",
+                            "category": "personal-care-and-service"
+                        },
+                        {
+                            "slug": "chefs-and-head-cooks",
+                            "title": "Bếp trưởng và đầu bếp chính",
+                            "category": "food-preparation-and-serving"
+                        }
+                    ]
+                },
+                {
+                    "area": "Y tế trong hệ sinh thái",
+                    "occupations": [
+                        {
+                            "slug": "physicians-and-surgeons",
+                            "title": "Bác sĩ và bác sĩ phẫu thuật",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "registered-nurses",
+                            "title": "Điều dưỡng viên",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "medical-and-health-services-managers",
+                            "title": "Quản lý cơ sở và dịch vụ y tế",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "pharmacists",
+                            "title": "Dược sĩ",
+                            "category": "healthcare"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-programmers",
+                    "title": "Lập trình viên",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "information-security-analysts",
+                    "title": "Chuyên viên phân tích an ninh thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "electrical-and-electronics-engineers",
+                    "title": "Kỹ sư điện và điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "mechanical-engineers",
+                    "title": "Kỹ sư cơ khí",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-engineers",
+                    "title": "Kỹ sư công nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "automotive-service-technicians-and-mechanics",
+                    "title": "Kỹ thuật viên và thợ sửa chữa ô tô",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "industrial-production-managers",
+                    "title": "Quản lý sản xuất công nghiệp",
+                    "category": "management"
+                },
+                {
+                    "slug": "quality-control-inspectors",
+                    "title": "Nhân viên kiểm tra chất lượng",
+                    "category": "production"
+                },
+                {
+                    "slug": "architects",
+                    "title": "Kiến trúc sư",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "civil-engineers",
+                    "title": "Kỹ sư xây dựng",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "construction-managers",
+                    "title": "Quản lý xây dựng",
+                    "category": "management"
+                },
+                {
+                    "slug": "urban-and-regional-planners",
+                    "title": "Chuyên gia quy hoạch đô thị và vùng",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "property-real-estate-and-community-association-managers",
+                    "title": "Quản lý bất động sản và tòa nhà",
+                    "category": "management"
+                },
+                {
+                    "slug": "real-estate-brokers-and-sales-agents",
+                    "title": "Môi giới và nhân viên kinh doanh bất động sản",
+                    "category": "sales"
+                },
+                {
+                    "slug": "landscape-architects",
+                    "title": "Kiến trúc sư cảnh quan",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "interior-designers",
+                    "title": "Nhà thiết kế nội thất",
+                    "category": "arts-and-design"
+                },
+                {
+                    "slug": "lodging-managers",
+                    "title": "Quản lý khách sạn và cơ sở lưu trú",
+                    "category": "management"
+                },
+                {
+                    "slug": "food-service-managers",
+                    "title": "Quản lý nhà hàng và dịch vụ ăn uống",
+                    "category": "management"
+                },
+                {
+                    "slug": "concierges",
+                    "title": "Nhân viên hỗ trợ và chăm sóc khách hàng tại khách sạn",
+                    "category": "personal-care-and-service"
+                },
+                {
+                    "slug": "recreation-workers",
+                    "title": "Nhân viên tổ chức hoạt động vui chơi, giải trí",
+                    "category": "personal-care-and-service"
+                },
+                {
+                    "slug": "tour-and-travel-guides",
+                    "title": "Hướng dẫn viên du lịch",
+                    "category": "personal-care-and-service"
+                },
+                {
+                    "slug": "chefs-and-head-cooks",
+                    "title": "Bếp trưởng và đầu bếp chính",
+                    "category": "food-preparation-and-serving"
+                },
+                {
+                    "slug": "physicians-and-surgeons",
+                    "title": "Bác sĩ và bác sĩ phẫu thuật",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "registered-nurses",
+                    "title": "Điều dưỡng viên",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "medical-and-health-services-managers",
+                    "title": "Quản lý cơ sở và dịch vụ y tế",
+                    "category": "management"
+                },
+                {
+                    "slug": "pharmacists",
+                    "title": "Dược sĩ",
+                    "category": "healthcare"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 28
+        },
+        {
+            "employer_name": "Công ty Cổ phần FPT",
+            "employer_tax_token_from_user_code": "0101248141",
+            "primary_industry": "Công nghệ thông tin, viễn thông, giáo dục và chuyển đổi số",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://fpt.com/vi/he-sinh-thai-fpt/cong-ty-thanh-vien",
+            "business_areas": [
+                {
+                    "area": "Công nghệ thông tin và giải pháp số",
+                    "occupations": [
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-programmers",
+                            "title": "Lập trình viên",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "web-developers",
+                            "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "database-administrators",
+                            "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-systems-analysts",
+                            "title": "Chuyên viên phân tích hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "information-security-analysts",
+                            "title": "Chuyên viên phân tích an ninh thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "computer-and-information-research-scientists",
+                            "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-network-architects",
+                            "title": "Kiến trúc sư mạng máy tính",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                },
+                {
+                    "area": "Viễn thông và tư vấn",
+                    "occupations": [
+                        {
+                            "slug": "network-and-computer-systems-administrators",
+                            "title": "Quản trị viên mạng và hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị viễn thông",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "management-analysts",
+                            "title": "Chuyên viên phân tích quản trị và tư vấn quản lý",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "sales-engineers",
+                            "title": "Kỹ sư kinh doanh",
+                            "category": "sales"
+                        }
+                    ]
+                },
+                {
+                    "area": "Giáo dục trong hệ sinh thái",
+                    "occupations": [
+                        {
+                            "slug": "postsecondary-teachers",
+                            "title": "Giảng viên đại học và cao đẳng",
+                            "category": "education-training-and-library"
+                        },
+                        {
+                            "slug": "career-and-technical-education-teachers",
+                            "title": "Giáo viên giáo dục nghề nghiệp và kỹ thuật",
+                            "category": "education-training-and-library"
+                        },
+                        {
+                            "slug": "training-and-development-specialists",
+                            "title": "Chuyên viên đào tạo và phát triển",
+                            "category": "business-and-financial"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-programmers",
+                    "title": "Lập trình viên",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "web-developers",
+                    "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "database-administrators",
+                    "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "title": "Chuyên viên phân tích hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "information-security-analysts",
+                    "title": "Chuyên viên phân tích an ninh thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "computer-and-information-research-scientists",
+                    "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-network-architects",
+                    "title": "Kiến trúc sư mạng máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "network-and-computer-systems-administrators",
+                    "title": "Quản trị viên mạng và hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "telecommunications-equipment-installers-and-repairers-except-line-installers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị viễn thông",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "management-analysts",
+                    "title": "Chuyên viên phân tích quản trị và tư vấn quản lý",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "sales-engineers",
+                    "title": "Kỹ sư kinh doanh",
+                    "category": "sales"
+                },
+                {
+                    "slug": "postsecondary-teachers",
+                    "title": "Giảng viên đại học và cao đẳng",
+                    "category": "education-training-and-library"
+                },
+                {
+                    "slug": "career-and-technical-education-teachers",
+                    "title": "Giáo viên giáo dục nghề nghiệp và kỹ thuật",
+                    "category": "education-training-and-library"
+                },
+                {
+                    "slug": "training-and-development-specialists",
+                    "title": "Chuyên viên đào tạo và phát triển",
+                    "category": "business-and-financial"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 16
+        },
+        {
+            "employer_name": "Tập đoàn Masan",
+            "employer_tax_token_from_user_code": "0303576603",
+            "primary_industry": "Hàng tiêu dùng nhanh, chế biến thực phẩm và bán lẻ",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://www.masangroup.com/vi/our-business/",
+            "business_areas": [
+                {
+                    "area": "Thực phẩm, đồ uống, hàng tiêu dùng",
+                    "occupations": [
+                        {
+                            "slug": "agricultural-and-food-scientists",
+                            "title": "Nhà khoa học nông nghiệp và thực phẩm",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "agricultural-and-food-science-technicians",
+                            "title": "Kỹ thuật viên nông nghiệp và khoa học thực phẩm",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "food-and-tobacco-processing-workers",
+                            "title": "Công nhân vận hành thiết bị chế biến thực phẩm",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "quality-control-inspectors",
+                            "title": "Nhân viên kiểm tra chất lượng",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "industrial-production-managers",
+                            "title": "Quản lý sản xuất công nghiệp",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "chemical-technicians",
+                            "title": "Kỹ thuật viên hóa học",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "market-research-analysts",
+                            "title": "Chuyên viên nghiên cứu thị trường",
+                            "category": "business-and-financial"
+                        }
+                    ]
+                },
+                {
+                    "area": "Bán lẻ và chuỗi cửa hàng",
+                    "occupations": [
+                        {
+                            "slug": "retail-sales-workers",
+                            "title": "Nhân viên bán lẻ",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "cashiers",
+                            "title": "Thu ngân",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "sales-managers",
+                            "title": "Quản lý kinh doanh",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "purchasing-managers-buyers-and-purchasing-agents",
+                            "title": "Quản lý thu mua và chuyên viên mua hàng",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "customer-service-representatives",
+                            "title": "Nhân viên chăm sóc khách hàng",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "material-recording-clerks",
+                            "title": "Nhân viên quản lý chứng từ và kho",
+                            "category": "office-and-administrative-support"
+                        }
+                    ]
+                },
+                {
+                    "area": "Chăn nuôi và chế biến thịt",
+                    "occupations": [
+                        {
+                            "slug": "agricultural-workers",
+                            "title": "Lao động nông nghiệp",
+                            "category": "farming-fishing-and-forestry"
+                        },
+                        {
+                            "slug": "veterinarians",
+                            "title": "Bác sĩ thú y",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "butchers-and-meat-cutters",
+                            "title": "Thợ giết mổ và sơ chế thịt",
+                            "category": "production"
+                        }
+                    ]
+                },
+                {
+                    "area": "Truyền thông và phát triển thị trường",
+                    "occupations": [
+                        {
+                            "slug": "advertising-promotions-and-marketing-managers",
+                            "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "graphic-designers",
+                            "title": "Nhà thiết kế đồ họa",
+                            "category": "arts-and-design"
+                        },
+                        {
+                            "slug": "public-relations-specialists",
+                            "title": "Chuyên viên quan hệ công chúng",
+                            "category": "media-and-communication"
+                        },
+                        {
+                            "slug": "wholesale-and-manufacturing-sales-representatives",
+                            "title": "Nhân viên kinh doanh bán buôn và sản xuất",
+                            "category": "sales"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "agricultural-and-food-scientists",
+                    "title": "Nhà khoa học nông nghiệp và thực phẩm",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "agricultural-and-food-science-technicians",
+                    "title": "Kỹ thuật viên nông nghiệp và khoa học thực phẩm",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "food-and-tobacco-processing-workers",
+                    "title": "Công nhân vận hành thiết bị chế biến thực phẩm",
+                    "category": "production"
+                },
+                {
+                    "slug": "quality-control-inspectors",
+                    "title": "Nhân viên kiểm tra chất lượng",
+                    "category": "production"
+                },
+                {
+                    "slug": "industrial-production-managers",
+                    "title": "Quản lý sản xuất công nghiệp",
+                    "category": "management"
+                },
+                {
+                    "slug": "chemical-technicians",
+                    "title": "Kỹ thuật viên hóa học",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "market-research-analysts",
+                    "title": "Chuyên viên nghiên cứu thị trường",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "retail-sales-workers",
+                    "title": "Nhân viên bán lẻ",
+                    "category": "sales"
+                },
+                {
+                    "slug": "cashiers",
+                    "title": "Thu ngân",
+                    "category": "sales"
+                },
+                {
+                    "slug": "sales-managers",
+                    "title": "Quản lý kinh doanh",
+                    "category": "management"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "purchasing-managers-buyers-and-purchasing-agents",
+                    "title": "Quản lý thu mua và chuyên viên mua hàng",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "customer-service-representatives",
+                    "title": "Nhân viên chăm sóc khách hàng",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "material-recording-clerks",
+                    "title": "Nhân viên quản lý chứng từ và kho",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "agricultural-workers",
+                    "title": "Lao động nông nghiệp",
+                    "category": "farming-fishing-and-forestry"
+                },
+                {
+                    "slug": "veterinarians",
+                    "title": "Bác sĩ thú y",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "butchers-and-meat-cutters",
+                    "title": "Thợ giết mổ và sơ chế thịt",
+                    "category": "production"
+                },
+                {
+                    "slug": "advertising-promotions-and-marketing-managers",
+                    "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                    "category": "management"
+                },
+                {
+                    "slug": "graphic-designers",
+                    "title": "Nhà thiết kế đồ họa",
+                    "category": "arts-and-design"
+                },
+                {
+                    "slug": "public-relations-specialists",
+                    "title": "Chuyên viên quan hệ công chúng",
+                    "category": "media-and-communication"
+                },
+                {
+                    "slug": "wholesale-and-manufacturing-sales-representatives",
+                    "title": "Nhân viên kinh doanh bán buôn và sản xuất",
+                    "category": "sales"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 21
+        },
+        {
+            "employer_name": "Công ty Cổ phần Thép Hòa Phát",
+            "employer_tax_token_from_user_code": "0900189284",
+            "primary_industry": "Luyện kim, sản xuất thép và sản phẩm kim loại",
+            "is_group_or_has_subsidiaries": false,
+            "reference_url": "https://thep.hoaphat.com.vn/gioi-thieu",
+            "business_areas": [
+                {
+                    "area": "Luyện kim và gia công thép",
+                    "occupations": [
+                        {
+                            "slug": "materials-engineers",
+                            "title": "Kỹ sư vật liệu",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "industrial-engineers",
+                            "title": "Kỹ sư công nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "mechanical-engineers",
+                            "title": "Kỹ sư cơ khí",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "machinists-and-tool-and-die-makers",
+                            "title": "Thợ gia công cơ khí và chế tạo khuôn mẫu",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "metal-and-plastic-machine-workers",
+                            "title": "Công nhân vận hành máy gia công kim loại và nhựa",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "welders-cutters-solderers-and-brazers",
+                            "title": "Thợ hàn, cắt và hàn thiếc",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "assemblers-and-fabricators",
+                            "title": "Công nhân lắp ráp và chế tạo",
+                            "category": "production"
+                        }
+                    ]
+                },
+                {
+                    "area": "Vận hành và bảo trì nhà máy",
+                    "occupations": [
+                        {
+                            "slug": "industrial-production-managers",
+                            "title": "Quản lý sản xuất công nghiệp",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                            "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "electro-mechanical-technicians",
+                            "title": "Kỹ thuật viên cơ điện tử",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "power-plant-operators-distributors-and-dispatchers",
+                            "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "electricians",
+                            "title": "Thợ điện",
+                            "category": "construction-and-extraction"
+                        },
+                        {
+                            "slug": "calibration-technologists-and-technicians",
+                            "title": "Kỹ thuật viên hiệu chuẩn thiết bị",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Chất lượng, an toàn và logistics",
+                    "occupations": [
+                        {
+                            "slug": "quality-control-inspectors",
+                            "title": "Nhân viên kiểm tra chất lượng",
+                            "category": "production"
+                        },
+                        {
+                            "slug": "health-and-safety-engineers",
+                            "title": "Kỹ sư an toàn và sức khỏe nghề nghiệp",
+                            "category": "architecture-and-engineering"
+                        },
+                        {
+                            "slug": "occupational-health-and-safety-specialists-and-technicians",
+                            "title": "Chuyên viên và kỹ thuật viên an toàn, vệ sinh lao động",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "material-moving-machine-operators",
+                            "title": "Người vận hành máy nâng và thiết bị vận chuyển hàng",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "transportation-storage-and-distribution-managers",
+                            "title": "Quản lý vận tải, kho bãi và phân phối",
+                            "category": "management"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "materials-engineers",
+                    "title": "Kỹ sư vật liệu",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "industrial-engineers",
+                    "title": "Kỹ sư công nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "mechanical-engineers",
+                    "title": "Kỹ sư cơ khí",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "machinists-and-tool-and-die-makers",
+                    "title": "Thợ gia công cơ khí và chế tạo khuôn mẫu",
+                    "category": "production"
+                },
+                {
+                    "slug": "metal-and-plastic-machine-workers",
+                    "title": "Công nhân vận hành máy gia công kim loại và nhựa",
+                    "category": "production"
+                },
+                {
+                    "slug": "welders-cutters-solderers-and-brazers",
+                    "title": "Thợ hàn, cắt và hàn thiếc",
+                    "category": "production"
+                },
+                {
+                    "slug": "assemblers-and-fabricators",
+                    "title": "Công nhân lắp ráp và chế tạo",
+                    "category": "production"
+                },
+                {
+                    "slug": "industrial-production-managers",
+                    "title": "Quản lý sản xuất công nghiệp",
+                    "category": "management"
+                },
+                {
+                    "slug": "industrial-machinery-mechanics-and-maintenance-workers-and-millwrights",
+                    "title": "Thợ cơ khí và bảo trì máy móc công nghiệp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "electro-mechanical-technicians",
+                    "title": "Kỹ thuật viên cơ điện tử",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "power-plant-operators-distributors-and-dispatchers",
+                    "title": "Nhân viên vận hành và điều độ nhà máy điện",
+                    "category": "production"
+                },
+                {
+                    "slug": "electricians",
+                    "title": "Thợ điện",
+                    "category": "construction-and-extraction"
+                },
+                {
+                    "slug": "calibration-technologists-and-technicians",
+                    "title": "Kỹ thuật viên hiệu chuẩn thiết bị",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "quality-control-inspectors",
+                    "title": "Nhân viên kiểm tra chất lượng",
+                    "category": "production"
+                },
+                {
+                    "slug": "health-and-safety-engineers",
+                    "title": "Kỹ sư an toàn và sức khỏe nghề nghiệp",
+                    "category": "architecture-and-engineering"
+                },
+                {
+                    "slug": "occupational-health-and-safety-specialists-and-technicians",
+                    "title": "Chuyên viên và kỹ thuật viên an toàn, vệ sinh lao động",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "material-moving-machine-operators",
+                    "title": "Người vận hành máy nâng và thiết bị vận chuyển hàng",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "transportation-storage-and-distribution-managers",
+                    "title": "Quản lý vận tải, kho bãi và phân phối",
+                    "category": "management"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 19
+        },
+        {
+            "employer_name": "Ngân hàng TMCP Ngoại thương Việt Nam (Vietcombank)",
+            "employer_tax_token_from_user_code": "0100112437",
+            "primary_industry": "Ngân hàng thương mại và dịch vụ tài chính",
+            "is_group_or_has_subsidiaries": false,
+            "reference_url": "https://www.vietcombank.com.vn/",
+            "business_areas": [
+                {
+                    "area": "Ngân hàng và tín dụng",
+                    "occupations": [
+                        {
+                            "slug": "tellers",
+                            "title": "Giao dịch viên ngân hàng",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "loan-officers",
+                            "title": "Chuyên viên tín dụng",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "credit-counselors",
+                            "title": "Chuyên viên tư vấn tín dụng",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "financial-clerks",
+                            "title": "Nhân viên nghiệp vụ tài chính",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "financial-analysts",
+                            "title": "Chuyên viên phân tích tài chính",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "personal-financial-advisors",
+                            "title": "Chuyên viên tư vấn tài chính cá nhân",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "bill-and-account-collectors",
+                            "title": "Nhân viên thu hồi công nợ",
+                            "category": "office-and-administrative-support"
+                        }
+                    ]
+                },
+                {
+                    "area": "Quản trị rủi ro và kiểm soát",
+                    "occupations": [
+                        {
+                            "slug": "compliance-officers",
+                            "title": "Chuyên viên tuân thủ",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "financial-examiners",
+                            "title": "Chuyên viên kiểm tra và giám sát tài chính",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "accountants-and-auditors",
+                            "title": "Kế toán viên và kiểm toán viên",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "economists",
+                            "title": "Nhà kinh tế học",
+                            "category": "life-physical-and-social-science"
+                        },
+                        {
+                            "slug": "operations-research-analysts",
+                            "title": "Chuyên viên phân tích nghiên cứu vận trù",
+                            "category": "math"
+                        }
+                    ]
+                },
+                {
+                    "area": "Công nghệ ngân hàng",
+                    "occupations": [
+                        {
+                            "slug": "information-security-analysts",
+                            "title": "Chuyên viên phân tích an ninh thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "database-administrators",
+                            "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-systems-analysts",
+                            "title": "Chuyên viên phân tích hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "network-and-computer-systems-administrators",
+                            "title": "Quản trị viên mạng và hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "customer-service-representatives",
+                            "title": "Nhân viên chăm sóc khách hàng",
+                            "category": "office-and-administrative-support"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "tellers",
+                    "title": "Giao dịch viên ngân hàng",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "loan-officers",
+                    "title": "Chuyên viên tín dụng",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "credit-counselors",
+                    "title": "Chuyên viên tư vấn tín dụng",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "financial-clerks",
+                    "title": "Nhân viên nghiệp vụ tài chính",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "financial-analysts",
+                    "title": "Chuyên viên phân tích tài chính",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "personal-financial-advisors",
+                    "title": "Chuyên viên tư vấn tài chính cá nhân",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "bill-and-account-collectors",
+                    "title": "Nhân viên thu hồi công nợ",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "compliance-officers",
+                    "title": "Chuyên viên tuân thủ",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "financial-examiners",
+                    "title": "Chuyên viên kiểm tra và giám sát tài chính",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "accountants-and-auditors",
+                    "title": "Kế toán viên và kiểm toán viên",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "economists",
+                    "title": "Nhà kinh tế học",
+                    "category": "life-physical-and-social-science"
+                },
+                {
+                    "slug": "operations-research-analysts",
+                    "title": "Chuyên viên phân tích nghiên cứu vận trù",
+                    "category": "math"
+                },
+                {
+                    "slug": "information-security-analysts",
+                    "title": "Chuyên viên phân tích an ninh thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "database-administrators",
+                    "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "title": "Chuyên viên phân tích hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "network-and-computer-systems-administrators",
+                    "title": "Quản trị viên mạng và hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "customer-service-representatives",
+                    "title": "Nhân viên chăm sóc khách hàng",
+                    "category": "office-and-administrative-support"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 19
+        },
+        {
+            "employer_name": "Tổng Công ty Hàng không Việt Nam (Vietnam Airlines)",
+            "employer_tax_token_from_user_code": "0100107518",
+            "primary_industry": "Vận tải hành khách và hàng hóa hàng không",
+            "is_group_or_has_subsidiaries": false,
+            "reference_url": "https://www.vietnamairlines.com/",
+            "business_areas": [
+                {
+                    "area": "Khai thác bay",
+                    "occupations": [
+                        {
+                            "slug": "airline-and-commercial-pilots",
+                            "title": "Phi công hàng không và thương mại",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "flight-attendants",
+                            "title": "Tiếp viên hàng không",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "aircraft-and-avionics-equipment-mechanics-and-technicians",
+                            "title": "Kỹ thuật viên bảo dưỡng máy bay và thiết bị hàng không",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Vận hành vận tải và hàng hóa",
+                    "occupations": [
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "transportation-storage-and-distribution-managers",
+                            "title": "Quản lý vận tải, kho bãi và phân phối",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "hand-laborers-and-material-movers",
+                            "title": "Nhân viên bốc xếp và vận chuyển hàng hóa",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "material-recording-clerks",
+                            "title": "Nhân viên quản lý chứng từ và kho",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "general-maintenance-and-repair-workers",
+                            "title": "Nhân viên bảo trì và sửa chữa tổng hợp",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Đặt vé, kinh doanh và dịch vụ khách hàng",
+                    "occupations": [
+                        {
+                            "slug": "customer-service-representatives",
+                            "title": "Nhân viên chăm sóc khách hàng",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "travel-agents",
+                            "title": "Nhân viên tư vấn và bán tour du lịch",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "sales-managers",
+                            "title": "Quản lý kinh doanh",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "market-research-analysts",
+                            "title": "Chuyên viên nghiên cứu thị trường",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "project-management-specialists",
+                            "title": "Chuyên viên quản lý dự án",
+                            "category": "business-and-financial"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "airline-and-commercial-pilots",
+                    "title": "Phi công hàng không và thương mại",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "flight-attendants",
+                    "title": "Tiếp viên hàng không",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "aircraft-and-avionics-equipment-mechanics-and-technicians",
+                    "title": "Kỹ thuật viên bảo dưỡng máy bay và thiết bị hàng không",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "transportation-storage-and-distribution-managers",
+                    "title": "Quản lý vận tải, kho bãi và phân phối",
+                    "category": "management"
+                },
+                {
+                    "slug": "hand-laborers-and-material-movers",
+                    "title": "Nhân viên bốc xếp và vận chuyển hàng hóa",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "material-recording-clerks",
+                    "title": "Nhân viên quản lý chứng từ và kho",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "general-maintenance-and-repair-workers",
+                    "title": "Nhân viên bảo trì và sửa chữa tổng hợp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "customer-service-representatives",
+                    "title": "Nhân viên chăm sóc khách hàng",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "travel-agents",
+                    "title": "Nhân viên tư vấn và bán tour du lịch",
+                    "category": "sales"
+                },
+                {
+                    "slug": "sales-managers",
+                    "title": "Quản lý kinh doanh",
+                    "category": "management"
+                },
+                {
+                    "slug": "market-research-analysts",
+                    "title": "Chuyên viên nghiên cứu thị trường",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "project-management-specialists",
+                    "title": "Chuyên viên quản lý dự án",
+                    "category": "business-and-financial"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 13
+        },
+        {
+            "employer_name": "Công ty Cổ phần Đầu tư Thế Giới Di Động",
+            "employer_tax_token_from_user_code": "0303217354",
+            "primary_industry": "Bán lẻ điện thoại, điện máy, thực phẩm và sản phẩm tiêu dùng",
+            "is_group_or_has_subsidiaries": true,
+            "reference_url": "https://mwg.vn/gioi-thieu",
+            "business_areas": [
+                {
+                    "area": "Bán lẻ và dịch vụ cửa hàng",
+                    "occupations": [
+                        {
+                            "slug": "retail-sales-workers",
+                            "title": "Nhân viên bán lẻ",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "cashiers",
+                            "title": "Thu ngân",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "customer-service-representatives",
+                            "title": "Nhân viên chăm sóc khách hàng",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "sales-managers",
+                            "title": "Quản lý kinh doanh",
+                            "category": "management"
+                        }
+                    ]
+                },
+                {
+                    "area": "Kho vận và hậu mãi",
+                    "occupations": [
+                        {
+                            "slug": "logisticians",
+                            "title": "Chuyên viên logistics",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "transportation-storage-and-distribution-managers",
+                            "title": "Quản lý vận tải, kho bãi và phân phối",
+                            "category": "management"
+                        },
+                        {
+                            "slug": "material-recording-clerks",
+                            "title": "Nhân viên quản lý chứng từ và kho",
+                            "category": "office-and-administrative-support"
+                        },
+                        {
+                            "slug": "delivery-truck-drivers-and-driver-sales-workers",
+                            "title": "Tài xế giao hàng và bán hàng lưu động",
+                            "category": "transportation-and-material-moving"
+                        },
+                        {
+                            "slug": "electrical-and-electronics-installers-and-repairers",
+                            "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị điện, điện tử",
+                            "category": "installation-maintenance-and-repair"
+                        },
+                        {
+                            "slug": "general-maintenance-and-repair-workers",
+                            "title": "Nhân viên bảo trì và sửa chữa tổng hợp",
+                            "category": "installation-maintenance-and-repair"
+                        }
+                    ]
+                },
+                {
+                    "area": "Thương mại điện tử và dữ liệu",
+                    "occupations": [
+                        {
+                            "slug": "web-developers",
+                            "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "database-administrators",
+                            "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "market-research-analysts",
+                            "title": "Chuyên viên nghiên cứu thị trường",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "advertising-promotions-and-marketing-managers",
+                            "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                            "category": "management"
+                        }
+                    ]
+                },
+                {
+                    "area": "Dịch vụ dược tại chuỗi thành viên",
+                    "occupations": [
+                        {
+                            "slug": "pharmacists",
+                            "title": "Dược sĩ",
+                            "category": "healthcare"
+                        },
+                        {
+                            "slug": "pharmacy-technicians",
+                            "title": "Kỹ thuật viên và nhân viên nhà thuốc",
+                            "category": "healthcare"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "retail-sales-workers",
+                    "title": "Nhân viên bán lẻ",
+                    "category": "sales"
+                },
+                {
+                    "slug": "cashiers",
+                    "title": "Thu ngân",
+                    "category": "sales"
+                },
+                {
+                    "slug": "customer-service-representatives",
+                    "title": "Nhân viên chăm sóc khách hàng",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "sales-managers",
+                    "title": "Quản lý kinh doanh",
+                    "category": "management"
+                },
+                {
+                    "slug": "logisticians",
+                    "title": "Chuyên viên logistics",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "transportation-storage-and-distribution-managers",
+                    "title": "Quản lý vận tải, kho bãi và phân phối",
+                    "category": "management"
+                },
+                {
+                    "slug": "material-recording-clerks",
+                    "title": "Nhân viên quản lý chứng từ và kho",
+                    "category": "office-and-administrative-support"
+                },
+                {
+                    "slug": "delivery-truck-drivers-and-driver-sales-workers",
+                    "title": "Tài xế giao hàng và bán hàng lưu động",
+                    "category": "transportation-and-material-moving"
+                },
+                {
+                    "slug": "electrical-and-electronics-installers-and-repairers",
+                    "title": "Kỹ thuật viên lắp đặt và sửa chữa thiết bị điện, điện tử",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "general-maintenance-and-repair-workers",
+                    "title": "Nhân viên bảo trì và sửa chữa tổng hợp",
+                    "category": "installation-maintenance-and-repair"
+                },
+                {
+                    "slug": "web-developers",
+                    "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "database-administrators",
+                    "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "market-research-analysts",
+                    "title": "Chuyên viên nghiên cứu thị trường",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "advertising-promotions-and-marketing-managers",
+                    "title": "Quản lý quảng cáo, khuyến mãi và marketing",
+                    "category": "management"
+                },
+                {
+                    "slug": "pharmacists",
+                    "title": "Dược sĩ",
+                    "category": "healthcare"
+                },
+                {
+                    "slug": "pharmacy-technicians",
+                    "title": "Kỹ thuật viên và nhân viên nhà thuốc",
+                    "category": "healthcare"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 18
+        },
+        {
+            "employer_name": "Công ty TNHH Phần mềm FPT (FPT Software)",
+            "employer_tax_token_from_user_code": "0101601092",
+            "primary_industry": "Phát triển phần mềm, gia công công nghệ và dịch vụ chuyển đổi số",
+            "is_group_or_has_subsidiaries": false,
+            "reference_url": "https://fptsoftware.com/",
+            "business_areas": [
+                {
+                    "area": "Kỹ thuật phần mềm và ứng dụng",
+                    "occupations": [
+                        {
+                            "slug": "software-developers",
+                            "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-programmers",
+                            "title": "Lập trình viên",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "web-developers",
+                            "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-systems-analysts",
+                            "title": "Chuyên viên phân tích hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "database-administrators",
+                            "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                },
+                {
+                    "area": "Dữ liệu, AI và an ninh thông tin",
+                    "occupations": [
+                        {
+                            "slug": "data-scientists",
+                            "title": "Nhà khoa học dữ liệu",
+                            "category": "math"
+                        },
+                        {
+                            "slug": "computer-and-information-research-scientists",
+                            "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "information-security-analysts",
+                            "title": "Chuyên viên phân tích an ninh thông tin",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "network-and-computer-systems-administrators",
+                            "title": "Quản trị viên mạng và hệ thống máy tính",
+                            "category": "computer-and-information-technology"
+                        },
+                        {
+                            "slug": "computer-network-architects",
+                            "title": "Kiến trúc sư mạng máy tính",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                },
+                {
+                    "area": "Triển khai và tư vấn giải pháp",
+                    "occupations": [
+                        {
+                            "slug": "project-management-specialists",
+                            "title": "Chuyên viên quản lý dự án",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "management-analysts",
+                            "title": "Chuyên viên phân tích quản trị và tư vấn quản lý",
+                            "category": "business-and-financial"
+                        },
+                        {
+                            "slug": "technical-writers",
+                            "title": "Chuyên viên viết tài liệu kỹ thuật",
+                            "category": "media-and-communication"
+                        },
+                        {
+                            "slug": "sales-engineers",
+                            "title": "Kỹ sư kinh doanh",
+                            "category": "sales"
+                        },
+                        {
+                            "slug": "computer-support-specialists",
+                            "title": "Chuyên viên hỗ trợ kỹ thuật máy tính",
+                            "category": "computer-and-information-technology"
+                        }
+                    ]
+                }
+            ],
+            "core_occupations": [
+                {
+                    "slug": "software-developers",
+                    "title": "Kỹ sư phát triển phần mềm, kiểm thử và đảm bảo chất lượng",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-programmers",
+                    "title": "Lập trình viên",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "web-developers",
+                    "title": "Lập trình viên web và nhà thiết kế sản phẩm số",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-systems-analysts",
+                    "title": "Chuyên viên phân tích hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "database-administrators",
+                    "title": "Quản trị viên và kiến trúc sư cơ sở dữ liệu",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "data-scientists",
+                    "title": "Nhà khoa học dữ liệu",
+                    "category": "math"
+                },
+                {
+                    "slug": "computer-and-information-research-scientists",
+                    "title": "Nhà nghiên cứu khoa học máy tính và công nghệ thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "information-security-analysts",
+                    "title": "Chuyên viên phân tích an ninh thông tin",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "network-and-computer-systems-administrators",
+                    "title": "Quản trị viên mạng và hệ thống máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "computer-network-architects",
+                    "title": "Kiến trúc sư mạng máy tính",
+                    "category": "computer-and-information-technology"
+                },
+                {
+                    "slug": "project-management-specialists",
+                    "title": "Chuyên viên quản lý dự án",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "management-analysts",
+                    "title": "Chuyên viên phân tích quản trị và tư vấn quản lý",
+                    "category": "business-and-financial"
+                },
+                {
+                    "slug": "technical-writers",
+                    "title": "Chuyên viên viết tài liệu kỹ thuật",
+                    "category": "media-and-communication"
+                },
+                {
+                    "slug": "sales-engineers",
+                    "title": "Kỹ sư kinh doanh",
+                    "category": "sales"
+                },
+                {
+                    "slug": "computer-support-specialists",
+                    "title": "Chuyên viên hỗ trợ kỹ thuật máy tính",
+                    "category": "computer-and-information-technology"
+                }
+            ],
+            "shared_support_applicable": true,
+            "core_occupation_count": 15
+        }
+    ]
+}

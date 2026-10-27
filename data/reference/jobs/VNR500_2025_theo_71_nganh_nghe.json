@@ -1,0 +1,5685 @@
+{
+  "ranking": "VNR500",
+  "year": 2025,
+  "source_url": "https://vnr500.vn/Charts/Index?chartId=1&year=2025",
+  "data_source": "5 danh sách do người dùng cung cấp, thứ hạng 1–500",
+  "total_companies": 742,
+  "total_industries": 74,
+  "industries": [
+    {
+      "industry": "Ngân hàng",
+      "total_companies": 32,
+      "companies": [
+        {
+          "rank": 6,
+          "name": "NGÂN HÀNG TMCP ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM",
+          "ceo": "Lê Ngọc Lâm",
+          "tax_code": "0100150619",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 7,
+          "name": "NGÂN HÀNG NÔNG NGHIỆP VÀ PHÁT TRIỂN NÔNG THÔN VIỆT NAM",
+          "ceo": "Phạm Toàn Vượng",
+          "tax_code": "0100686174",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 8,
+          "name": "NGÂN HÀNG TMCP CÔNG THƯƠNG VIỆT NAM",
+          "ceo": "Nguyễn Trần Mạnh Trung",
+          "tax_code": "0100111948",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 14,
+          "name": "NGÂN HÀNG TMCP NGOẠI THƯƠNG VIỆT NAM",
+          "ceo": "Nguyễn Thanh Tùng",
+          "tax_code": "0100112437",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 16,
+          "name": "NGÂN HÀNG TMCP VIỆT NAM THỊNH VƯỢNG",
+          "ceo": "Nguyễn Đức Vinh",
+          "tax_code": "0100233583",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 18,
+          "name": "NGÂN HÀNG TMCP QUÂN ĐỘI",
+          "ceo": "Phạm Như Ánh",
+          "tax_code": "0100283873",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 21,
+          "name": "NGÂN HÀNG TMCP KỸ THƯƠNG VIỆT NAM",
+          "ceo": "Jens Lottner",
+          "tax_code": "0100230800",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 25,
+          "name": "NGÂN HÀNG TMCP PHÁT TRIỂN TP. HỒ CHÍ MINH",
+          "ceo": "Nguyễn Hữu Đặng",
+          "tax_code": "0300608092",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 27,
+          "name": "NGÂN HÀNG TMCP Á CHÂU",
+          "ceo": "Từ Tiến Phát",
+          "tax_code": "0301452948",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 28,
+          "name": "NGÂN HÀNG TMCP SÀI GÒN TÀI LỘC",
+          "ceo": "Loic Michel Marc Faussier",
+          "tax_code": "0301103908",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 30,
+          "name": "NGÂN HÀNG TMCP SÀI GÒN - HÀ NỘI",
+          "ceo": "Ngô Thu Hà",
+          "tax_code": "1800278630",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 39,
+          "name": "NGÂN HÀNG TMCP LỘC PHÁT VIỆT NAM",
+          "ceo": "Vũ Quốc Khánh",
+          "tax_code": "6300048638",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 41,
+          "name": "NGÂN HÀNG TMCP QUỐC TẾ VIỆT NAM",
+          "ceo": "Hàn Ngọc Vũ",
+          "tax_code": "0100233488",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 73,
+          "name": "NGÂN HÀNG TMCP HÀNG HẢI VIỆT NAM",
+          "ceo": "Nguyễn Hoàng Linh",
+          "tax_code": "0200124891",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 74,
+          "name": "NGÂN HÀNG TMCP ĐÔNG NAM Á",
+          "ceo": "Lê Quốc Long",
+          "tax_code": "0200253985",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 86,
+          "name": "NGÂN HÀNG TMCP ĐẠI CHÚNG VIỆT NAM",
+          "ceo": "Nguyễn Hoàng Nam",
+          "tax_code": "0101057919",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 90,
+          "name": "NGÂN HÀNG TMCP PHƯƠNG ĐÔNG",
+          "ceo": "Nguyễn Đình Tùng",
+          "tax_code": "0300852005",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 94,
+          "name": "NGÂN HÀNG TMCP NAM Á",
+          "ceo": "Trần Ngọc Tâm",
+          "tax_code": "0300872315",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 112,
+          "name": "NGÂN HÀNG TNHH MTV SHINHAN VIỆT NAM",
+          "ceo": "Kang Gew Won",
+          "tax_code": "0309103635",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 133,
+          "name": "NGÂN HÀNG TMCP BẮC Á",
+          "ceo": "Thái Hương",
+          "tax_code": "2900325526",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 143,
+          "name": "NGÂN HÀNG TMCP AN BÌNH",
+          "ceo": "Lê Mạnh Hùng",
+          "tax_code": "0301412222",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 149,
+          "name": "NGÂN HÀNG TMCP VIỆT NAM THƯƠNG TÍN",
+          "ceo": "Ông Chester Gorski",
+          "tax_code": "2200269805",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 163,
+          "name": "NGÂN HÀNG TNHH MTV HSBC (VIỆT NAM)",
+          "ceo": "Sumit Dutta",
+          "tax_code": "0301232798",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 195,
+          "name": "NGÂN HÀNG TMCP KIÊN LONG",
+          "ceo": "Trần Hồng Minh",
+          "tax_code": "1700197787",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 203,
+          "name": "NGÂN HÀNG TMCP VIỆT Á",
+          "ceo": "Nguyễn Văn Trọng",
+          "tax_code": "0302963695",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 219,
+          "name": "NGÂN HÀNG TMCP BẢN VIỆT",
+          "ceo": "Lý Hoài Văn",
+          "tax_code": "0301378892",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 248,
+          "name": "NGÂN HÀNG TMCP BẢO VIỆT",
+          "ceo": "Cao Nam Giang",
+          "tax_code": "0103126572",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 334,
+          "name": "NGÂN HÀNG TNHH MTV WOORI VIỆT NAM",
+          "ceo": "Bae Tae In",
+          "tax_code": "0107619360",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 349,
+          "name": "NGÂN HÀNG TNHH INDOVINA",
+          "ceo": "Lu, Wei-Chieh",
+          "tax_code": "0300733752",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 355,
+          "name": "NGÂN HÀNG TMCP THỊNH VƯỢNG VÀ PHÁT TRIỂN",
+          "ceo": "Nguyễn Văn Hương",
+          "tax_code": "1400116233",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 426,
+          "name": "NGÂN HÀNG TNHH MTV PUBLIC VIỆT NAM",
+          "ceo": "Chee Keng Eng",
+          "tax_code": "0100112733",
+          "industry": "Ngân hàng"
+        },
+        {
+          "rank": 473,
+          "name": "NGÂN HÀNG TMCP SÀI GÒN CÔNG THƯƠNG",
+          "ceo": "Dương Xuân Minh",
+          "tax_code": "0300610408",
+          "industry": "Ngân hàng"
+        }
+      ]
+    },
+    {
+      "industry": "Xây dựng",
+      "total_companies": 28,
+      "companies": [
+        {
+          "rank": 69,
+          "name": "CÔNG TY CP XÂY DỰNG COTECCONS",
+          "ceo": "Bolat Duisenov",
+          "tax_code": "0303443233",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 122,
+          "name": "TỔNG CÔNG TY CP XUẤT NHẬP KHẨU VÀ XÂY DỰNG VIỆT NAM",
+          "ceo": "Nguyễn Xuân Đông",
+          "tax_code": "0100105616",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 127,
+          "name": "TỔNG CÔNG TY CP CÔNG TRÌNH VIETTEL",
+          "ceo": "Trần Trung Hưng",
+          "tax_code": "0104753865",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 135,
+          "name": "CÔNG TY CP ĐẦU TƯ XÂY DỰNG NEWTECONS",
+          "ceo": "Võ Thanh Liêm",
+          "tax_code": "0303103212",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 144,
+          "name": "CÔNG TY CP XÂY DỰNG HỢP LỰC",
+          "ceo": "Trần Ngọc Tân",
+          "tax_code": "0103711478",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 147,
+          "name": "TỔNG CÔNG TY XÂY DỰNG SỐ 1 - CTCP",
+          "ceo": "Lê Bảo Anh",
+          "tax_code": "0301429113",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 152,
+          "name": "TỔNG CÔNG TY 319",
+          "ceo": "Nguyễn Minh Khiêm",
+          "tax_code": "0100108984",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 161,
+          "name": "CÔNG TY CP TẬP ĐOÀN ĐÈO CẢ",
+          "ceo": "Nguyễn Văn Hải",
+          "tax_code": "0313365915",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 192,
+          "name": "CÔNG TY CP ĐẦU TƯ XÂY DỰNG RICONS",
+          "ceo": "Phạm Quân Lực",
+          "tax_code": "0303527596",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 231,
+          "name": "CÔNG TY TNHH TẬP ĐOÀN XÂY DỰNG DELTA",
+          "ceo": "Trần Thành Vinh",
+          "tax_code": "0100512717",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 233,
+          "name": "CÔNG TY TNHH ĐẦU TƯ XÂY DỰNG UNICONS",
+          "ceo": "Trần Văn Lâm",
+          "tax_code": "0304472276",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 239,
+          "name": "TỔNG CÔNG TY LẮP MÁY VIỆT NAM - CTCP",
+          "ceo": "Lê Văn Tuấn",
+          "tax_code": "0100106313",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 246,
+          "name": "TỔNG CÔNG TY SÔNG ĐÀ - CTCP",
+          "ceo": "Hồ Văn Dũng",
+          "tax_code": "0100105870",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 247,
+          "name": "CÔNG TY CP XÂY DỰNG CENTRAL",
+          "ceo": "Trần Quang Tuấn",
+          "tax_code": "0314476689",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 296,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ XÂY DỰNG SỐ 18",
+          "ceo": "Bùi Thanh Tuyên",
+          "tax_code": "0800001612",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 312,
+          "name": "CÔNG TY CP ĐẦU TƯ XÂY DỰNG SOL E&C",
+          "ceo": "Lê Chí Trung",
+          "tax_code": "0313541575",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 326,
+          "name": "CÔNG TY CP ECOBA VIỆT NAM",
+          "ceo": "Võ Tiến Đạt",
+          "tax_code": "0104415496",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 367,
+          "name": "CÔNG TY CP TẬP ĐOÀN ĐẠT PHƯƠNG",
+          "ceo": "Trần Anh Tuấn",
+          "tax_code": "0101218757",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 379,
+          "name": "CÔNG TY CP XÂY LẮP THÀNH AN 96",
+          "ceo": "Hoàng Đức Trúc",
+          "tax_code": "0400100545",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 383,
+          "name": "CÔNG TY CP ĐẦU TƯ HẠ TẦNG GIAO THÔNG ĐÈO CẢ",
+          "ceo": "Nguyễn Quang Huy",
+          "tax_code": "0400101965",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 385,
+          "name": "CÔNG TY CP TẬP ĐOÀN CIENCO4",
+          "ceo": "Nguyễn Tuấn Huỳnh",
+          "tax_code": "2900324850",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 389,
+          "name": "CÔNG TY CP KẾT CẤU THÉP ATAD",
+          "ceo": "Nguyễn Lê Anh Tuấn",
+          "tax_code": "1100641143",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 429,
+          "name": "CÔNG TY CP XÂY DỰNG AN PHONG",
+          "ceo": "Nguyễn Khắc Phong",
+          "tax_code": "0304621513",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 431,
+          "name": "CÔNG TY CP LIZEN",
+          "ceo": "Cao Ngọc Phương",
+          "tax_code": "0302310209",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 464,
+          "name": "CÔNG TY CP PHỤ KIỆN VÀ NHÀ THÉP NHẤT (BMB STEEL)",
+          "ceo": "Trần Lê Quốc Thái",
+          "tax_code": "3700778489",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 466,
+          "name": "CÔNG TY CP XÂY LẮP HẢI LONG",
+          "ceo": "Phạm Tiến Dũng",
+          "tax_code": "0200372213",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 475,
+          "name": "CÔNG TY CP THIẾT KẾ VÀ XÂY DỰNG GIZA VIỆT NAM",
+          "ceo": "Ngô Hữu Hoàng",
+          "tax_code": "0106300187",
+          "industry": "Xây dựng"
+        },
+        {
+          "rank": 495,
+          "name": "CÔNG TY CP XÂY DỰNG CDC",
+          "ceo": "Đặng Thanh Trang",
+          "tax_code": "0105283073",
+          "industry": "Xây dựng"
+        }
+      ]
+    },
+    {
+      "industry": "Bảo hiểm",
+      "total_companies": 24,
+      "companies": [
+        {
+          "rank": 34,
+          "name": "TỔNG CÔNG TY BẢO VIỆT NHÂN THỌ",
+          "ceo": "Nguyễn Quang Phi",
+          "tax_code": "0102641429",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 47,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ PRUDENTIAL VIỆT NAM",
+          "ceo": "Phương Tiến Minh",
+          "tax_code": "0301840443",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 61,
+          "name": "CÔNG TY TNHH MANULIFE (VIỆT NAM)",
+          "ceo": "Tina Nguyễn",
+          "tax_code": "0301774984",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 80,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ DAI-ICHI VIỆT NAM",
+          "ceo": "Đặng Hồng Hải",
+          "tax_code": "0301851276",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 83,
+          "name": "CÔNG TY CP PVI",
+          "ceo": "Nguyễn Tuấn Tú",
+          "tax_code": "0100151161",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 99,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ AIA (VIỆT NAM)",
+          "ceo": "Andrew Loh",
+          "tax_code": "0301930337",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 191,
+          "name": "TỔNG CÔNG TY BẢO HIỂM BẢO VIỆT",
+          "ceo": "Nguyễn Hồng Tuấn",
+          "tax_code": "0101527385",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 207,
+          "name": "TỔNG CÔNG TY BẢO HIỂM PVI",
+          "ceo": "Phạm Anh Đức",
+          "tax_code": "0105402531",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 241,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ FWD VIỆT NAM",
+          "ceo": "Anantharaman Sridharan",
+          "tax_code": "0102631572",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 259,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ CHUBB VIỆT NAM",
+          "ceo": "Nguyễn Hồng Sơn",
+          "tax_code": "0303845969",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 271,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ MB AGEAS",
+          "ceo": "Lê Viết Hải",
+          "tax_code": "0107520795",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 272,
+          "name": "TỔNG CÔNG TY CP BẢO MINH",
+          "ceo": "Vũ Anh Tuấn",
+          "tax_code": "0300446973",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 279,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ CATHAY - VIỆT NAM",
+          "ceo": "James Wu",
+          "tax_code": "0305365284",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 304,
+          "name": "CÔNG TY TNHH BẢO HIỂM HANWHA LIFE VIỆT NAM",
+          "ceo": "Hwang Jun Hwan",
+          "tax_code": "0305774706",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 305,
+          "name": "TỔNG CÔNG TY CP BẢO HIỂM NGÂN HÀNG ĐẦU TƯ VÀ PHÁT TRIỂN VIỆT NAM",
+          "ceo": "Đoàn Thị Thu Huyền",
+          "tax_code": "0100931299",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 332,
+          "name": "TỔNG CÔNG TY CP BẢO HIỂM BƯU ĐIỆN",
+          "ceo": "Hoàng Thị Yến",
+          "tax_code": "0100774631",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 344,
+          "name": "TỔNG CÔNG TY CP BẢO HIỂM NGÂN HÀNG TMCP CÔNG THƯƠNG VIỆT NAM",
+          "ceo": "Nguyễn Hồng Phong",
+          "tax_code": "0101335193",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 345,
+          "name": "TỔNG CÔNG TY CP BẢO HIỂM QUÂN ĐỘI",
+          "ceo": "Ông Uông Đông Hưng- chủ tịch",
+          "tax_code": "0102385623",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 408,
+          "name": "TỔNG CÔNG TY CỔ PHẦN BẢO HIỂM SÀI GÒN - HÀ NỘI",
+          "ceo": "Đỗ Đăng Khang",
+          "tax_code": "0103085460",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 428,
+          "name": "CÔNG TY TNHH BẢO HIỂM NHÂN THỌ MVI",
+          "ceo": "Randy Lianggara",
+          "tax_code": "0105458164",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 460,
+          "name": "CÔNG TY CP TẬP ĐOÀN BẢO HIỂM DBV",
+          "ceo": "Nghiêm Xuân Thái",
+          "tax_code": "0102737963",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 478,
+          "name": "CÔNG TY CP BẢO HIỂM OPES",
+          "ceo": "Nguyễn Đức Hoài",
+          "tax_code": "0108335971",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 485,
+          "name": "TỔNG CÔNG TY CP TÁI BẢO HIỂM QUỐC GIA VIỆT NAM",
+          "ceo": "Mai Xuân Dũng",
+          "tax_code": "0100110447",
+          "industry": "Bảo hiểm"
+        },
+        {
+          "rank": 487,
+          "name": "CÔNG TY CP BẢO HIỂM NGÂN HÀNG NÔNG NGHIỆP (BẢO HIỂM AGRIBANK)",
+          "ceo": "Nguyễn Tiến Hải",
+          "tax_code": "0102183722",
+          "industry": "Bảo hiểm"
+        }
+      ]
+    },
+    {
+      "industry": "Kinh doanh bất động sản",
+      "total_companies": 23,
+      "companies": [
+        {
+          "rank": 4,
+          "name": "TẬP ĐOÀN VINGROUP - CTCP",
+          "ceo": "Nguyễn Việt Quang",
+          "tax_code": "0101245486",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 132,
+          "name": "CÔNG TY CP TẬP ĐOÀN SAO MAI",
+          "ceo": "Lê Thanh Thuấn",
+          "tax_code": "1600169024",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 134,
+          "name": "CÔNG TY CP TỔNG CÔNG TY TÍN NGHĨA",
+          "ceo": "Trần Trung Tuấn",
+          "tax_code": "3600283394",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 140,
+          "name": "CÔNG TY CP VINCOM RETAIL",
+          "ceo": "Phạm Thị Thu Hiền",
+          "tax_code": "0105850244",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 173,
+          "name": "TỔNG CÔNG TY IDICO - CTCP",
+          "ceo": "Đặng Chính Trung",
+          "tax_code": "0302177966",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 175,
+          "name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN BIM (BIM GROUP)",
+          "ceo": "Đoàn Quốc Huy",
+          "tax_code": "5701942544",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 183,
+          "name": "CÔNG TY CP ĐẦU TƯ SÀI GÒN VRG",
+          "ceo": "Trần Mạnh Hùng",
+          "tax_code": "0305268812",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 206,
+          "name": "CÔNG TY CP ĐẦU TƯ NAM LONG",
+          "ceo": "Nguyễn Thanh Hương",
+          "tax_code": "0301438936",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 242,
+          "name": "TỔNG CÔNG TY CP PHÁT TRIỂN KHU CÔNG NGHIỆP",
+          "ceo": "Trần Thanh Hải",
+          "tax_code": "3600335363",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 255,
+          "name": "CÔNG TY TNHH PHÁT TRIỂN PHÚ MỸ HƯNG",
+          "ceo": "Tseng Fan Chih",
+          "tax_code": "0300604002",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 257,
+          "name": "CÔNG TY CP TẬP ĐOÀN ĐẦU TƯ NGÂN TÍN",
+          "ceo": "Trương Đình Hải",
+          "tax_code": "1801090832",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 269,
+          "name": "TẬP ĐOÀN ĐẦU TƯ VÀ PHÁT TRIỂN CÔNG NGHIỆP BECAMEX - CTCP",
+          "ceo": "Nguyễn Hoàn Vũ",
+          "tax_code": "3700145020",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 280,
+          "name": "CÔNG TY CP TẬP ĐOÀN MASTERISE",
+          "ceo": "Trịnh Thanh Huy",
+          "tax_code": "0304840018",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 297,
+          "name": "CÔNG TY CP ĐẦU TƯ DỊCH VỤ TÀI CHÍNH HOÀNG HUY",
+          "ceo": "Trần Thị Hoàng Hà",
+          "tax_code": "0200117929",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 324,
+          "name": "TỔNG CÔNG TY ĐẦU TƯ PHÁT TRIỂN NHÀ VÀ ĐÔ THỊ (HUD)",
+          "ceo": "Nguyễn Đức Hùng",
+          "tax_code": "0100106144",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 358,
+          "name": "CÔNG TY TNHH MTV TỔNG CÔNG TY THÁI SƠN",
+          "ceo": "Phạm Gặp",
+          "tax_code": "0300533471",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 362,
+          "name": "CÔNG TY CP HIM LAM",
+          "ceo": "Dương Công Hùng",
+          "tax_code": "0301437499",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 384,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ KINH DOANH NHÀ KHANG ĐIỀN",
+          "ceo": "Vương Văn Minh",
+          "tax_code": "0302588596",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 394,
+          "name": "TỔNG CÔNG TY PHÁT TRIỂN ĐÔ THỊ KINH BẮC - CTCP",
+          "ceo": "Nguyễn Thị Thu Hương",
+          "tax_code": "2300233993",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 430,
+          "name": "CÔNG TY CP TẬP ĐOÀN HÀ ĐÔ",
+          "ceo": "Nguyễn Trọng Minh",
+          "tax_code": "0100283802",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 449,
+          "name": "CÔNG TY CP ĐẦU TƯ BẤT ĐỘNG SẢN TASECO",
+          "ceo": "Nguyễn Trần Tùng",
+          "tax_code": "0104079036",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 476,
+          "name": "CÔNG TY CP ĐỊA ỐC PHÚ LONG",
+          "ceo": "Nguyễn Vũ Anh Tú",
+          "tax_code": "0303739921",
+          "industry": "Kinh doanh bất động sản"
+        },
+        {
+          "rank": 498,
+          "name": "CÔNG TY CP PHÁT TRIỂN BẤT ĐỘNG SẢN VĂN PHÚ",
+          "ceo": "Triệu Hữu Đại",
+          "tax_code": "0102702590",
+          "industry": "Kinh doanh bất động sản"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi",
+      "total_companies": 18,
+      "companies": [
+        {
+          "rank": 19,
+          "name": "CÔNG TY CP CHĂN NUÔI C.P. VIỆT NAM",
+          "ceo": "Montri Suwanposri",
+          "tax_code": "3600224423",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 40,
+          "name": "CÔNG TY TNHH DE HEUS",
+          "ceo": "Johan Christiaan van den Ban",
+          "tax_code": "3701091716",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 53,
+          "name": "CÔNG TY CP KHAI ANH BÌNH THUẬN",
+          "ceo": "Nguyễn Tuấn Nam",
+          "tax_code": "3401199275",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 54,
+          "name": "CÔNG TY TNHH CARGILL VIỆT NAM",
+          "ceo": "Phạm Đức Thắng",
+          "tax_code": "3600233178",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 81,
+          "name": "CÔNG TY TNHH JAPFA COMFEED VIỆT NAM",
+          "ceo": "Clemens Tan",
+          "tax_code": "2500175548",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 88,
+          "name": "CÔNG TY CP GREENFEED VIỆT NAM",
+          "ceo": "Đỗ Cao Bằng",
+          "tax_code": "1100598642",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 100,
+          "name": "CÔNG TY TNHH CJ VINA AGRI",
+          "ceo": "Nam Ki Don",
+          "tax_code": "1100439762",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 118,
+          "name": "CÔNG TY CP TẬP ĐOÀN DABACO VIỆT NAM",
+          "ceo": "Nguyễn Khắc Thảo",
+          "tax_code": "2300105790",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 160,
+          "name": "CÔNG TY TNHH UNI-PRESIDENT VIỆT NAM",
+          "ceo": "Chen I Shen",
+          "tax_code": "3700306630",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 165,
+          "name": "CÔNG TY CP ĐẦU TƯ ASIA GOLDMAN",
+          "ceo": "Trịnh Hoàng Minh",
+          "tax_code": "0108681964",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 360,
+          "name": "CÔNG TY TNHH SUNJIN VINA",
+          "ceo": "Lee Ik Mo",
+          "tax_code": "3600665280",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 387,
+          "name": "CÔNG TY CP MAVIN AUSTFEED",
+          "ceo": "Đào Mạnh Lương",
+          "tax_code": "0900235251",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 395,
+          "name": "CÔNG TY CP DINH DƯỠNG HỒNG HÀ",
+          "ceo": "Đỗ Đức Tiến",
+          "tax_code": "0700220547",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 402,
+          "name": "CÔNG TY TNHH DINH DƯỠNG Á CHÂU (VN)",
+          "ceo": "Su Meng Chih",
+          "tax_code": "3600233805",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 412,
+          "name": "CÔNG TY TNHH THỨC ĂN THỦY SẢN GROWMAX",
+          "ceo": "Vương Võ Khoa",
+          "tax_code": "3603686923",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 444,
+          "name": "CÔNG TY CP THỨC ĂN CHĂN NUÔI VIỆT THẮNG",
+          "ceo": "Nguyễn Quang Hiền",
+          "tax_code": "1400437290",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 451,
+          "name": "CÔNG TY TNHH MTV THỨC ĂN THỦY SẢN MEKONG",
+          "ceo": "Huỳnh Vũ Thị Minh Loan",
+          "tax_code": "1401934305",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        },
+        {
+          "rank": 493,
+          "name": "CÔNG TY TNHH USFEED",
+          "ceo": "Tony Dao",
+          "tax_code": "1400611291",
+          "industry": "Sản xuất, kinh doanh thức ăn chăn nuôi"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh thiết bị điện",
+      "total_companies": 17,
+      "companies": [
+        {
+          "rank": 46,
+          "name": "CÔNG TY CP TẬP ĐOÀN GELEX",
+          "ceo": "Lê Tuấn Anh",
+          "tax_code": "0100100512",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 108,
+          "name": "CÔNG TY CP CÁP ĐIỆN VÀ HỆ THỐNG LS-VINA",
+          "ceo": "Kim Jong Pil",
+          "tax_code": "0200117005",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 121,
+          "name": "CÔNG TY CP DÂY CÁP ĐIỆN VIỆT NAM",
+          "ceo": "Hồ Quang Nhân",
+          "tax_code": "0300381564",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 174,
+          "name": "CÔNG TY CP DÂY VÀ CÁP ĐIỆN THƯỢNG ĐÌNH",
+          "ceo": "Phạm Lương Hòa",
+          "tax_code": "0100892628",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 184,
+          "name": "CÔNG TY CP BÓNG ĐÈN PHÍCH NƯỚC RẠNG ĐÔNG",
+          "ceo": "Nguyễn Đoàn Thăng",
+          "tax_code": "0101526991",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 263,
+          "name": "CÔNG TY TNHH LE LONG VIỆT NAM",
+          "ceo": "Lee Jui Chun",
+          "tax_code": "1100102656",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 298,
+          "name": "CÔNG TY TNHH XUÂN LỘC THỌ",
+          "ceo": "Trần Thị Thu Hà",
+          "tax_code": "0100736347",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 299,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI-DỊCH VỤ ĐIỆN MẠNH PHƯƠNG",
+          "ceo": "Nguyễn Tâm Mạnh",
+          "tax_code": "0301899616",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 302,
+          "name": "CÔNG TY CP CASPER VIỆT NAM",
+          "ceo": "Nguyễn Viết Chung",
+          "tax_code": "0107009894",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 319,
+          "name": "CÔNG TY CP KỸ THUẬT CÔNG NGHIỆP Á CHÂU",
+          "ceo": "Phạm Đình Thắng",
+          "tax_code": "0102073536",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 329,
+          "name": "CÔNG TY CP SAM HOLDINGS",
+          "ceo": "Trần Việt Anh",
+          "tax_code": "3600253537",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 361,
+          "name": "CÔNG TY TNHH THIẾT BỊ ĐIỆN LIOA",
+          "ceo": "Nguyễn Chí Linh",
+          "tax_code": "0900246535",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 363,
+          "name": "CÔNG TY CP CƠ ĐIỆN TRẦN PHÚ",
+          "ceo": "Nguyễn Thị Kim Dung",
+          "tax_code": "0100106063",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 452,
+          "name": "CÔNG TY CP CÔNG NGHỆ HỢP LONG",
+          "ceo": "Lương Hoàng Ngọc",
+          "tax_code": "0104509916",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 470,
+          "name": "CÔNG TY CP TẬP ĐOÀN ĐỨC TƯỜNG",
+          "ceo": "Nguyễn Thị Quý",
+          "tax_code": "1701884951",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 481,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI SẢN XUẤT DÂY VÀ CÁP ĐIỆN ĐẠI LONG",
+          "ceo": "Đinh Phước Lộc",
+          "tax_code": "0301925087",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        },
+        {
+          "rank": 492,
+          "name": "TỔNG CÔNG TY THIẾT BỊ ĐIỆN ĐÔNG ANH - CTCP",
+          "ceo": "Nguyễn Vũ Cường",
+          "tax_code": "0100101322",
+          "industry": "Sản xuất, kinh doanh thiết bị điện"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô",
+      "total_companies": 16,
+      "companies": [
+        {
+          "rank": 67,
+          "name": "TỔNG CÔNG TY LƯƠNG THỰC MIỀN BẮC",
+          "ceo": "Trần Sơn Hà",
+          "tax_code": "0100102608",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 84,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VÀ CHẾ BIẾN LOUIS DREYFUS COMPANY VIỆT NAM",
+          "ceo": "Eric Gerard Leleu",
+          "tax_code": "5900424466",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 106,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ THÀNH TÍN",
+          "ceo": "Trần Thanh Nga",
+          "tax_code": "2200208834",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 109,
+          "name": "CÔNG TY TNHH VĨNH HIỆP",
+          "ceo": "Thái Như Hiệp",
+          "tax_code": "5900315114",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 117,
+          "name": "CÔNG TY CP LƯƠNG THỰC MEKONG",
+          "ceo": "Trần Công Huân",
+          "tax_code": "1402154001",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 139,
+          "name": "CÔNG TY CP QUỐC TẾ GIA",
+          "ceo": "La Văn Tốt",
+          "tax_code": "0306118591",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 164,
+          "name": "CÔNG TY TNHH MTV XUẤT NHẬP KHẨU 2/9 ĐẮK LẮK",
+          "ceo": "Thái Anh Tuấn",
+          "tax_code": "6000234538",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 199,
+          "name": "CÔNG TY CP XUẤT NHẬP KHẨU THUẬN MINH",
+          "ceo": "Huỳnh Bảo Trọng",
+          "tax_code": "0309828977",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 225,
+          "name": "CÔNG TY CP NÔNG SẢN THỰC PHẨM QUẢNG NGÃI",
+          "ceo": "Trần Ngọc Hải",
+          "tax_code": "4300321643",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 252,
+          "name": "CÔNG TY TNHH ĐẦU TƯ SẢN XUẤT THƯƠNG MẠI DỊCH VỤ PHAN MINH",
+          "ceo": "Phan Hùng Minh",
+          "tax_code": "0303283290",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 266,
+          "name": "CÔNG TY CP THƯƠNG MẠI KIÊN GIANG",
+          "ceo": "Phạm Văn Hoàng",
+          "tax_code": "1700523208",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 274,
+          "name": "CÔNG TY TNHH LƯƠNG THỰC PHƯƠNG ĐÔNG",
+          "ceo": "Nguyễn Việt Anh",
+          "tax_code": "1401933206",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 291,
+          "name": "CÔNG TY TNHH SẢN XUẤT BỘT MỲ VIMAFLOUR",
+          "ceo": "Lim Pang Boon",
+          "tax_code": "5700101210",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 295,
+          "name": "CÔNG TY TNHH PHÁT TÀI",
+          "ceo": "Lê Phát Long",
+          "tax_code": "1400105785",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 380,
+          "name": "CÔNG TY TNHH XUẤT NHẬP KHẨU - THƯƠNG MẠI - CÔNG NGHỆ - DỊCH VỤ HÙNG DUY",
+          "ceo": "Lê Minh Trúc",
+          "tax_code": "3900212443",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        },
+        {
+          "rank": 496,
+          "name": "CÔNG TY CP LƯƠNG THỰC A AN",
+          "ceo": "Trương Mạnh Linh",
+          "tax_code": "0109510866",
+          "industry": "Sản xuất, chế biến và kinh doanh gạo, ngũ cốc, sản phẩm nghiền, đồ khô"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…",
+      "total_companies": 16,
+      "companies": [
+        {
+          "rank": 10,
+          "name": "CÔNG TY CP TẬP ĐOÀN HÒA PHÁT",
+          "ceo": "Nguyễn Việt Thắng",
+          "tax_code": "0900189284",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 37,
+          "name": "CÔNG TY CP TẬP ĐOÀN HOA SEN",
+          "ceo": "Vũ Văn Thanh",
+          "tax_code": "3700381324",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 63,
+          "name": "CÔNG TY CP TẬP ĐOÀN VAS NGHI SƠN",
+          "ceo": "Nguyễn Bảo Giang",
+          "tax_code": "2801115888",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 85,
+          "name": "CÔNG TY CP THÉP NAM KIM",
+          "ceo": "Nguyễn Vinh An",
+          "tax_code": "3700477019",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 91,
+          "name": "CÔNG TY CP TÔN ĐÔNG Á",
+          "ceo": "Hồ Song Ngọc",
+          "tax_code": "3700255880",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 126,
+          "name": "CÔNG TY CP SẢN XUẤT THÉP VINA ONE",
+          "ceo": "Huỳnh Nghĩa Thiện",
+          "tax_code": "1100549268",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 150,
+          "name": "CÔNG TY CP THÉP TVP",
+          "ceo": "Ninh Thị Bích Thùy",
+          "tax_code": "1100598716",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 210,
+          "name": "CÔNG TY CP ỐNG THÉP VIỆT - ĐỨC VG PIPE",
+          "ceo": "Nguyễn Hữu Thể",
+          "tax_code": "2500267703",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 236,
+          "name": "CÔNG TY CP MARUICHI SUN STEEL",
+          "ceo": "Wada Yuji",
+          "tax_code": "3700236207",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 285,
+          "name": "CÔNG TY TNHH MTV THÉP VAS AN HƯNG TƯỜNG",
+          "ceo": "Huỳnh Thị Quỳnh Thư",
+          "tax_code": "3700256179",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 337,
+          "name": "CÔNG TY CP TÔN POMINA",
+          "ceo": "Phạm Văn Trượng",
+          "tax_code": "3502343038",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 346,
+          "name": "CÔNG TY CP VINAUSTEEL",
+          "ceo": "Ngô Đình Khôi",
+          "tax_code": "0200108811",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 348,
+          "name": "CÔNG TY CP ỐNG ĐỒNG TOÀN PHÁT",
+          "ceo": "Bùi Hồng Phúc",
+          "tax_code": "0900246768",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 365,
+          "name": "CÔNG TY TNHH THÉP SEAH VIỆT NAM",
+          "ceo": "Cho Jin Ho",
+          "tax_code": "3600238602",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 465,
+          "name": "CÔNG TY TNHH NHÔM ĐÔNG Á",
+          "ceo": "Tan Guang Qian",
+          "tax_code": "0800345691",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 497,
+          "name": "CÔNG TY CP NHÔM ĐÔ THÀNH",
+          "ceo": "Nguyễn Thái Sơn",
+          "tax_code": "0100510501",
+          "industry": "Sản xuất, gia công kim loại, sắt thép, kim khí…"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa",
+      "total_companies": 14,
+      "companies": [
+        {
+          "rank": 52,
+          "name": "CÔNG TY CP STAVIAN HÓA CHẤT",
+          "ceo": "Nguyễn Minh Tú",
+          "tax_code": "0104160054",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 125,
+          "name": "CÔNG TY CP NHỰA AN PHÁT XANH",
+          "ceo": "Nguyễn Lê Trung",
+          "tax_code": "0800373586",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 162,
+          "name": "CÔNG TY CỔ PHẦN DNP HOLDING",
+          "ceo": "Trịnh Kiên",
+          "tax_code": "3600662561",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 190,
+          "name": "CÔNG TY CP Á ĐÔNG ADG",
+          "ceo": "Hồ Hoàng Bảo Vinh",
+          "tax_code": "0308113486",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 216,
+          "name": "CÔNG TY CP TẬP ĐOÀN NHỰA BÌNH THUẬN",
+          "ceo": "Nguyễn Thị Hồng Nhung",
+          "tax_code": "0101775116",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 250,
+          "name": "CÔNG TY CP NHỰA THIẾU NIÊN TIỀN PHONG",
+          "ceo": "Chu Văn Phương",
+          "tax_code": "0200167782",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 276,
+          "name": "CÔNG TY CP SẢN XUẤT NHỰA DUY TÂN",
+          "ceo": "Chamornwut Tamnarnchit",
+          "tax_code": "0306151768",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 283,
+          "name": "CÔNG TY CP NHỰA CHÂU ÂU",
+          "ceo": "Nguyễn Đức Vũ",
+          "tax_code": "0700253609",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 301,
+          "name": "CÔNG TY CP NHỰA BÌNH MINH",
+          "ceo": "Niwat Athiwattananont",
+          "tax_code": "0301464823",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 318,
+          "name": "CÔNG TY CP THUẬN ĐỨC",
+          "ceo": "Nguyễn Đức Cường",
+          "tax_code": "0900264799",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 372,
+          "name": "CÔNG TY CP SẢN XUẤT VÀ THƯƠNG MẠI NHỰA VIỆT THÀNH",
+          "ceo": "Phan Văn Quân",
+          "tax_code": "0310710930",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 440,
+          "name": "CÔNG TY CP NHỰA HƯNG YÊN",
+          "ceo": "Nguyễn Minh Tân",
+          "tax_code": "0900108380",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 455,
+          "name": "CÔNG TY CP TRUNG ĐÔNG",
+          "ceo": "Trương Quang Thọ",
+          "tax_code": "3600669165",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        },
+        {
+          "rank": 494,
+          "name": "CÔNG TY CP CÔNG NGHIỆP NHỰA PHÚ LÂM",
+          "ceo": null,
+          "tax_code": "0200109445",
+          "industry": "Sản xuất, kinh doanh nhựa và sản phẩm từ nhựa"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh vật liệu xây dựng",
+      "total_companies": 14,
+      "companies": [
+        {
+          "rank": 131,
+          "name": "TỔNG CÔNG TY VIGLACERA - CTCP",
+          "ceo": "Nguyễn Anh Tuấn",
+          "tax_code": "0100108173",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 188,
+          "name": "CÔNG TY CP XI MĂNG XUÂN THÀNH",
+          "ceo": "Vũ Quang Bắc",
+          "tax_code": "0700576529",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 209,
+          "name": "CÔNG TY CP XI MĂNG VICEM HÀ TIÊN",
+          "ceo": "Nguyễn Quốc Thắng",
+          "tax_code": "0301446422",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 238,
+          "name": "CÔNG TY CP CÔNG NGHIỆP Á MỸ",
+          "ceo": "Đinh Quốc Tuấn",
+          "tax_code": "2500552524",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 278,
+          "name": "CÔNG TY TNHH SIAM CITY CEMENT (VIETNAM) (INSEE)",
+          "ceo": "Eamon Ginley",
+          "tax_code": "0300608568",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 316,
+          "name": "CÔNG TY CP VICOSTONE",
+          "ceo": "Phạm Trí Dũng",
+          "tax_code": "0500469512",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 376,
+          "name": "CÔNG TY CP CÔNG NGHIỆP VĨNH TƯỜNG",
+          "ceo": "Trần Đức Huy",
+          "tax_code": "0304075529",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 410,
+          "name": "CÔNG TY CP VẬT TƯ HẬU GIANG",
+          "ceo": "Mai Bảo Ngọc",
+          "tax_code": "1800506679",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 415,
+          "name": "CÔNG TY TNHH BÊ TÔNG VÀ XÂY DỰNG MINH ĐỨC",
+          "ceo": "Tạ Quyết Thắng",
+          "tax_code": "0200611969",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 424,
+          "name": "CÔNG TY CP ĐẦU TƯ PHAN VŨ",
+          "ceo": "Đặng Kiện Hùng",
+          "tax_code": "0302217087",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 425,
+          "name": "CÔNG TY CP EUROWINDOW",
+          "ceo": "Nguyễn Cảnh Hồng",
+          "tax_code": "2500217526",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 434,
+          "name": "CÔNG TY CP KỸ THƯƠNG THIÊN HOÀNG",
+          "ceo": "Phạm Bách Tùng",
+          "tax_code": "0101272578",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 437,
+          "name": "CÔNG TY CP ĐẦU TƯ XÂY DỰNG SỐ 1 MÊ KÔNG",
+          "ceo": "Nguyễn Văn Sơn",
+          "tax_code": "0314301907",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        },
+        {
+          "rank": 457,
+          "name": "CÔNG TY CP BM WINDOWS",
+          "ceo": "Trần Văn Tiến",
+          "tax_code": "0313919539",
+          "industry": "Sản xuất, kinh doanh vật liệu xây dựng"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện",
+      "total_companies": 11,
+      "companies": [
+        {
+          "rank": 32,
+          "name": "CÔNG TY CP TẬP ĐOÀN THÀNH CÔNG",
+          "ceo": "Nguyễn Anh Tuấn",
+          "tax_code": "0100831174",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 56,
+          "name": "CÔNG TY CP TASCO",
+          "ceo": "Hồ Việt Hà",
+          "tax_code": "0600264117",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 58,
+          "name": "CÔNG TY TNHH FORD VIỆT NAM",
+          "ceo": "Phạm Văn Dũng",
+          "tax_code": "0800006882",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 70,
+          "name": "CÔNG TY CP DỊCH VỤ TỔNG HỢP SÀI GÒN",
+          "ceo": "Hồ Việt Hà",
+          "tax_code": "0301154821",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 179,
+          "name": "CÔNG TY CP TẬP ĐOÀN TRƯỜNG HẢI",
+          "ceo": "Nguyễn Hùng Minh",
+          "tax_code": "3600252847",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 189,
+          "name": "CÔNG TY TNHH PIAGGIO VIỆT NAM",
+          "ceo": "Costantino Sambuy",
+          "tax_code": "2500288968",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 260,
+          "name": "CÔNG TY TNHH CÔNG NGHIỆP CHÍNH XÁC VIỆT NAM 1",
+          "ceo": "Chao Wen Hsiang",
+          "tax_code": "2500213190",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 328,
+          "name": "TỔNG CÔNG TY CƠ KHÍ GIAO THÔNG VẬN TẢI SÀI GÒN - TNHH MTV",
+          "ceo": "Kiều Nam Thành",
+          "tax_code": "0300481551",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 340,
+          "name": "CÔNG TY CP ĐẦU TƯ PHÁT TRIỂN MÁY VIỆT NAM",
+          "ceo": "Nguyễn Vũ Trụ",
+          "tax_code": "0104498100",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 432,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VÀ DỊCH VỤ PHÁT TIẾN",
+          "ceo": "Hồ Vân Phú",
+          "tax_code": "0301049150",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        },
+        {
+          "rank": 447,
+          "name": "CÔNG TY CP HYUNDAI THÀNH CÔNG VIỆT NAM",
+          "ceo": "Trần Hữu Phú",
+          "tax_code": "2700668614",
+          "industry": "Sản xuất, kinh doanh ô tô, xe máy, xe có động cơ và phụ kiện"
+        }
+      ]
+    },
+    {
+      "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ",
+      "total_companies": 11,
+      "companies": [
+        {
+          "rank": 2,
+          "name": "TẬP ĐOÀN CÔNG NGHIỆP - NĂNG LƯỢNG QUỐC GIA VIỆT NAM",
+          "ceo": "Lê Mạnh Cường",
+          "tax_code": "0100681592",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 12,
+          "name": "CÔNG TY CP - TỔNG CÔNG TY LỌC HÓA DẦU VIỆT NAM",
+          "ceo": "Nguyễn Việt Thắng",
+          "tax_code": "4300378569",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 13,
+          "name": "TỔNG CÔNG TY DẦU VIỆT NAM - CTCP",
+          "ceo": "Đoàn Văn Nhuộm",
+          "tax_code": "0305795054",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 15,
+          "name": "TỔNG CÔNG TY KHÍ VIỆT NAM - CTCP",
+          "ceo": "Dương Trí Hội",
+          "tax_code": "3500102710",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 45,
+          "name": "CÔNG TY TNHH - TỔNG CÔNG TY THĂM DÒ KHAI THÁC DẦU KHÍ",
+          "ceo": "Nguyễn Thiện Bảo",
+          "tax_code": "0100150908",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 71,
+          "name": "TỔNG CÔNG TY CP DỊCH VỤ KỸ THUẬT DẦU KHÍ VIỆT NAM",
+          "ceo": "Trần Hồ Bắc",
+          "tax_code": "0100150577",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 156,
+          "name": "CÔNG TY TNHH MTV DỊCH VỤ CƠ KHÍ HÀNG HẢI PTSC",
+          "ceo": "Tô Ngọc Tú",
+          "tax_code": "3500790168",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 167,
+          "name": "TỔNG CÔNG TY CP KHOAN VÀ DỊCH VỤ KHOAN DẦU KHÍ",
+          "ceo": "Nguyễn Xuân Cường",
+          "tax_code": "0302495126",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 193,
+          "name": "LIÊN DOANH VIỆT - NGA VIETSOVPETRO",
+          "ceo": "Vũ Mai Khanh",
+          "tax_code": "3500102414",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 390,
+          "name": "CÔNG TY CP DẦU NHỚT VÀ HÓA CHẤT VIỆT NAM",
+          "ceo": "Nguyễn Vũ Hào",
+          "tax_code": "0303269722",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 421,
+          "name": "TỔNG CÔNG TY HÓA CHẤT VÀ DỊCH VỤ DẦU KHÍ - CTCP",
+          "ceo": "Phan Công Thành",
+          "tax_code": "0100150873",
+          "industry": "Thăm dò, khai thác dầu mỏ và hoạt động hỗ trợ"
+        }
+      ]
+    },
+    {
+      "industry": "Chứng khoán",
+      "total_companies": 10,
+      "companies": [
+        {
+          "rank": 178,
+          "name": "CÔNG TY CP CHỨNG KHOÁN SSI",
+          "ceo": "Nguyễn Đức Thông",
+          "tax_code": "0301955155",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 205,
+          "name": "CÔNG TY CP CHỨNG KHOÁN KỸ THƯƠNG",
+          "ceo": "Nguyễn Thị Thu Hiền",
+          "tax_code": "0102935813",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 213,
+          "name": "CÔNG TY CỔ PHẦN CHỨNG KHOÁN VPS",
+          "ceo": "Nguyễn Lâm Dũng",
+          "tax_code": "0104979904",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 277,
+          "name": "CÔNG TY CP CHỨNG KHOÁN VNDIRECT",
+          "ceo": "Nguyễn Vũ Long",
+          "tax_code": "0102065366",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 323,
+          "name": "CÔNG TY CP CHỨNG KHOÁN TP. HỒ CHÍ MINH",
+          "ceo": "Johan Nyvene",
+          "tax_code": "0302910950",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 407,
+          "name": "CÔNG TY CP CHỨNG KHOÁN MB",
+          "ceo": "Hoàng Hà",
+          "tax_code": "0106393583",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 454,
+          "name": "CÔNG TY TNHH CHỨNG KHOÁN ACB",
+          "ceo": "Nguyễn Đức Hoàn",
+          "tax_code": "0302030508",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 456,
+          "name": "CÔNG TY CP CHỨNG KHOÁN MIRAE ASSET (VIỆT NAM)",
+          "ceo": "Nguyễn Hoàng Yến",
+          "tax_code": "0305389969",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 463,
+          "name": "CÔNG TY CP CHỨNG KHOÁN VPBANK",
+          "ceo": "Nhâm Hà Hải",
+          "tax_code": "0309666451",
+          "industry": "Chứng khoán"
+        },
+        {
+          "rank": 472,
+          "name": "CÔNG TY CP CHỨNG KHOÁN KIS VIỆT NAM",
+          "ceo": "Pank Won Sang",
+          "tax_code": "0305066125",
+          "industry": "Chứng khoán"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác",
+      "total_companies": 10,
+      "companies": [
+        {
+          "rank": 137,
+          "name": "CÔNG TY CP QUỐC TẾ SƠN HÀ",
+          "ceo": "Lê Vĩnh Sơn",
+          "tax_code": "0100776445",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 158,
+          "name": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI THÉP TÂY NAM",
+          "ceo": "Nguyễn Minh Phúc",
+          "tax_code": "1101815829",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 172,
+          "name": "CÔNG TY CP ĐẦU TƯ TẬP ĐOÀN TÂN Á ĐẠI THÀNH",
+          "ceo": "Nguyễn Duy Chính",
+          "tax_code": "0108623987",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 180,
+          "name": "CÔNG TY TÔN PHƯƠNG NAM",
+          "ceo": "Lê Việt",
+          "tax_code": "3600236891",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 218,
+          "name": "CÔNG TY CP CƠ KHÍ XÂY DỰNG THƯƠNG MẠI ĐẠI DŨNG",
+          "ceo": "Trịnh Tiến Dũng",
+          "tax_code": "0301932246",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 253,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VÀ CÔNG NGHIỆP MỸ VIỆT",
+          "ceo": "Nguyễn Minh Tuấn",
+          "tax_code": "0900239753",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 313,
+          "name": "CÔNG TY TNHH SẢN XUẤT VÀ THƯƠNG MẠI MINH NGỌC",
+          "ceo": "Đồng Tuấn Vũ",
+          "tax_code": "0900237146",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 335,
+          "name": "CÔNG TY CP VẬT TƯ - TKV",
+          "ceo": "Tạ Quang Tuấn",
+          "tax_code": "5700100707",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 404,
+          "name": "CÔNG TY CP TẬP ĐOÀN CƠ KHÍ CÔNG NGHỆ CAO SIBA",
+          "ceo": "Nguyễn Văn Đức",
+          "tax_code": "0313140100",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        },
+        {
+          "rank": 469,
+          "name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN KAROFI",
+          "ceo": "Trần Mạnh Hào",
+          "tax_code": "0105866879",
+          "industry": "Sản xuất, kinh doanh máy móc, sản phẩm cơ khí khác"
+        }
+      ]
+    },
+    {
+      "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin",
+      "total_companies": 9,
+      "companies": [
+        {
+          "rank": 11,
+          "name": "CÔNG TY CP ĐẦU TƯ THẾ GIỚI DI ĐỘNG",
+          "ceo": "Vũ Đăng Linh",
+          "tax_code": "0306731335",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 36,
+          "name": "CÔNG TY CP BÁN LẺ KỸ THUẬT SỐ FPT",
+          "ceo": "Hoàng Trung Kiên",
+          "tax_code": "0311609355",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 78,
+          "name": "CÔNG TY TNHH MTV TỔNG CÔNG TY THƯƠNG MẠI VÀ XUẤT NHẬP KHẨU VIETTEL",
+          "ceo": "Phạm Văn Hùng",
+          "tax_code": "0104831030",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 92,
+          "name": "TỔNG CÔNG TY CP DỊCH VỤ TỔNG HỢP DẦU KHÍ",
+          "ceo": "Vũ Tiến Dương",
+          "tax_code": "0300452060",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 95,
+          "name": "CÔNG TY TNHH CAO PHONG",
+          "ceo": "Trang Sở Lương",
+          "tax_code": "0302309845",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 220,
+          "name": "CÔNG TY CP MEDIAMART VIỆT NAM",
+          "ceo": "Lê Quang Vũ",
+          "tax_code": "0102516308",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 281,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VHC",
+          "ceo": "Nguyễn Hoàng Hải",
+          "tax_code": "0105690657",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 343,
+          "name": "CÔNG TY CP XÂY DỰNG VÀ ĐẦU TƯ THƯƠNG MẠI HOÀNG HÀ",
+          "ceo": "Hoàng Hữu Huỳnh",
+          "tax_code": "0106713191",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        },
+        {
+          "rank": 388,
+          "name": "CÔNG TY CP QUỐC TẾ SAMNEC",
+          "ceo": "Đặng Minh Sơn",
+          "tax_code": "0200591141",
+          "industry": "Bán lẻ điện tử, điện lạnh, viễn thông, công nghệ thông tin"
+        }
+      ]
+    },
+    {
+      "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan",
+      "total_companies": 9,
+      "companies": [
+        {
+          "rank": 3,
+          "name": "TẬP ĐOÀN XĂNG DẦU VIỆT NAM",
+          "ceo": "Lưu Văn Tuyển",
+          "tax_code": "0100107370",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 89,
+          "name": "TỔNG CÔNG TY THƯƠNG MẠI XUẤT NHẬP KHẨU THANH LỄ - CTCP",
+          "ceo": "Phạm Thị Băng Trang",
+          "tax_code": "3700146458",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 168,
+          "name": "CÔNG TY CP HÓA DẦU QUÂN ĐỘI (MIPEC)",
+          "ceo": "Dư Cao Sơn",
+          "tax_code": "0101436307",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 217,
+          "name": "TỔNG CÔNG TY HÓA DẦU PETROLIMEX - CTCP",
+          "ceo": "Lê Quang Tuấn",
+          "tax_code": "0101463614",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 226,
+          "name": "CÔNG TY CP KINH DOANH KHÍ MIỀN NAM",
+          "ceo": "Nguyễn Ngọc Luận",
+          "tax_code": "0305097236",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 315,
+          "name": "TỔNG CÔNG TY GAS PETROLIMEX - CTCP",
+          "ceo": "Nguyễn Hữu Quang",
+          "tax_code": "0101447725",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 333,
+          "name": "CÔNG TY CP VẬT TƯ XĂNG DẦU (COMECO)",
+          "ceo": "Lê Tấn Thương",
+          "tax_code": "0300450673",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 381,
+          "name": "CÔNG TY CP VẬT LIỆU XÂY DỰNG VÀ CHẤT ĐỐT ĐỒNG NAI",
+          "ceo": "Nguyễn Văn Thông",
+          "tax_code": "3600661303",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        },
+        {
+          "rank": 396,
+          "name": "CÔNG TY CP XĂNG DẦU TÍN NGHĨA",
+          "ceo": "Trần Thanh Tùng",
+          "tax_code": "3601038204",
+          "industry": "Kinh doanh xăng dầu và các sản phẩm liên quan"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác",
+      "total_companies": 9,
+      "companies": [
+        {
+          "rank": 48,
+          "name": "CÔNG TY CP TẬP ĐOÀN INTIMEX",
+          "ceo": "Đỗ Hà Nam",
+          "tax_code": "0304421306",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 51,
+          "name": "CÔNG TY CP HÀNG TIÊU DÙNG MASAN (MASAN CONSUMER)",
+          "ceo": "Trương Công Thắng",
+          "tax_code": "0302017440",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 128,
+          "name": "CÔNG TY CP NGUYÊN LIỆU Á CHÂU AIG",
+          "ceo": "Nguyễn Bảo Tùng",
+          "tax_code": "0314524981",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 221,
+          "name": "CÔNG TY CP ĐẠI TÂN VIỆT",
+          "ceo": "Didier Lachize",
+          "tax_code": "0302505776",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 230,
+          "name": "CÔNG TY CP MASCOPEX",
+          "ceo": "Ngô Xuân Nam",
+          "tax_code": "4200236666",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 366,
+          "name": "CÔNG TY TNHH NHÀ NƯỚC MTV YẾN SÀO KHÁNH HÒA",
+          "ceo": "Nguyễn Thanh Hải",
+          "tax_code": "4200338918",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 368,
+          "name": "CÔNG TY CP PROSI THĂNG LONG",
+          "ceo": "Đỗ Thị Mai Dung",
+          "tax_code": "0106586306",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 423,
+          "name": "CÔNG TY CP ĐẦU TƯ DU LỊCH VÀ PHÁT TRIỂN THỦY SẢN",
+          "ceo": "Ông Lê Văn Lâm",
+          "tax_code": "1600895650",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        },
+        {
+          "rank": 443,
+          "name": "CÔNG TY CP XUẤT NHẬP KHẨU BẾN TRE",
+          "ceo": "Châu Kim Yến",
+          "tax_code": "1300104040",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm khác"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy",
+      "total_companies": 9,
+      "companies": [
+        {
+          "rank": 196,
+          "name": "CÔNG TY CP TETRA PAK VIỆT NAM",
+          "ceo": "Nguyễn Thanh Giang",
+          "tax_code": "0302803331",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 262,
+          "name": "CÔNG TY CP SẢN XUẤT VÀ THƯƠNG MẠI P.P",
+          "ceo": "Phan Thị Thu Hương",
+          "tax_code": "0101437981",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 314,
+          "name": "CÔNG TY CP MIZA",
+          "ceo": "Nguyễn Tuấn Minh",
+          "tax_code": "0105028958",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 364,
+          "name": "CÔNG TY CP ĐÔNG HẢI BẾN TRE",
+          "ceo": "Lê Bá Phương",
+          "tax_code": "1300358260",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 371,
+          "name": "CÔNG TY CP GIẤY AN HÒA",
+          "ceo": "Nguyễn Văn Anh",
+          "tax_code": "5000219471",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 375,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI DỊCH VỤ SẢN XUẤT GIẤY KHẢI HOÀN",
+          "ceo": "Ung Thị Thu Mỹ",
+          "tax_code": "0306012059",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 438,
+          "name": "TỔNG CÔNG TY GIẤY VIỆT NAM",
+          "ceo": null,
+          "tax_code": "2600357502",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 445,
+          "name": "CÔNG TY TNHH BAO BÌ VIỆT HƯNG",
+          "ceo": "Hoàng Gia Hưng",
+          "tax_code": "0900232469",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        },
+        {
+          "rank": 453,
+          "name": "CÔNG TY CP IN VÀ BAO BÌ GOLDSUN",
+          "ceo": "Phạm Văn Quang",
+          "tax_code": "0103047352",
+          "industry": "Sản xuất, kinh doanh giấy và các sản phẩm từ giấy"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh trang phục",
+      "total_companies": 9,
+      "companies": [
+        {
+          "rank": 157,
+          "name": "TỔNG CÔNG TY CP MAY VIỆT TIẾN",
+          "ceo": "Bùi Văn Tiến",
+          "tax_code": "0300401524",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 197,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ THƯƠNG MẠI TNG",
+          "ceo": "Nguyễn Văn Thời",
+          "tax_code": "4600305723",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 270,
+          "name": "CÔNG TY CP MAY SÔNG HỒNG",
+          "ceo": "Bùi Đức Thịnh",
+          "tax_code": "0600333307",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 300,
+          "name": "TỔNG CÔNG TY MAY 10 - CTCP",
+          "ceo": "Thân Đức Việt",
+          "tax_code": "0100101308",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 303,
+          "name": "TỔNG CÔNG TY MAY NHÀ BÈ - CTCP",
+          "ceo": "Phạm Phú Cường",
+          "tax_code": "0300398889",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 347,
+          "name": "CÔNG TY CP DỆT MAY - ĐẦU TƯ - THƯƠNG MẠI THÀNH CÔNG",
+          "ceo": "SONG JAE HO",
+          "tax_code": "0301446221",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 357,
+          "name": "CÔNG TY TNHH MAY THÊU THUẬN PHƯƠNG",
+          "ceo": "Mai Đức Thuận",
+          "tax_code": "0301339188",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 446,
+          "name": "CÔNG TY TNHH MAY MẶC LEADING STAR VIỆT NAM",
+          "ceo": "Chow Chi Wai",
+          "tax_code": "3702412200",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        },
+        {
+          "rank": 486,
+          "name": "CÔNG TY TNHH MAY THÊU GIÀY AN PHƯỚC",
+          "ceo": "Nguyễn Thị Điền",
+          "tax_code": "0301241545",
+          "industry": "Sản xuất, kinh doanh trang phục"
+        }
+      ]
+    },
+    {
+      "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 49,
+          "name": "CÔNG TY CP DỊCH VỤ THƯƠNG MẠI TỔNG HỢP WINCOMMERCE",
+          "ceo": "Nguyễn Thị Phương",
+          "tax_code": "0104918404",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 57,
+          "name": "CENTRAL RETAIL VIETNAM (ĐẠI DIỆN BỞI CÔNG TY EBS)",
+          "ceo": "Olivier Langlet",
+          "tax_code": "0105696842",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 82,
+          "name": "LIÊN HIỆP HỢP TÁC XÃ THƯƠNG MẠI TP. HỒ CHÍ MINH",
+          "ceo": "Phạm Trung Kiên",
+          "tax_code": "0301175691",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 113,
+          "name": "CÔNG TY TNHH MM MEGA MARKET (VIỆT NAM)",
+          "ceo": "Bruno Jousselin",
+          "tax_code": "0302249586",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 129,
+          "name": "CÔNG TY TNHH AEON VIỆT NAM",
+          "ceo": "Yasuo Nishitohge",
+          "tax_code": "0311241512",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 159,
+          "name": "TỔNG CÔNG TY THƯƠNG MẠI SÀI GÒN - TNHH MTV",
+          "ceo": "Lâm Quốc Thanh",
+          "tax_code": "0300100037",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 212,
+          "name": "CÔNG TY CP TRUNG TÂM THƯƠNG MẠI LOTTE VIỆT NAM",
+          "ceo": "Shin JuBack",
+          "tax_code": "0304741634",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        },
+        {
+          "rank": 307,
+          "name": "CÔNG TY CP THƯƠNG NGHIỆP CÀ MAU",
+          "ceo": "Nguyễn Thị Việt Ánh",
+          "tax_code": "2000110221",
+          "industry": "Bán lẻ hàng tiêu dùng nhanh trong siêu thị, cửa hàng tiện lợi, chợ truyền thông"
+        }
+      ]
+    },
+    {
+      "industry": "Hoạt động xây dựng khác",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 151,
+          "name": "CÔNG TY CP TẬP ĐOÀN PC1",
+          "ceo": "Trịnh Văn Tuấn",
+          "tax_code": "0100100745",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 177,
+          "name": "CÔNG TY CP CƠ ĐIỆN LẠNH",
+          "ceo": "Nguyễn Ngọc Thái Bình",
+          "tax_code": "0300741143",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 352,
+          "name": "CÔNG TY CP CƠ ĐIỆN HỢP LỰC",
+          "ceo": "Trần Nguyên Phúc",
+          "tax_code": "0109283797",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 378,
+          "name": "CÔNG TY CP FECON",
+          "ceo": "Ông Nguyễn Thanh Tùng",
+          "tax_code": "0101502599",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 382,
+          "name": "CÔNG TY CP ALPHANAM E&C",
+          "ceo": "Trương Thị Thu Hiền",
+          "tax_code": "0100520683",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 471,
+          "name": "CÔNG TY CP DỊCH VỤ & KỸ THUẬT CƠ ĐIỆN LẠNH R.E.E",
+          "ceo": "Phạm Công Pháp",
+          "tax_code": "0302660700",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 480,
+          "name": "CÔNG TY CP ĐẦU TƯ XÂY DỰNG GEN CONS VIỆT NAM",
+          "ceo": "Mai xuân Diệu",
+          "tax_code": "0106831501",
+          "industry": "Hoạt động xây dựng khác"
+        },
+        {
+          "rank": 490,
+          "name": "CÔNG TY CP KỸ THUẬT SIGMA",
+          "ceo": "Nguyễn Quang Ngọc",
+          "tax_code": "0101600518",
+          "industry": "Hoạt động xây dựng khác"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 20,
+          "name": "CÔNG TY CP TẬP ĐOÀN MASAN",
+          "ceo": "Danny Lê",
+          "tax_code": "0303576603",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 181,
+          "name": "CÔNG TY CP THỦY SẢN SÓC TRĂNG",
+          "ceo": "Trần Văn Phẩm",
+          "tax_code": "2200108445",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 211,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ PHÁT TRIỂN ĐA QUỐC GIA I.D.I",
+          "ceo": "Lê Văn Chung",
+          "tax_code": "0303141296",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 215,
+          "name": "CÔNG TY CP THỰC PHẨM SAO TA",
+          "ceo": "Phạm Hoàng Việt",
+          "tax_code": "2200208753",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 293,
+          "name": "CÔNG TY CP NAM VIỆT",
+          "ceo": "Doãn Tới",
+          "tax_code": "1600168736",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 401,
+          "name": "CÔNG TY CP VIỆT NAM KỸ NGHỆ SÚC SẢN (VISSAN)",
+          "ceo": "Nguyễn Ngọc An",
+          "tax_code": "0300105356",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 427,
+          "name": "CÔNG TY CP THỦY SẢN SẠCH VIỆT NAM",
+          "ceo": "Võ Văn Phục",
+          "tax_code": "2200325351",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        },
+        {
+          "rank": 491,
+          "name": "CÔNG TY CP RICHY GROUP",
+          "ceo": "Nguyễn Thị Tuyết Mai",
+          "tax_code": "0110216435",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm tươi sống, đông lạnh"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh đường",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 60,
+          "name": "CÔNG TY CỔ PHẦN THÀNH THÀNH CÔNG - BIÊN HÒA (AgriS)",
+          "ceo": "Ông Thái Văn Chuyện",
+          "tax_code": "3900244389",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 146,
+          "name": "CÔNG TY CP ĐƯỜNG QUẢNG NGÃI",
+          "ceo": "Võ Thành Đàng",
+          "tax_code": "4300205943",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 288,
+          "name": "CÔNG TY CP ĐẦU TƯ THÀNH THÀNH CÔNG",
+          "ceo": "Huỳnh Bích Ngọc",
+          "tax_code": "0301466073",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 320,
+          "name": "CÔNG TY CP THƯƠNG MẠI THÀNH THÀNH CÔNG",
+          "ceo": "Phan Vũ Hùng",
+          "tax_code": "3700594361",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 400,
+          "name": "CÔNG TY CP ĐƯỜNG VIỆT NAM",
+          "ceo": "Đỗ Thành Liêm",
+          "tax_code": "4200239089",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 405,
+          "name": "CÔNG TY TNHH CÔNG NGHIỆP KCP VIỆT NAM",
+          "ceo": "K.V.S.R SUBBAIAH",
+          "tax_code": "3300100811",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 474,
+          "name": "TỔNG CÔNG TY TNHH MTV CÀ PHÊ VIỆT NAM - CÔNG TY TNHH MTV",
+          "ceo": "Nguyễn Nam Hải",
+          "tax_code": "0100101509",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        },
+        {
+          "rank": 484,
+          "name": "CÔNG TY CP MÍA ĐƯỜNG LAM SƠN",
+          "ceo": "Lê Văn Tân",
+          "tax_code": "2800463346",
+          "industry": "Sản xuất, chế biến và kinh doanh đường"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 59,
+          "name": "CÔNG TY TNHH NƯỚC GIẢI KHÁT SUNTORY PEPSICO VIỆT NAM",
+          "ceo": "Uday Shankar Sinha",
+          "tax_code": "0300816663",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 136,
+          "name": "CÔNG TY CP GIAO DỊCH HÀNG HÓA TÂY NGUYÊN",
+          "ceo": "Đỗ Văn Thắng",
+          "tax_code": "6001552050",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 169,
+          "name": "TẬP ĐOÀN TRUNG NGUYÊN LEGEND",
+          "ceo": "Đặng Lê Nguyên Vũ",
+          "tax_code": "0304324655",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 198,
+          "name": "CÔNG TY TNHH URC VIỆT NAM",
+          "ceo": "Mr.Jean-Pierre “Jai” Gamboa",
+          "tax_code": "3700549827",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 244,
+          "name": "CÔNG TY CP CAFE CMD",
+          "ceo": "Dương Lê Ngọc Hạnh",
+          "tax_code": "0309984207",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 393,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI - DỊCH VỤ TÂN HIỆP PHÁT",
+          "ceo": "Trần Quý Thanh",
+          "tax_code": "0301387752",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 441,
+          "name": "CÔNG TY CP VINACAFÉ BIÊN HÒA",
+          "ceo": "Đoàn Quốc Hưng",
+          "tax_code": "3600261626",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        },
+        {
+          "rank": 458,
+          "name": "CÔNG TY CP THỰC PHẨM VÀ NƯỚC GIẢI KHÁT NAM VIỆT",
+          "ceo": "Bùi Thị Thu Hương",
+          "tax_code": "3702469912",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống không cồn"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…",
+      "total_companies": 8,
+      "companies": [
+        {
+          "rank": 1,
+          "name": "CÔNG TY TNHH SAMSUNG ELECTRONICS VIỆT NAM THÁI NGUYÊN",
+          "ceo": "Kim Iee Soo",
+          "tax_code": "4601124536",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 17,
+          "name": "CÔNG TY TNHH LG ELECTRONICS VIỆT NAM HẢI PHÒNG",
+          "ceo": "Brian Kwon",
+          "tax_code": "0201311397",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 77,
+          "name": "CÔNG TY TNHH ĐIỆN TỬ THÔNG MINH TCL (VIỆT NAM)",
+          "ceo": "Ding, Wei",
+          "tax_code": "3702670794",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 79,
+          "name": "CÔNG TY CP THẾ GIỚI SỐ",
+          "ceo": "Đoàn Hồng Việt",
+          "tax_code": "0302861742",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 249,
+          "name": "CÔNG TY CP DỊCH VỤ PHÂN PHỐI TỔNG HỢP DẦU KHÍ",
+          "ceo": "Vũ Tiến Dương",
+          "tax_code": "0305482862",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 342,
+          "name": "CÔNG TY TNHH MTV CÔNG NGHỆ TIN HỌC VIỄN SƠN",
+          "ceo": "Ngô Thị Bích Thuỷ",
+          "tax_code": "0302866490",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 435,
+          "name": "CÔNG TY CP TẬP ĐOÀN NAGAKAWA",
+          "ceo": "Nguyễn Thị Huyền Thương",
+          "tax_code": "2500217389",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        },
+        {
+          "rank": 482,
+          "name": "CÔNG TY CP MÁY TÍNH VĨNH XUÂN",
+          "ceo": "Ngô Thị Kim Ngân",
+          "tax_code": "0100516045",
+          "industry": "Sản xuất, kinh doanh thiết bị điện tử, điện lạnh, công nghệ thông tin, viễn thông…"
+        }
+      ]
+    },
+    {
+      "industry": "Dịch vụ tài chính khác",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 31,
+          "name": "TẬP ĐOÀN BẢO VIỆT",
+          "ceo": "Nguyễn Xuân Việt",
+          "tax_code": "0100111761",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 153,
+          "name": "TỔNG CÔNG TY ĐẦU TƯ VÀ KINH DOANH VỐN NHÀ NƯỚC-CÔNG TY TNHH",
+          "ceo": "Nguyễn Chí Thành",
+          "tax_code": "0101992921",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 201,
+          "name": "CÔNG TY TÀI CHÍNH TNHH HD SAISON",
+          "ceo": "Nguyễn Hữu Nhân",
+          "tax_code": "0304990133",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 228,
+          "name": "CÔNG TY CP TẬP ĐOÀN T&T",
+          "ceo": "Mai Xuân Sơn",
+          "tax_code": "0100233223",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 237,
+          "name": "CÔNG TY TÀI CHÍNH TÍN DỤNG TIÊU DÙNG TNHH MB SHINSEI",
+          "ceo": "Đinh Quang Huy",
+          "tax_code": "0107349019",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 321,
+          "name": "CÔNG TY CP ĐẦU TƯ HẠ TẦNG KỸ THUẬT TP. HỒ CHÍ MINH",
+          "ceo": "Lê Quốc Bình",
+          "tax_code": "0302483177",
+          "industry": "Dịch vụ tài chính khác"
+        },
+        {
+          "rank": 339,
+          "name": "CÔNG TY CP THANH TOÁN QUỐC GIA VIỆT NAM",
+          "ceo": "Nguyễn Tú Anh",
+          "tax_code": "0101517122",
+          "industry": "Dịch vụ tài chính khác"
+        }
+      ]
+    },
+    {
+      "industry": "Hoạt động khác hỗ trợ cho vận tải",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 72,
+          "name": "TỔNG CÔNG TY CẢNG HÀNG KHÔNG VIỆT NAM - CTCP",
+          "ceo": "Nguyễn Đức Hùng",
+          "tax_code": "0311638525",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 214,
+          "name": "CÔNG TY CP GIAO NHẬN VẬN TẢI CON ONG",
+          "ceo": "Đinh Hữu Thạnh",
+          "tax_code": "0303482440",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 227,
+          "name": "CÔNG TY CP GIAO NHẬN TOÀN CẦU DHL (VIỆT NAM)",
+          "ceo": "Laurence Cheung",
+          "tax_code": "0305707643",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 235,
+          "name": "CÔNG TY CP TẬP ĐOÀN ITL",
+          "ceo": "Tô Hoàng Anh",
+          "tax_code": "0301909173",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 317,
+          "name": "TỔNG CÔNG TY QUẢN LÝ BAY VIỆT NAM-CÔNG TY TNHH",
+          "ceo": "Nguyễn Công Long",
+          "tax_code": "0100108624",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 369,
+          "name": "CÔNG TY CP TRANSIMEX",
+          "ceo": "Lê Duy Hiệp",
+          "tax_code": "0301874259",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        },
+        {
+          "rank": 418,
+          "name": "CÔNG TY LIÊN DOANH TNHH NIPPON EXPRESS (VIỆT NAM)",
+          "ceo": "Takushi Mogi",
+          "tax_code": "0302065148",
+          "industry": "Hoạt động khác hỗ trợ cho vận tải"
+        }
+      ]
+    },
+    {
+      "industry": "Kinh doanh kim loại, sắt thép, kim khí…",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 44,
+          "name": "TỔNG CÔNG TY THÉP VIỆT NAM - CTCP",
+          "ceo": "Nghiêm Xuân Đa",
+          "tax_code": "0100100047",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 101,
+          "name": "CÔNG TY CP THƯƠNG MẠI THÁI HƯNG",
+          "ceo": "Nguyễn Văn Tuấn",
+          "tax_code": "4600310787",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 187,
+          "name": "CÔNG TY CP QH PLUS",
+          "ceo": "Nguyễn Quang Huy",
+          "tax_code": "0304300326",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 268,
+          "name": "CÔNG TY CP TẬP ĐOÀN IPC",
+          "ceo": "Phí Phong Hà",
+          "tax_code": "0102055583",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 308,
+          "name": "CÔNG TY CP KIM KHÍ MIỀN TRUNG",
+          "ceo": "Nguyễn Anh Hoàng",
+          "tax_code": "0400101605",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 373,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ KINH DOANH THÉP NHÂN LUẬT",
+          "ceo": "Phan Châu Luật",
+          "tax_code": "0400102616",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        },
+        {
+          "rank": 468,
+          "name": "CÔNG TY CỔ PHẦN TÔN THÉP VIỆT PHÁP",
+          "ceo": "Mai Minh Nguyệt",
+          "tax_code": "0107675502",
+          "industry": "Kinh doanh kim loại, sắt thép, kim khí…"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 104,
+          "name": "CÔNG TY CP ACECOOK VIỆT NAM",
+          "ceo": "Kajiwara Junichi",
+          "tax_code": "0300808687",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 105,
+          "name": "CÔNG TY CP NÔNG NGHIỆP VIỆT PHI",
+          "ceo": "Tô Thị Thùy Linh",
+          "tax_code": "0315542616",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 287,
+          "name": "CÔNG TY CP UNIBEN",
+          "ceo": "Vũ Tiến Dũng",
+          "tax_code": "0301442989",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 406,
+          "name": "CÔNG TY CP THỦY SẢN VÀ THƯƠNG MẠI THUẬN PHƯỚC",
+          "ceo": "Nguyễn Thị Phi Anh",
+          "tax_code": "0400100432",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 419,
+          "name": "CÔNG TY CP THỰC PHẨM Á CHÂU",
+          "ceo": "Nguyễn Mạnh Hà",
+          "tax_code": "3700150020",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 420,
+          "name": "CÔNG TY TNHH ĐẠI THÀNH",
+          "ceo": "Hà Văn Tính",
+          "tax_code": "1200631935",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        },
+        {
+          "rank": 436,
+          "name": "CÔNG TY CỔ PHẦN LC FOODS",
+          "ceo": "Huỳnh Thị Minh Tú",
+          "tax_code": "3702777811",
+          "industry": "Sản xuất, chế biến và kinh doanh thực phẩm đóng gói, ăn liền, đồ hộp"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 119,
+          "name": "CÔNG TY CP XUẤT NHẬP KHẨU THỦ CÔNG MỸ NGHỆ",
+          "ceo": "Vũ Hải",
+          "tax_code": "0100107356",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 309,
+          "name": "CÔNG TY TNHH SÀN NHÀ VĨNH DỤ VIỆT NAM",
+          "ceo": "Chen Yong Xing",
+          "tax_code": "3702753786",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 311,
+          "name": "CÔNG TY TNHH HOÀNG ĐẠI VƯƠNG",
+          "ceo": "Nguyễn Đức Hậu",
+          "tax_code": "3600697236",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 327,
+          "name": "CÔNG TY CỔ PHẦN GỖ AN CƯỜNG",
+          "ceo": "Lê Đức Nghĩa",
+          "tax_code": "3700748131",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 392,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ PHÁT TRIỂN NHỰA GỖ CHÂU ÂU",
+          "ceo": "Đào Tiến Thịnh",
+          "tax_code": "0107094917",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 409,
+          "name": "CÔNG TY CP TẬP ĐOÀN KES",
+          "ceo": "Trịnh Hữu Kiên",
+          "tax_code": "0317087680",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        },
+        {
+          "rank": 439,
+          "name": "CÔNG TY CỔ PHẦN TEKCOM",
+          "ceo": "Vũ Quang Huy",
+          "tax_code": "3702612545",
+          "industry": "Sản xuất, kinh doanh gỗ, sản phẩm từ gỗ và nội thất"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 110,
+          "name": "TỔNG CÔNG TY VẬT TƯ NÔNG NGHIỆP - CTCP",
+          "ceo": "Bùi Tuấn Long",
+          "tax_code": "0100104468",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 114,
+          "name": "CÔNG TY CỔ PHẦN - TỔNG CÔNG TY PHÂN BÓN DẦU KHÍ CÀ MAU",
+          "ceo": "Nguyễn Thanh Tùng",
+          "tax_code": "2001012298",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 115,
+          "name": "TỔNG CÔNG TY PHÂN BÓN VÀ HÓA CHẤT DẦU KHÍ - CTCP",
+          "ceo": "Phan Công Thành",
+          "tax_code": "0303165480",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 166,
+          "name": "CÔNG TY CP PHÂN BÓN BÌNH ĐIỀN",
+          "ceo": "Ngô Văn Đông",
+          "tax_code": "0302975517",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 310,
+          "name": "CÔNG TY CP TẬP ĐOÀN VINACAM",
+          "ceo": "Vũ Duy Hải",
+          "tax_code": "0303800051",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 350,
+          "name": "CÔNG TY CP VẬT TƯ NÔNG SẢN",
+          "ceo": "Nguyễn Tiến Dũng",
+          "tax_code": "0100104066",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        },
+        {
+          "rank": 499,
+          "name": "CÔNG TY CP PHÂN BÓN VÀ HÓA CHẤT DẦU KHÍ MIỀN BẮC",
+          "ceo": "Cao Trung Kiên",
+          "tax_code": "0102886450",
+          "industry": "Sản xuất, kinh doanh phân bón, thuốc trừ sâu"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt",
+      "total_companies": 7,
+      "companies": [
+        {
+          "rank": 98,
+          "name": "TẬP ĐOÀN DỆT MAY VIỆT NAM",
+          "ceo": "Lê Tiến Trường",
+          "tax_code": "0100100008",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 171,
+          "name": "CÔNG TY CP DỆT RENZE",
+          "ceo": "Zhou Bo Qin",
+          "tax_code": "3600852146",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 284,
+          "name": "TỔNG CÔNG TY CP DỆT MAY HÒA THỌ",
+          "ceo": "Nguyễn Ngọc Bình",
+          "tax_code": "0400101556",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 286,
+          "name": "CÔNG TY TNHH MTV TỔNG CÔNG TY 28",
+          "ceo": "Đỗ Thanh Tùng",
+          "tax_code": "0300516772",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 370,
+          "name": "CÔNG TY TNHH BEST PACIFIC VIỆT NAM",
+          "ceo": "Zhang Haitao",
+          "tax_code": "0801153061",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 433,
+          "name": "CÔNG TY TNHH MINH HƯNG TIỀN GIANG (MINH HƯNG GROUP)",
+          "ceo": "Phạm Tú Anh",
+          "tax_code": "1200748517",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        },
+        {
+          "rank": 488,
+          "name": "TỔNG CÔNG TY CP PHONG PHÚ",
+          "ceo": "Phạm Xuân Trình",
+          "tax_code": "0301446006",
+          "industry": "Sản xuất, kinh doanh sợi, sản phẩm dệt"
+        }
+      ]
+    },
+    {
+      "industry": "Hoạt động thông tin khác",
+      "total_companies": 6,
+      "companies": [
+        {
+          "rank": 23,
+          "name": "CÔNG TY CP FPT",
+          "ceo": "Nguyễn Văn Khoa",
+          "tax_code": "0101248141",
+          "industry": "Hoạt động thông tin khác"
+        },
+        {
+          "rank": 111,
+          "name": "CÔNG TY CP CÔNG NGHỆ VÀ DỊCH VỤ IMEDIA",
+          "ceo": "Phạm Ngọc Tú",
+          "tax_code": "0105837941",
+          "industry": "Hoạt động thông tin khác"
+        },
+        {
+          "rank": 186,
+          "name": "CÔNG TY CP TẬP ĐOÀN CÔNG NGHỆ CMC",
+          "ceo": "Nguyễn Trung Chính",
+          "tax_code": "0100244112",
+          "industry": "Hoạt động thông tin khác"
+        },
+        {
+          "rank": 200,
+          "name": "CÔNG TY CP ĐẦU TƯ VÀ PHÁT TRIỂN CÔNG NGHỆ QUỐC GIA ADG",
+          "ceo": "Đặng Vũ Toàn",
+          "tax_code": "0102023052",
+          "industry": "Hoạt động thông tin khác"
+        },
+        {
+          "rank": 202,
+          "name": "CÔNG TY TNHH FPT IS",
+          "ceo": "Nguyễn Hoàng Minh",
+          "tax_code": "0104128565",
+          "industry": "Hoạt động thông tin khác"
+        },
+        {
+          "rank": 386,
+          "name": "CÔNG TY CP CÔNG NGHỆ ELITE",
+          "ceo": "Trần Hoài Phương Chi",
+          "tax_code": "0303853575",
+          "industry": "Hoạt động thông tin khác"
+        }
+      ]
+    },
+    {
+      "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế",
+      "total_companies": 6,
+      "companies": [
+        {
+          "rank": 35,
+          "name": "CÔNG TY CP DƯỢC LIỆU TRUNG ƯƠNG 2",
+          "ceo": "Nguyễn Công Chiến",
+          "tax_code": "0302597576",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 96,
+          "name": "CÔNG TY TNHH DƯỢC PHẨM GIGAMED",
+          "ceo": "Trần Bảo Lâm",
+          "tax_code": "0316417470",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 258,
+          "name": "TỔNG CÔNG TY DƯỢC VIỆT NAM - CTCP",
+          "ceo": "Hàn Thị Khánh Vinh",
+          "tax_code": "0100109385",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 282,
+          "name": "CÔNG TY TNHH SANOFI-AVENTIS VIỆT NAM",
+          "ceo": "Haissam Chraiteh",
+          "tax_code": "0300782774",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 325,
+          "name": "CÔNG TY CP DƯỢC PHẨM THIẾT BỊ Y TẾ HÀ NỘI",
+          "ceo": "Đinh Văn Đông",
+          "tax_code": "0100109699",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 397,
+          "name": "CÔNG TY CP DƯỢC PHẨM TRUNG ƯƠNG CODUPHA",
+          "ceo": "Bùi Hữu Hiền",
+          "tax_code": "0300483319",
+          "industry": "Kinh doanh, phân phối dược phẩm, thiết bị y tế"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo",
+      "total_companies": 6,
+      "companies": [
+        {
+          "rank": 76,
+          "name": "CÔNG TY TNHH NESTLÉ VIỆT NAM",
+          "ceo": "Binu Jacob",
+          "tax_code": "3600235305",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        },
+        {
+          "rank": 145,
+          "name": "CÔNG TY TNHH THỰC PHẨM ORION VINA",
+          "ceo": "Park Se Yeol",
+          "tax_code": "3700667933",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        },
+        {
+          "rank": 176,
+          "name": "CÔNG TY CP TẬP ĐOÀN KIDO",
+          "ceo": "Trần Lệ Nguyên",
+          "tax_code": "0302705302",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        },
+        {
+          "rank": 275,
+          "name": "CÔNG TY CP MONDELEZ KINH ĐÔ VIỆT NAM",
+          "ceo": "Hemant Kumar Rupani",
+          "tax_code": "3700599641",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        },
+        {
+          "rank": 292,
+          "name": "CÔNG TY TNHH PERFETTI VAN MELLE (VIỆT NAM)",
+          "ceo": "Sharma Nikhil",
+          "tax_code": "3700698272",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        },
+        {
+          "rank": 479,
+          "name": "CÔNG TY CP LIWAYWAY VIỆT NAM",
+          "ceo": "Oszen Chan",
+          "tax_code": "3700230195",
+          "industry": "Sản xuất, chế biến và kinh doanh bánh kẹo"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, truyền tải, phân phối điện",
+      "total_companies": 6,
+      "companies": [
+        {
+          "rank": 42,
+          "name": "TỔNG CÔNG TY PHÁT ĐIỆN 1",
+          "ceo": "Lê Hải Đăng",
+          "tax_code": "5701662152",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        },
+        {
+          "rank": 55,
+          "name": "TỔNG CÔNG TY ĐIỆN LỰC DẦU KHÍ VIỆT NAM - CTCP",
+          "ceo": "Lê Như Linh",
+          "tax_code": "0102276173",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        },
+        {
+          "rank": 68,
+          "name": "TỔNG CÔNG TY PHÁT ĐIỆN 2 - CTCP",
+          "ceo": "Nguyễn Hữu Thịnh",
+          "tax_code": "1800590430",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        },
+        {
+          "rank": 116,
+          "name": "CÔNG TY TNHH ĐIỆN LỰC AES MÔNG DƯƠNG",
+          "ceo": "David Stone",
+          "tax_code": "5701384498",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        },
+        {
+          "rank": 194,
+          "name": "CÔNG TY CP NHIỆT ĐIỆN PHẢ LẠI",
+          "ceo": "Phạm Văn Thư",
+          "tax_code": "0800296853",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        },
+        {
+          "rank": 240,
+          "name": "CÔNG TY CP ĐIỆN LỰC DẦU KHÍ NHƠN TRẠCH 2",
+          "ceo": "Ngô Đức Nhân",
+          "tax_code": "3600897316",
+          "industry": "Sản xuất, truyền tải, phân phối điện"
+        }
+      ]
+    },
+    {
+      "industry": "Viễn thông",
+      "total_companies": 6,
+      "companies": [
+        {
+          "rank": 5,
+          "name": "TẬP ĐOÀN CÔNG NGHIỆP - VIỄN THÔNG QUÂN ĐỘI",
+          "ceo": "Tào Đức Thắng",
+          "tax_code": "0100109106",
+          "industry": "Viễn thông"
+        },
+        {
+          "rank": 26,
+          "name": "TẬP ĐOÀN BƯU CHÍNH VIỄN THÔNG VIỆT NAM",
+          "ceo": "Huỳnh Quang Liêm",
+          "tax_code": "0100684378",
+          "industry": "Viễn thông"
+        },
+        {
+          "rank": 33,
+          "name": "TỔNG CÔNG TY DỊCH VỤ VIỄN THÔNG",
+          "ceo": "Nguyễn Văn Tấn",
+          "tax_code": "0106869738",
+          "industry": "Viễn thông"
+        },
+        {
+          "rank": 38,
+          "name": "TỔNG CÔNG TY CP ĐẦU TƯ QUỐC TẾ VIETTEL",
+          "ceo": "Nguyễn Thị Hoa",
+          "tax_code": "0102409426",
+          "industry": "Viễn thông"
+        },
+        {
+          "rank": 75,
+          "name": "TỔNG CÔNG TY VIỄN THÔNG MOBIFONE",
+          "ceo": "Trần Đức Thành",
+          "tax_code": "0100686209",
+          "industry": "Viễn thông"
+        },
+        {
+          "rank": 97,
+          "name": "CÔNG TY CP VIỄN THÔNG FPT",
+          "ceo": "Hoàng Việt Anh",
+          "tax_code": "0101778163",
+          "industry": "Viễn thông"
+        }
+      ]
+    },
+    {
+      "industry": "Bán lẻ khác",
+      "total_companies": 5,
+      "companies": [
+        {
+          "rank": 204,
+          "name": "CÔNG TY TNHH MTV HERBALIFE VIỆT NAM",
+          "ceo": "Vũ Văn Thắng",
+          "tax_code": "0309069208",
+          "industry": "Bán lẻ khác"
+        },
+        {
+          "rank": 232,
+          "name": "CÔNG TY CP GAD VIỆT NAM",
+          "ceo": "Trịnh Hoài Viên",
+          "tax_code": "3401196891",
+          "industry": "Bán lẻ khác"
+        },
+        {
+          "rank": 354,
+          "name": "CÔNG TY TNHH ONPOINT",
+          "ceo": "Trần Vũ Quang",
+          "tax_code": "0314709816",
+          "industry": "Bán lẻ khác"
+        },
+        {
+          "rank": 411,
+          "name": "CÔNG TY CP DỊCH VỤ HÀNG KHÔNG SÂN BAY TÂN SƠN NHẤT (SASCO)",
+          "ceo": "Dư Kim Thăng",
+          "tax_code": "0301123125",
+          "industry": "Bán lẻ khác"
+        },
+        {
+          "rank": 467,
+          "name": "CÔNG TY CP ĐẦU TƯ LBM",
+          "ceo": "Nguyễn Mạnh Bảo",
+          "tax_code": "0308783233",
+          "industry": "Bán lẻ khác"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa",
+      "total_companies": 5,
+      "companies": [
+        {
+          "rank": 24,
+          "name": "CÔNG TY CP SỮA VIỆT NAM",
+          "ceo": "Mai Kiều Liên",
+          "tax_code": "0300588569",
+          "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa"
+        },
+        {
+          "rank": 124,
+          "name": "CÔNG TY CP THỰC PHẨM SỮA TH",
+          "ceo": "Rami Hamad",
+          "tax_code": "0103414411",
+          "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa"
+        },
+        {
+          "rank": 330,
+          "name": "CÔNG TY CP SỮA VITADAIRY VIỆT NAM",
+          "ceo": "Nguyễn Bích Hảo",
+          "tax_code": "3702652869",
+          "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa"
+        },
+        {
+          "rank": 414,
+          "name": "CÔNG TY CP GIỐNG BÒ SỮA MỘC CHÂU",
+          "ceo": "Phạm Hải Nam",
+          "tax_code": "5500154060",
+          "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa"
+        },
+        {
+          "rank": 483,
+          "name": "CÔNG TY CP THỰC PHẨM QUỐC TẾ NUTI KD",
+          "ceo": "Trần Quốc Nguyên",
+          "tax_code": "0302901882",
+          "industry": "Sản xuất, chế biến và kinh doanh sữa, sản phẩm từ sữa"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh thuốc lá",
+      "total_companies": 5,
+      "companies": [
+        {
+          "rank": 62,
+          "name": "TỔNG CÔNG TY THUỐC LÁ VIỆT NAM - CÔNG TY TNHH MTV",
+          "ceo": "Trần Sơn Châu",
+          "tax_code": "0101216069",
+          "industry": "Sản xuất, chế biến và kinh doanh thuốc lá"
+        },
+        {
+          "rank": 170,
+          "name": "TỔNG CÔNG TY KHÁNH VIỆT - CÔNG TY TNHH MTV",
+          "ceo": "Lê Tiến Anh",
+          "tax_code": "4200486169",
+          "industry": "Sản xuất, chế biến và kinh doanh thuốc lá"
+        },
+        {
+          "rank": 208,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI KHATOCO",
+          "ceo": "Nguyễn Đình Thạch",
+          "tax_code": "4200485207",
+          "industry": "Sản xuất, chế biến và kinh doanh thuốc lá"
+        },
+        {
+          "rank": 251,
+          "name": "TỔNG CÔNG TY CÔNG NGHIỆP SÀI GÒN - TNHH MTV",
+          "ceo": "Nguyễn Phương Đông",
+          "tax_code": "0300713668",
+          "industry": "Sản xuất, chế biến và kinh doanh thuốc lá"
+        },
+        {
+          "rank": 462,
+          "name": "TỔNG CÔNG TY CÔNG NGHIỆP THỰC PHẨM ĐỒNG NAI - MTV CÔNG TY TNHH",
+          "ceo": "Nguyễn Thị Lệ Hồng",
+          "tax_code": "3600253505",
+          "industry": "Sản xuất, chế biến và kinh doanh thuốc lá"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải đường biển",
+      "total_companies": 5,
+      "companies": [
+        {
+          "rank": 93,
+          "name": "TỔNG CÔNG TY HÀNG HẢI VIỆT NAM - CTCP",
+          "ceo": "Nguyễn Cảnh Tĩnh",
+          "tax_code": "0100104595",
+          "industry": "Vận tải đường biển"
+        },
+        {
+          "rank": 130,
+          "name": "TỔNG CÔNG TY CP VẬN TẢI DẦU KHÍ",
+          "ceo": "Nguyễn Duyên Hiếu",
+          "tax_code": "0302743192",
+          "industry": "Vận tải đường biển"
+        },
+        {
+          "rank": 245,
+          "name": "CÔNG TY CP VẬN TẢI BIỂN VIỆT NAM",
+          "ceo": "Cao Minh Tuấn",
+          "tax_code": "0200106490",
+          "industry": "Vận tải đường biển"
+        },
+        {
+          "rank": 450,
+          "name": "CÔNG TY CP VẬN TẢI NHẬT VIỆT",
+          "ceo": "Nguyễn Hồng Hiệp",
+          "tax_code": "0308515724",
+          "industry": "Vận tải đường biển"
+        },
+        {
+          "rank": 489,
+          "name": "CÔNG TY CP VẬN TẢI SẢN PHẨM KHÍ QUỐC TẾ",
+          "ceo": "Đoàn Đức Trọng",
+          "tax_code": "0305390530",
+          "industry": "Vận tải đường biển"
+        }
+      ]
+    },
+    {
+      "industry": "Hoạt động nông nghiệp khác",
+      "total_companies": 4,
+      "companies": [
+        {
+          "rank": 66,
+          "name": "CÔNG TY TNHH OLAM VIỆT NAM",
+          "ceo": "Amit Verma",
+          "tax_code": "6000346337",
+          "industry": "Hoạt động nông nghiệp khác"
+        },
+        {
+          "rank": 103,
+          "name": "CÔNG TY CP TẬP ĐOÀN PAN",
+          "ceo": "Nguyễn Trà My",
+          "tax_code": "0301472704",
+          "industry": "Hoạt động nông nghiệp khác"
+        },
+        {
+          "rank": 222,
+          "name": "CÔNG TY TNHH SUCAFINA VIỆT NAM",
+          "ceo": "Tô Thanh Vinh",
+          "tax_code": "0302695710",
+          "industry": "Hoạt động nông nghiệp khác"
+        },
+        {
+          "rank": 448,
+          "name": "CÔNG TY CP TẬP ĐOÀN GIỐNG CÂY TRỒNG VIỆT NAM",
+          "ceo": "Nguyễn Quang Trường",
+          "tax_code": "0101449271",
+          "industry": "Hoạt động nông nghiệp khác"
+        }
+      ]
+    },
+    {
+      "industry": "Kho bãi, bốc xếp hàng hóa",
+      "total_companies": 4,
+      "companies": [
+        {
+          "rank": 123,
+          "name": "CÔNG TY TNHH MTV TỔNG CÔNG TY TÂN CẢNG SÀI GÒN",
+          "ceo": "Ngô Minh Thuấn",
+          "tax_code": "0300514849",
+          "industry": "Kho bãi, bốc xếp hàng hóa"
+        },
+        {
+          "rank": 142,
+          "name": "CÔNG TY CP CẢNG RAU QUẢ",
+          "ceo": "Phạm Ngọc Quỳnh",
+          "tax_code": "0302336158",
+          "industry": "Kho bãi, bốc xếp hàng hóa"
+        },
+        {
+          "rank": 413,
+          "name": "CÔNG TY CP CONTAINER VIỆT NAM",
+          "ceo": "Tạ Công Thông",
+          "tax_code": "0200453688",
+          "industry": "Kho bãi, bốc xếp hàng hóa"
+        },
+        {
+          "rank": 461,
+          "name": "CÔNG TY CP KHO VẬN MIỀN NAM",
+          "ceo": "Đặng Vũ Thành",
+          "tax_code": "0300645369",
+          "industry": "Kho bãi, bốc xếp hàng hóa"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất dược phẩm, thiết bị y tế",
+      "total_companies": 4,
+      "companies": [
+        {
+          "rank": 256,
+          "name": "CÔNG TY CP DƯỢC HẬU GIANG",
+          "ceo": "Toshiyuki Ishii",
+          "tax_code": "1800156801",
+          "industry": "Sản xuất dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 336,
+          "name": "CÔNG TY CP SANOFI VIỆT NAM",
+          "ceo": "Kevin Lee Doak",
+          "tax_code": "0312233458",
+          "industry": "Sản xuất dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 377,
+          "name": "CÔNG TY TNHH B.BRAUN VIỆT NAM",
+          "ceo": "Torben Minko",
+          "tax_code": "0100114064",
+          "industry": "Sản xuất dược phẩm, thiết bị y tế"
+        },
+        {
+          "rank": 477,
+          "name": "CÔNG TY CP TRAPHACO",
+          "ceo": "Trần Túc Mã",
+          "tax_code": "0100108656",
+          "industry": "Sản xuất dược phẩm, thiết bị y tế"
+        }
+      ]
+    },
+    {
+      "industry": "Bưu chính, chuyển phát",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 87,
+          "name": "TỔNG CÔNG TY CP BƯU CHÍNH VIETTEL",
+          "ceo": "Phùng Văn Cường",
+          "tax_code": "0104093672",
+          "industry": "Bưu chính, chuyển phát"
+        },
+        {
+          "rank": 102,
+          "name": "TỔNG CÔNG TY BƯU ĐIỆN VIỆT NAM",
+          "ceo": "Chu Quang Hào",
+          "tax_code": "0102595740",
+          "industry": "Bưu chính, chuyển phát"
+        },
+        {
+          "rank": 243,
+          "name": "CÔNG TY CP DỊCH VỤ GIAO HÀNG NHANH",
+          "ceo": "Lương Duy Hoài",
+          "tax_code": "0311907295",
+          "industry": "Bưu chính, chuyển phát"
+        }
+      ]
+    },
+    {
+      "industry": "Chăn nuôi",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 261,
+          "name": "CÔNG TY CP NÔNG NGHIỆP BAF VIỆT NAM",
+          "ceo": "Bùi Hương Giang",
+          "tax_code": "0107795944",
+          "industry": "Chăn nuôi"
+        },
+        {
+          "rank": 391,
+          "name": "CÔNG TY TNHH MTV BÒ SỮA VIỆT NAM",
+          "ceo": "Trịnh Phương Nam",
+          "tax_code": "5000268824",
+          "industry": "Chăn nuôi"
+        },
+        {
+          "rank": 403,
+          "name": "TỔNG CÔNG TY CHĂN NUÔI VIỆT NAM - CTCP",
+          "ceo": "Trịnh Quốc Dũng",
+          "tax_code": "0100104443",
+          "industry": "Chăn nuôi"
+        }
+      ]
+    },
+    {
+      "industry": "Du lịch",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 223,
+          "name": "CÔNG TY CP DU LỊCH VIETRAVEL",
+          "ceo": "Trần Đoàn Thế Duy",
+          "tax_code": "0300465937",
+          "industry": "Du lịch"
+        },
+        {
+          "rank": 294,
+          "name": "CÔNG TY CP XÂY DỰNG THƯƠNG MẠI DU LỊCH HỒNG NGỌC HÀ",
+          "ceo": "Nguyễn Quang Bàng",
+          "tax_code": "0301479499",
+          "industry": "Du lịch"
+        },
+        {
+          "rank": 341,
+          "name": "CÔNG TY TNHH MTV DỊCH VỤ LỮ HÀNH SAIGONTOURIST",
+          "ceo": "Nguyễn Thành Lưu",
+          "tax_code": "0310891532",
+          "industry": "Du lịch"
+        }
+      ]
+    },
+    {
+      "industry": "Hoạt động công nghiệp khác",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 120,
+          "name": "CÔNG TY TNHH HÀO HƯNG",
+          "ceo": "Thang Văn Hóa",
+          "tax_code": "0301952517",
+          "industry": "Hoạt động công nghiệp khác"
+        },
+        {
+          "rank": 141,
+          "name": "CÔNG TY CP PHÂN PHỐI KHÍ THẤP ÁP DẦU KHÍ VIỆT NAM",
+          "ceo": "Trần Thanh Nam",
+          "tax_code": "0304998686",
+          "industry": "Hoạt động công nghiệp khác"
+        },
+        {
+          "rank": 264,
+          "name": "CÔNG TY CP TẬP ĐOÀN KIM TÍN",
+          "ceo": "Trịnh Hữu Kiên",
+          "tax_code": "0303738780",
+          "industry": "Hoạt động công nghiệp khác"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh dầu ăn, mỡ động thực vật",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 138,
+          "name": "CÔNG TY TNHH CALOFIC",
+          "ceo": "Vũ Văn Phú",
+          "tax_code": "5700101362",
+          "industry": "Sản xuất, chế biến và kinh doanh dầu ăn, mỡ động thực vật"
+        },
+        {
+          "rank": 289,
+          "name": "CÔNG TY CP DẦU THỰC VẬT TƯỜNG AN",
+          "ceo": "Bùi Thanh Tùng",
+          "tax_code": "0303498754",
+          "industry": "Sản xuất, chế biến và kinh doanh dầu ăn, mỡ động thực vật"
+        },
+        {
+          "rank": 399,
+          "name": "CÔNG TY CP THỰC PHẨM AN LONG",
+          "ceo": "Huỳnh Tuân Phương Mai",
+          "tax_code": "1100814572",
+          "industry": "Sản xuất, chế biến và kinh doanh dầu ăn, mỡ động thực vật"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh gia vị, nước chấm",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 185,
+          "name": "CÔNG TY CP HỮU HẠN VEDAN VIỆT NAM",
+          "ceo": "NI CHIH HAO",
+          "tax_code": "3600239719",
+          "industry": "Sản xuất, chế biến và kinh doanh gia vị, nước chấm"
+        },
+        {
+          "rank": 353,
+          "name": "CÔNG TY CP THỰC PHẨM CHOLIMEX",
+          "ceo": "Diệp Nam Hải",
+          "tax_code": "0304475742",
+          "industry": "Sản xuất, chế biến và kinh doanh gia vị, nước chấm"
+        },
+        {
+          "rank": 422,
+          "name": "CÔNG TY TNHH DAESANG VIỆT NAM",
+          "ceo": "Shin Sangho",
+          "tax_code": "2600109933",
+          "industry": "Sản xuất, chế biến và kinh doanh gia vị, nước chấm"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, chế biến và kinh doanh đồ uống có cồn",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 50,
+          "name": "TỔNG CÔNG TY CP BIA - RƯỢU - NƯỚC GIẢI KHÁT SÀI GÒN",
+          "ceo": "Lester Tan Teck Chuan",
+          "tax_code": "0300583659",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống có cồn"
+        },
+        {
+          "rank": 182,
+          "name": "TỔNG CÔNG TY CP BIA - RƯỢU - NƯỚC GIẢI KHÁT HÀ NỘI",
+          "ceo": "Ngô Quế Lâm",
+          "tax_code": "0101376672",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống có cồn"
+        },
+        {
+          "rank": 442,
+          "name": "CÔNG TY TNHH THƯƠNG MẠI VÀ VẬN TẢI THÁI TÂN",
+          "ceo": "Nguyễn Thanh Nga",
+          "tax_code": "0101188943",
+          "industry": "Sản xuất, chế biến và kinh doanh đồ uống có cồn"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh hóa mỹ phẩm",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 43,
+          "name": "CÔNG TY TNHH QUỐC TẾ UNILEVER VIỆT NAM",
+          "ceo": "JV Raman",
+          "tax_code": "0300762150",
+          "industry": "Sản xuất, kinh doanh hóa mỹ phẩm"
+        },
+        {
+          "rank": 273,
+          "name": "CÔNG TY TNHH L'OREAL VIỆT NAM",
+          "ceo": "Benjamin Rachow",
+          "tax_code": "0102289856",
+          "industry": "Sản xuất, kinh doanh hóa mỹ phẩm"
+        },
+        {
+          "rank": 416,
+          "name": "CÔNG TY CP BỘT GIẶT LIX",
+          "ceo": "Cao Thành Tín",
+          "tax_code": "0301444263",
+          "industry": "Sản xuất, kinh doanh hóa mỹ phẩm"
+        }
+      ]
+    },
+    {
+      "industry": "Ẩm thực",
+      "total_companies": 3,
+      "companies": [
+        {
+          "rank": 224,
+          "name": "CÔNG TY CP TẬP ĐOÀN GOLDEN GATE",
+          "ceo": "Đào Thế Vinh",
+          "tax_code": "0102721191",
+          "industry": "Ẩm thực"
+        },
+        {
+          "rank": 306,
+          "name": "CÔNG TY CP DỊCH VỤ CÀ PHÊ CAO NGUYÊN",
+          "ceo": "Lê Thái Anh",
+          "tax_code": "0309965814",
+          "industry": "Ẩm thực"
+        },
+        {
+          "rank": 398,
+          "name": "CÔNG TY TNHH JOLLIBEE VIỆT NAM",
+          "ceo": "Lâm Hồng Nguyễn",
+          "tax_code": "0303883266",
+          "industry": "Ẩm thực"
+        }
+      ]
+    },
+    {
+      "industry": "Bán lẻ sách, báo, tạp chí, văn phòng phẩm",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 331,
+          "name": "CÔNG TY CP PHÁT HÀNH SÁCH TP. HỒ CHÍ MINH - FAHASA",
+          "ceo": "Phạm Nam Thắng",
+          "tax_code": "0304132047",
+          "industry": "Bán lẻ sách, báo, tạp chí, văn phòng phẩm"
+        },
+        {
+          "rank": 351,
+          "name": "CÔNG TY CP TẬP ĐOÀN THIÊN LONG",
+          "ceo": "Trần Phương Nga",
+          "tax_code": "0301464830",
+          "industry": "Bán lẻ sách, báo, tạp chí, văn phòng phẩm"
+        }
+      ]
+    },
+    {
+      "industry": "Dịch vụ vui chơi, giải trí",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 254,
+          "name": "CÔNG TY TNHH NHÀ NƯỚC MTV XỔ SỐ KIẾN THIẾT CẦN THƠ",
+          "ceo": "Nguyễn Thị Ánh Xuân",
+          "tax_code": "1800157562",
+          "industry": "Dịch vụ vui chơi, giải trí"
+        },
+        {
+          "rank": 290,
+          "name": "CÔNG TY TNHH MTV XỔ SỐ KIẾN THIẾT SÓC TRĂNG",
+          "ceo": "Lê Văn Khanh",
+          "tax_code": "2200108572",
+          "industry": "Dịch vụ vui chơi, giải trí"
+        }
+      ]
+    },
+    {
+      "industry": "Khai thác, kinh doanh than và hoạt động hỗ trợ",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 9,
+          "name": "TẬP ĐOÀN CÔNG NGHIỆP THAN - KHOÁNG SẢN VIỆT NAM",
+          "ceo": "Đặng Thanh Hải",
+          "tax_code": "5700100256",
+          "industry": "Khai thác, kinh doanh than và hoạt động hỗ trợ"
+        },
+        {
+          "rank": 64,
+          "name": "TỔNG CÔNG TY ĐÔNG BẮC",
+          "ceo": "Phạm Ngọc Tuyển",
+          "tax_code": "5700101468",
+          "industry": "Khai thác, kinh doanh than và hoạt động hỗ trợ"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh hóa chất cơ bản",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 29,
+          "name": "TẬP ĐOÀN HÓA CHẤT VIỆT NAM",
+          "ceo": "Nguyễn Đình Khang",
+          "tax_code": "0100100061",
+          "industry": "Sản xuất, kinh doanh hóa chất cơ bản"
+        },
+        {
+          "rank": 148,
+          "name": "CÔNG TY CP TẬP ĐOÀN HÓA CHẤT ĐỨC GIANG",
+          "ceo": "Lưu Bách Đạt",
+          "tax_code": "0101452588",
+          "industry": "Sản xuất, kinh doanh hóa chất cơ bản"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh sản phẩm da giầy",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 155,
+          "name": "CÔNG TY CP ĐẦU TƯ THÁI BÌNH",
+          "ceo": "Nguyễn Đức Thuấn",
+          "tax_code": "3700148737",
+          "industry": "Sản xuất, kinh doanh sản phẩm da giầy"
+        },
+        {
+          "rank": 500,
+          "name": "CÔNG TY TNHH CÔNG NGHIỆP ORIENTAL SPORTS VIỆT NAM",
+          "ceo": "Liu Wen -hsiao",
+          "tax_code": "0800288475",
+          "industry": "Sản xuất, kinh doanh sản phẩm da giầy"
+        }
+      ]
+    },
+    {
+      "industry": "Sản xuất, kinh doanh đồ dùng gia đình",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 322,
+          "name": "CÔNG TY CP TẬP ĐOÀN SUNHOUSE",
+          "ceo": "Nguyễn Đại Thắng",
+          "tax_code": "0101976905",
+          "industry": "Sản xuất, kinh doanh đồ dùng gia đình"
+        },
+        {
+          "rank": 374,
+          "name": "CÔNG TY TNHH PHÂN PHỐI TIÊN TIẾN",
+          "ceo": "Trương Quốc Chí",
+          "tax_code": "0303549039",
+          "industry": "Sản xuất, kinh doanh đồ dùng gia đình"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải – Logistics",
+      "total_companies": 2,
+      "companies": [
+        {
+          "rank": 267,
+          "name": "CÔNG TY CỔ PHẦN TẬP ĐOÀN GEMADEPT",
+          "ceo": "Nguyễn Thanh Bình",
+          "tax_code": "0301116791",
+          "industry": "Vận tải – Logistics"
+        },
+        {
+          "rank": 338,
+          "name": "CÔNG TY CP VẬN TẢI VÀ XẾP DỠ HẢI AN",
+          "ceo": "Nguyễn Ngọc Tuấn",
+          "tax_code": "0103818809",
+          "industry": "Vận tải – Logistics"
+        }
+      ]
+    },
+    {
+      "industry": "Bán lẻ vàng, bạc và kim loại quý khác",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 65,
+          "name": "CÔNG TY CP TẬP ĐOÀN VÀNG BẠC ĐÁ QUÝ DOJI",
+          "ceo": "Đỗ Vũ Phương Anh",
+          "tax_code": "0100365621",
+          "industry": "Bán lẻ vàng, bạc và kim loại quý khác"
+        }
+      ]
+    },
+    {
+      "industry": "Dịch vụ khác",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 359,
+          "name": "CÔNG TY CP EUROWINDOW HOLDING",
+          "ceo": "Nguyễn Cảnh Sơn",
+          "tax_code": "2500271160",
+          "industry": "Dịch vụ khác"
+        }
+      ]
+    },
+    {
+      "industry": "Khai thác, chế biến, kinh doanh quặng kim loại và hoạt động hỗ trợ",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 107,
+          "name": "CÔNG TY CP MASAN HIGH-TECH MATERIALS",
+          "ceo": "Ashley James McAleese",
+          "tax_code": "0309966889",
+          "industry": "Khai thác, chế biến, kinh doanh quặng kim loại và hoạt động hỗ trợ"
+        }
+      ]
+    },
+    {
+      "industry": "Lưu trú",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 229,
+          "name": "TỔNG CÔNG TY DU LỊCH SÀI GÒN - TNHH MTV (SAIGONTOURIST)",
+          "ceo": "Nguyễn Bình Minh",
+          "tax_code": "0300625210",
+          "industry": "Lưu trú"
+        }
+      ]
+    },
+    {
+      "industry": "Quảng cáo và nghiên cứu thị trường",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 356,
+          "name": "CÔNG TY CP DATVIET VAC GROUP HOLDINGS",
+          "ceo": "Đinh Bá Thành",
+          "tax_code": "0315744468",
+          "industry": "Quảng cáo và nghiên cứu thị trường"
+        }
+      ]
+    },
+    {
+      "industry": "Truyền hình, phát thanh, phim ảnh",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 265,
+          "name": "TỔNG CÔNG TY TRUYỀN THÔNG (VNPT-MEDIA)",
+          "ceo": "Dương Thành Long",
+          "tax_code": "0106873188",
+          "industry": "Truyền hình, phát thanh, phim ảnh"
+        }
+      ]
+    },
+    {
+      "industry": "Trồng trọt",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 417,
+          "name": "CÔNG TY TNHH DALAT HASFARM",
+          "ceo": "Adrianus Anthonius Maria Gordijn",
+          "tax_code": "5800000167",
+          "industry": "Trồng trọt"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải hàng không",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 22,
+          "name": "CÔNG TY CP HÀNG KHÔNG VIETJET",
+          "ceo": "Đinh Việt Phương",
+          "tax_code": "0102325399",
+          "industry": "Vận tải hàng không"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải đường bộ",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 459,
+          "name": "TỔNG CÔNG TY VẬN TẢI HÀ NỘI",
+          "ceo": "Nguyễn Thanh Nam",
+          "tax_code": "0101148154",
+          "industry": "Vận tải đường bộ"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải đường sắt, đường ống",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 154,
+          "name": "TỔNG CÔNG TY ĐƯỜNG SẮT VIỆT NAM",
+          "ceo": "Đặng Sỹ Mạnh",
+          "tax_code": "0100105052",
+          "industry": "Vận tải đường sắt, đường ống"
+        }
+      ]
+    },
+    {
+      "industry": "Vận tải đường thủy nội địa",
+      "total_companies": 1,
+      "companies": [
+        {
+          "rank": 234,
+          "name": "CÔNG TY TNHH VẬN TẢI VIỆT THUẬN",
+          "ceo": "Trịnh Trung Úy",
+          "tax_code": "5700562451",
+          "industry": "Vận tải đường thủy nội địa"
+        }
+      ]
+    },
+    {
+      "industry": "Y tế và bệnh viện",
+      "total_companies": 205,
+      "companies": [
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN BẠCH MAI",
+          "ceo": "",
+          "tax_code": "0180000001",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN HỮU NGHỊ VIỆT ĐỨC",
+          "ceo": "",
+          "tax_code": "0180000002",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN K (BỆNH VIỆN K TRUNG ƯƠNG) - CƠ SỞ TÂN TRIỀU",
+          "ceo": "",
+          "tax_code": "0180000003",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA XANH PÔN",
+          "ceo": "",
+          "tax_code": "0180000004",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN HÀ NỘI",
+          "ceo": "",
+          "tax_code": "0180000005",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TÂM ANH HÀ NỘI",
+          "ceo": "",
+          "tax_code": "0180000006",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRUNG ƯƠNG HUẾ",
+          "ceo": "",
+          "tax_code": "0180000007",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRUNG ƯƠNG HUẾ - CƠ SỞ 2",
+          "ceo": "",
+          "tax_code": "0180000008",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRƯỜNG ĐẠI HỌC Y DƯỢC HUẾ",
+          "ceo": "",
+          "tax_code": "0180000009",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH THỪA THIÊN HUẾ",
+          "ceo": "",
+          "tax_code": "0180000010",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN THỪA THIÊN HUẾ",
+          "ceo": "",
+          "tax_code": "0180000011",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT HUẾ",
+          "ceo": "",
+          "tax_code": "0180000012",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN HỮU NGHỊ VIỆT TIỆP",
+          "ceo": "",
+          "tax_code": "3180000013",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HẢI DƯƠNG",
+          "ceo": "",
+          "tax_code": "3180000014",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRẺ EM HẢI PHÒNG",
+          "ceo": "",
+          "tax_code": "3180000015",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN HẢI PHÒNG",
+          "ceo": "",
+          "tax_code": "3180000016",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN HẢI DƯƠNG",
+          "ceo": "",
+          "tax_code": "3180000017",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN BỆNH NHIỆT ĐỚI HẢI DƯƠNG",
+          "ceo": "",
+          "tax_code": "3180000018",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐÀ NẴNG",
+          "ceo": "",
+          "tax_code": "4880000019",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN C ĐÀ NẴNG",
+          "ceo": "",
+          "tax_code": "4880000020",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN - NHI ĐÀ NẴNG",
+          "ceo": "",
+          "tax_code": "4880000021",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU ĐÀ NẴNG",
+          "ceo": "",
+          "tax_code": "4880000022",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN 199 - BỘ CÔNG AN",
+          "ceo": "",
+          "tax_code": "4880000023",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH QUẢNG NAM",
+          "ceo": "",
+          "tax_code": "4880000024",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TRUNG ƯƠNG QUẢNG NAM",
+          "ceo": "",
+          "tax_code": "4880000025",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC QUẢNG NAM",
+          "ceo": "",
+          "tax_code": "4880000026",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN CHỢ RẪY",
+          "ceo": "",
+          "tax_code": "7980000027",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHÂN DÂN 115",
+          "ceo": "",
+          "tax_code": "7980000028",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU THÀNH PHỐ HỒ CHÍ MINH",
+          "ceo": "",
+          "tax_code": "7980000029",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TỪ DŨ",
+          "ceo": "",
+          "tax_code": "7980000030",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI ĐỒNG 1",
+          "ceo": "",
+          "tax_code": "7980000031",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA BÌNH DƯƠNG (BỆNH VIỆN ĐA KHOA TỈNH BÌNH DƯƠNG CŨ)",
+          "ceo": "",
+          "tax_code": "7980000032",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA BÀ RỊA",
+          "ceo": "",
+          "tax_code": "7980000033",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TRUNG ƯƠNG CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000034",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THÀNH PHỐ CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000035",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH SÓC TRĂNG",
+          "ceo": "",
+          "tax_code": "9280000036",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HẬU GIANG",
+          "ceo": "",
+          "tax_code": "9280000037",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN THÀNH PHỐ CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000038",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI ĐỒNG THÀNH PHỐ CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000039",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU THÀNH PHỐ CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000040",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRƯỜNG ĐẠI HỌC Y DƯỢC CẦN THƠ",
+          "ceo": "",
+          "tax_code": "9280000041",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH CAO BẰNG",
+          "ceo": "",
+          "tax_code": "0480000042",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA Y DƯỢC CỔ TRUYỀN - PHỤC HỒI CHỨC NĂNG TỈNH CAO BẰNG",
+          "ceo": "",
+          "tax_code": "0480000043",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA HÀ NỘI - CAO BẰNG",
+          "ceo": "",
+          "tax_code": "0480000044",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH ĐIỆN BIÊN",
+          "ceo": "",
+          "tax_code": "1180000045",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN - PHỤC HỒI CHỨC NĂNG TỈNH ĐIỆN BIÊN",
+          "ceo": "",
+          "tax_code": "1180000046",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN LAO VÀ BỆNH PHỔI TỈNH ĐIỆN BIÊN",
+          "ceo": "",
+          "tax_code": "1180000047",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TÂM THẦN TỈNH ĐIỆN BIÊN",
+          "ceo": "",
+          "tax_code": "1180000048",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC THỊ XÃ MƯỜNG LAY",
+          "ceo": "",
+          "tax_code": "1180000049",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HÀ TĨNH",
+          "ceo": "",
+          "tax_code": "4280000050",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THÀNH PHỐ HÀ TĨNH",
+          "ceo": "",
+          "tax_code": "4280000051",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THỊ XÃ KỲ ANH",
+          "ceo": "",
+          "tax_code": "4280000052",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN HÀ TĨNH",
+          "ceo": "",
+          "tax_code": "4280000053",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤC HỒI CHỨC NĂNG HÀ TĨNH",
+          "ceo": "",
+          "tax_code": "4280000054",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TTH HÀ TĨNH",
+          "ceo": "",
+          "tax_code": "4280000055",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH LAI CHÂU",
+          "ceo": "",
+          "tax_code": "1280000056",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI TỈNH LAI CHÂU",
+          "ceo": "",
+          "tax_code": "1280000057",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN TỈNH LAI CHÂU",
+          "ceo": "",
+          "tax_code": "1280000058",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TÂN UYÊN (TRUNG TÂM Y TẾ HUYỆN TÂN UYÊN)",
+          "ceo": "",
+          "tax_code": "1280000059",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH LẠNG SƠN",
+          "ceo": "",
+          "tax_code": "2080000060",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤC HỒI CHỨC NĂNG TỈNH LẠNG SƠN",
+          "ceo": "",
+          "tax_code": "2080000061",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI LẠNG SƠN",
+          "ceo": "",
+          "tax_code": "2080000062",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN TỈNH LẠNG SƠN",
+          "ceo": "",
+          "tax_code": "2080000063",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA HUYỆN BẮC SƠN (TRUNG TÂM Y TẾ HUYỆN BẮC SƠN)",
+          "ceo": "",
+          "tax_code": "2080000064",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN HỮU NGHỊ ĐA KHOA NGHỆ AN",
+          "ceo": "",
+          "tax_code": "4080000065",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI NGHỆ AN",
+          "ceo": "",
+          "tax_code": "4080000066",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU NGHỆ AN",
+          "ceo": "",
+          "tax_code": "4080000067",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN NGHỆ AN",
+          "ceo": "",
+          "tax_code": "4080000068",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THÀNH PHỐ VINH",
+          "ceo": "",
+          "tax_code": "4080000069",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC TÂY BẮC NGHỆ AN",
+          "ceo": "",
+          "tax_code": "4080000070",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN QUỐC TẾ VINH (HOÀN MỸ VINH)",
+          "ceo": "",
+          "tax_code": "4080000071",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH QUẢNG NINH",
+          "ceo": "",
+          "tax_code": "2280000072",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC BÃI CHÁY",
+          "ceo": "",
+          "tax_code": "2280000073",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN VIỆT NAM - THỤY ĐIỂN UÔNG BÍ",
+          "ceo": "",
+          "tax_code": "2280000074",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI QUẢNG NINH",
+          "ceo": "",
+          "tax_code": "2280000075",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC CẨM PHẢ",
+          "ceo": "",
+          "tax_code": "2280000076",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN QUẢNG NINH",
+          "ceo": "",
+          "tax_code": "2280000077",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH THANH HÓA",
+          "ceo": "",
+          "tax_code": "3880000078",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI THANH HÓA",
+          "ceo": "",
+          "tax_code": "3880000079",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN THANH HÓA",
+          "ceo": "",
+          "tax_code": "3880000080",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU TỈNH THANH HÓA",
+          "ceo": "",
+          "tax_code": "3880000081",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT THANH HÓA",
+          "ceo": "",
+          "tax_code": "3880000082",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000083",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN TỈNH SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000084",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI TỈNH SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000085",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT TỈNH SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000086",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NỘI TIẾT TỈNH SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000087",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA CUỘC SỐNG",
+          "ceo": "",
+          "tax_code": "1480000088",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHONG VÀ DA LIỄU SƠN LA",
+          "ceo": "",
+          "tax_code": "1480000089",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH TUYÊN QUANG",
+          "ceo": "",
+          "tax_code": "0880000090",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HÀ GIANG",
+          "ceo": "",
+          "tax_code": "0880000091",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN TỈNH TUYÊN QUANG",
+          "ceo": "",
+          "tax_code": "0880000092",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI TỈNH TUYÊN QUANG",
+          "ceo": "",
+          "tax_code": "0880000093",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SUỐI KHOÁNG MỸ LÂM TỈNH TUYÊN QUANG",
+          "ceo": "",
+          "tax_code": "0880000094",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤC HỒI CHỨC NĂNG HƯƠNG SEN TỈNH TUYÊN QUANG",
+          "ceo": "",
+          "tax_code": "0880000095",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA SỐ 1 TỈNH LÀO CAI (NGUYÊN BỆNH VIỆN ĐA KHOA TỈNH YÊN BÁI)",
+          "ceo": "",
+          "tax_code": "1080000096",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA SỐ 2 TỈNH LÀO CAI (NGUYÊN BỆNH VIỆN ĐA KHOA TỈNH LÀO CAI)",
+          "ceo": "",
+          "tax_code": "1080000097",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA SỐ 3 TỈNH LÀO CAI (NGUYÊN BỆNH VIỆN ĐA KHOA KHU VỰC NGHĨA LỘ)",
+          "ceo": "",
+          "tax_code": "1080000098",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI TỈNH LÀO CAI",
+          "ceo": "",
+          "tax_code": "1080000099",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI TỈNH YÊN BÁI (NAY THUỘC TỈNH LÀO CAI)",
+          "ceo": "",
+          "tax_code": "1080000100",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NỘI TIẾT TỈNH YÊN BÁI (NAY THUỘC TỈNH LÀO CAI)",
+          "ceo": "",
+          "tax_code": "1080000101",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN TỈNH LÀO CAI",
+          "ceo": "",
+          "tax_code": "1080000102",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI TỈNH YÊN BÁI (NAY THUỘC TỈNH LÀO CAI)",
+          "ceo": "",
+          "tax_code": "1080000103",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TRUNG ƯƠNG THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000104",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN A THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000105",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN C THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000106",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN GANG THÉP THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000107",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000108",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA QUỐC TẾ THÁI NGUYÊN (TNH)",
+          "ceo": "",
+          "tax_code": "1980000109",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH BẮC KẠN",
+          "ceo": "",
+          "tax_code": "1980000110",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN - PHỤC HỒI CHỨC NĂNG TỈNH THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "1980000111",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH PHÚ THỌ",
+          "ceo": "",
+          "tax_code": "2580000112",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH VĨNH PHÚC",
+          "ceo": "",
+          "tax_code": "2580000113",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HÒA BÌNH",
+          "ceo": "",
+          "tax_code": "2580000114",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI TỈNH PHÚ THỌ",
+          "ceo": "",
+          "tax_code": "2580000115",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA BẮC NINH SỐ 1 (TIỀN THÂN LÀ BỆNH VIỆN ĐA KHOA TỈNH BẮC GIANG)",
+          "ceo": "",
+          "tax_code": "2780000116",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA BẮC NINH SỐ 2 (TIỀN THÂN LÀ BỆNH VIỆN ĐA KHOA TỈNH BẮC NINH)",
+          "ceo": "",
+          "tax_code": "2780000117",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI BẮC NINH SỐ 1 (TIỀN THÂN LÀ BỆNH VIỆN SẢN NHI BẮC GIANG)",
+          "ceo": "",
+          "tax_code": "2780000118",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI BẮC NINH SỐ 2 (TIỀN THÂN LÀ BỆNH VIỆN SẢN NHI TỈNH BẮC NINH)",
+          "ceo": "",
+          "tax_code": "2780000119",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU TỈNH BẮC GIANG (NAY THUỘC TỈNH BẮC NINH)",
+          "ceo": "",
+          "tax_code": "2780000120",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN BẮC GIANG (NAY THUỘC TỈNH BẮC NINH)",
+          "ceo": "",
+          "tax_code": "2780000121",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HƯNG YÊN",
+          "ceo": "",
+          "tax_code": "3380000122",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000123",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐẠI HỌC Y THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000124",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI HƯNG YÊN",
+          "ceo": "",
+          "tax_code": "3380000125",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000126",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000127",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000128",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN THÁI BÌNH",
+          "ceo": "",
+          "tax_code": "3380000129",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH NINH BÌNH",
+          "ceo": "",
+          "tax_code": "3780000130",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH NAM ĐỊNH",
+          "ceo": "",
+          "tax_code": "3780000131",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH HÀ NAM",
+          "ceo": "",
+          "tax_code": "3780000132",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI TỈNH NINH BÌNH",
+          "ceo": "",
+          "tax_code": "3780000133",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN NAM ĐỊNH",
+          "ceo": "",
+          "tax_code": "3780000134",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT HÀ NỘI - NAM ĐỊNH",
+          "ceo": "",
+          "tax_code": "3780000135",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA SÀI GÒN - NAM ĐỊNH",
+          "ceo": "",
+          "tax_code": "3780000136",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN HỮU NGHỊ VIỆT NAM - CUBA ĐỒNG HỚI",
+          "ceo": "",
+          "tax_code": "4580000137",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH QUẢNG TRỊ",
+          "ceo": "",
+          "tax_code": "4580000138",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC BẮC QUẢNG TRỊ (NGUYÊN BỆNH VIỆN ĐKKV BẮC QUẢNG BÌNH)",
+          "ceo": "",
+          "tax_code": "4580000139",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN VÀ PHỤC HỒI CHỨC NĂNG NAM QUẢNG TRỊ",
+          "ceo": "",
+          "tax_code": "4580000140",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH QUẢNG NGÃI",
+          "ceo": "",
+          "tax_code": "5180000141",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH QUẢNG NGÃI 2 (NGUYÊN BỆNH VIỆN ĐA KHOA TỈNH KON TUM)",
+          "ceo": "",
+          "tax_code": "5180000142",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI TỈNH QUẢNG NGÃI",
+          "ceo": "",
+          "tax_code": "5180000143",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC ĐẶNG THÙY TRÂM",
+          "ceo": "",
+          "tax_code": "5180000144",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC NGỌC HỒI",
+          "ceo": "",
+          "tax_code": "5180000145",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN - PHỤC HỒI CHỨC NĂNG TỈNH KON TUM",
+          "ceo": "",
+          "tax_code": "5180000146",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TƯ NHÂN PHÚC HƯNG",
+          "ceo": "",
+          "tax_code": "5180000147",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TRUNG TÂM TỈNH GIA LAI (NGUYÊN BỆNH VIỆN ĐA KHOA TỈNH BÌNH ĐỊNH)",
+          "ceo": "",
+          "tax_code": "6480000148",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA GIA LAI",
+          "ceo": "",
+          "tax_code": "6480000149",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI TỈNH GIA LAI",
+          "ceo": "",
+          "tax_code": "6480000150",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN VÀ PHỤC HỒI CHỨC NĂNG BÌNH ĐỊNH (QUY NHƠN)",
+          "ceo": "",
+          "tax_code": "6480000151",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHÁNH HÒA (BỆNH VIỆN ĐA KHOA TỈNH KHÁNH HÒA)",
+          "ceo": "",
+          "tax_code": "5680000152",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA NINH THUẬN (BỆNH VIỆN ĐA KHOA TỈNH NINH THUẬN CŨ)",
+          "ceo": "",
+          "tax_code": "5680000153",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN BỆNH NHIỆT ĐỚI KHÁNH HÒA",
+          "ceo": "",
+          "tax_code": "5680000154",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN CHUYÊN KHOA TÂM THẦN KHÁNH HÒA",
+          "ceo": "",
+          "tax_code": "5680000155",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN DA LIỄU TỈNH KHÁNH HÒA",
+          "ceo": "",
+          "tax_code": "5680000156",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TÂM TRÍ NHA TRANG",
+          "ceo": "",
+          "tax_code": "5680000157",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH LÂM ĐỒNG",
+          "ceo": "",
+          "tax_code": "6880000158",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN II LÂM ĐỒNG",
+          "ceo": "",
+          "tax_code": "6880000159",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI TỈNH LÂM ĐỒNG",
+          "ceo": "",
+          "tax_code": "6880000160",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH BÌNH THUẬN",
+          "ceo": "",
+          "tax_code": "6880000161",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI TỈNH BÌNH THUẬN (BỆNH VIỆN LAO VÀ BỆNH PHỔI)",
+          "ceo": "",
+          "tax_code": "6880000162",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH ĐẮK NÔNG",
+          "ceo": "",
+          "tax_code": "6880000163",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA VÙNG TÂY NGUYÊN",
+          "ceo": "",
+          "tax_code": "6680000164",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH PHÚ YÊN (NAY THUỘC TỈNH ĐẮK LẮK SAU SÁP NHẬP)",
+          "ceo": "",
+          "tax_code": "6680000165",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN NHI TỈNH PHÚ YÊN",
+          "ceo": "",
+          "tax_code": "6680000166",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN MẮT ĐẮK LẮK",
+          "ceo": "",
+          "tax_code": "6680000167",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN TỈNH ĐẮK LẮK",
+          "ceo": "",
+          "tax_code": "6680000168",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THIỆN HẠNH",
+          "ceo": "",
+          "tax_code": "6680000169",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA ĐỒNG NAI",
+          "ceo": "",
+          "tax_code": "7580000170",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA THỐNG NHẤT ĐỒNG NAI",
+          "ceo": "",
+          "tax_code": "7580000171",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NHI ĐỒNG ĐỒNG NAI",
+          "ceo": "",
+          "tax_code": "7580000172",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH BÌNH PHƯỚC",
+          "ceo": "",
+          "tax_code": "7580000173",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN TỈNH BÌNH PHƯỚC",
+          "ceo": "",
+          "tax_code": "7580000174",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH TÂY NINH",
+          "ceo": "",
+          "tax_code": "7280000175",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA LONG AN (BỆNH VIỆN ĐA KHOA TỈNH LONG AN CŨ)",
+          "ceo": "",
+          "tax_code": "7280000176",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN TÂY NINH",
+          "ceo": "",
+          "tax_code": "7280000177",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI LONG AN (BỆNH VIỆN LAO VÀ BỆNH PHỔI LONG AN CŨ)",
+          "ceo": "",
+          "tax_code": "7280000178",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA XUYÊN Á TÂY NINH",
+          "ceo": "",
+          "tax_code": "7280000179",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH VĨNH LONG",
+          "ceo": "",
+          "tax_code": "8680000180",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN NGUYỄN ĐÌNH CHIỂU (BỆNH VIỆN ĐA KHOA TỈNH - KHU VỰC BẾN TRE CŨ)",
+          "ceo": "",
+          "tax_code": "8680000181",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH TRÀ VINH (KHU VỰC TRÀ VINH CŨ)",
+          "ceo": "",
+          "tax_code": "8680000182",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI TRÀ VINH",
+          "ceo": "",
+          "tax_code": "8680000183",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN TỈNH VĨNH LONG",
+          "ceo": "",
+          "tax_code": "8680000184",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỔI VĨNH LONG (BỆNH VIỆN LAO VÀ BỆNH PHỔI)",
+          "ceo": "",
+          "tax_code": "8680000185",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA XUYÊN Á VĨNH LONG",
+          "ceo": "",
+          "tax_code": "8680000186",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "8780000187",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TRUNG TÂM TIỀN GIANG",
+          "ceo": "",
+          "tax_code": "8780000188",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KHU VỰC GÒ CÔNG",
+          "ceo": "",
+          "tax_code": "8780000189",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN PHỤ SẢN TIỀN GIANG",
+          "ceo": "",
+          "tax_code": "8780000190",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y HỌC CỔ TRUYỀN ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "8780000191",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN QUÂN Y 120",
+          "ceo": "",
+          "tax_code": "8780000192",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TÂM TRÍ ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "8780000193",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TỈNH CÀ MAU",
+          "ceo": "",
+          "tax_code": "9680000194",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA BẠC LIÊU",
+          "ceo": "",
+          "tax_code": "9680000195",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI CÀ MAU",
+          "ceo": "",
+          "tax_code": "9680000196",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN - PHỤC HỒI CHỨC NĂNG TỈNH CÀ MAU",
+          "ceo": "",
+          "tax_code": "9680000197",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA CÁI NƯỚC",
+          "ceo": "",
+          "tax_code": "9680000198",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA TRUNG TÂM AN GIANG",
+          "ceo": "",
+          "tax_code": "8980000199",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN ĐA KHOA KIÊN GIANG",
+          "ceo": "",
+          "tax_code": "8980000200",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI AN GIANG",
+          "ceo": "",
+          "tax_code": "8980000201",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN SẢN - NHI KIÊN GIANG",
+          "ceo": "",
+          "tax_code": "8980000202",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN UNG BƯỚU KIÊN GIANG",
+          "ceo": "",
+          "tax_code": "8980000203",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN TIM MẠCH AN GIANG",
+          "ceo": "",
+          "tax_code": "8980000204",
+          "industry": "Y tế và bệnh viện"
+        },
+        {
+          "rank": null,
+          "name": "BỆNH VIỆN Y DƯỢC CỔ TRUYỀN KIÊN GIANG",
+          "ceo": "",
+          "tax_code": "8980000205",
+          "industry": "Y tế và bệnh viện"
+        }
+      ]
+    },
+    {
+      "industry": "Quân đội và Quốc phòng",
+      "total_companies": 20,
+      "companies": [
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ TỈNH CẦN THƠ",
+          "ceo": "",
+          "tax_code": "1800511213",
+          "address": "đường Tầm Vu, Phường Ninh Kiều, TP Cần Thơ",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ BÌNH AN - TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702333192",
+          "address": "ấp Vĩnh Hòa 1, Xã Bình An, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ TÂN HIỆP, TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702335136",
+          "address": "Tổ 4 ấp Thạnh Đông, Xã Tân Hiệp, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ TAM NÔNG, TỈNH ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "1402231665",
+          "address": "ấp K9, Xã Tam Nông, Đồng Tháp",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ PHƯỜNG AN BÌNH, TỈNH ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "1402230608",
+          "address": "Khóm An Thạnh A, Phường An Bình, Đồng Tháp",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ VĨNH BÌNH TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702322867",
+          "address": "Ấp Bời Lời A, Xã Vĩnh Bình, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ GIỒNG RIỀNG - TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702328241",
+          "address": "Ấp Nội Ô, Xã Giồng Riềng, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ NGỌC CHÚC - TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702335016",
+          "address": "Ấp Ngọc An, Xã Ngọc Chúc, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ THẠNH HƯNG, TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702328019",
+          "address": "ấp Thạnh Đông, Xã Thạnh Hưng, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ QUANG TRUNG, TỈNH CAO BẰNG",
+          "ceo": "",
+          "tax_code": "4800953136",
+          "address": "Xóm Bản Mán, Xã Quang Trung, Cao Bằng",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ PHƯỜNG KIẾN TƯỜNG, TỈNH TÂY NINH",
+          "ceo": "",
+          "tax_code": "1102131155",
+          "address": "khu phố 3, Phường Kiến Tường, Tây Ninh",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ TÂN HỒNG, TỈNH ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "1402230781",
+          "address": "Số 10, Đường Lê Lợi, Ấp 1, Xã Tân Hồng, Đồng Tháp",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ HÒA THUẬN - TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702325586",
+          "address": "ấp Hòa Bình, Xã Hòa Thuận, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ ĐẤT MỚI TỈNH CÀ MAU",
+          "ceo": "",
+          "tax_code": "2001399951",
+          "address": "ấp Xẻo Sao, Xã Đất Mới, Cà Mau",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ CHÂU THÀNH, TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702358782",
+          "address": "Khu Phố Minh An, Xã Châu Thành, An Giang",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ HẠNH PHÚC, TỈNH CAO BẰNG",
+          "ceo": "",
+          "tax_code": "4800953168",
+          "address": "Xóm Đống Đa, Xã Hạnh Phúc, Cao Bằng",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ THỦ THỪA, TỈNH TÂY NINH",
+          "ceo": "",
+          "tax_code": "1102184559",
+          "address": "Ấp Bình Thạnh 2, Xã Thủ Thừa, Tây Ninh",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ XUÂN TRƯỜNG, TỈNH CAO BẰNG",
+          "ceo": "",
+          "tax_code": "4800952703",
+          "address": "xóm Hoi Ngửa, Xã Xuân Trường, Cao Bằng",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ NAM CƯỜNG TỈNH THÁI NGUYÊN",
+          "ceo": "",
+          "tax_code": "4700304113",
+          "address": "Thôn Bản Tràng, Xã Nam Cường, Thái Nguyên",
+          "industry": "Quân đội và Quốc phòng"
+        },
+        {
+          "rank": null,
+          "name": "BAN CHỈ HUY QUÂN SỰ XÃ TÂN ĐÔNG, TỈNH ĐỒNG THÁP",
+          "ceo": "",
+          "tax_code": "1201730946",
+          "address": "Ấp Gò Lức, Xã Tân Đông, Đồng Tháp",
+          "industry": "Quân đội và Quốc phòng"
+        }
+      ]
+    },
+    {
+      "industry": "Công an và An ninh nhân dân",
+      "total_companies": 17,
+      "companies": [
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1600366181",
+          "address": "01 Lê Trọng Tấn, Phường Long Xuyên, An Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH AN GIANG - CƠ SỞ RẠCH GIÁ",
+          "ceo": "",
+          "tax_code": "1702321849",
+          "address": "1075K đường Lâm Quang Ky, Phường Rạch Giá, An Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH NGHỆ AN",
+          "ceo": "",
+          "tax_code": "2900329640",
+          "address": "số 7 đường Trường Thi, Phường Trường Vinh, Nghệ An",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN XÃ BÌNH AN - TỈNH AN GIANG",
+          "ceo": "",
+          "tax_code": "1702325402",
+          "address": "ấp An Bình, Xã Bình An, An Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN XÃ BÌNH AN - TỈNH AN GIANG - ĐIỂM 2",
+          "ceo": "",
+          "tax_code": "1702324247",
+          "address": "ấp An Bình, Xã Bình An, An Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH BẮC GIANG",
+          "ceo": "",
+          "tax_code": "2400210816",
+          "address": "Số 3 Đường Hoàng Văn Thụ, Phường Ngô Quyền, Bắc Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH BẾN TRE",
+          "ceo": "",
+          "tax_code": "1300243767",
+          "address": "404D Đồng Văn Cống, Phường Bến Tre, Bến Tre",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH NAM ĐỊNH",
+          "ceo": "",
+          "tax_code": "0600142782",
+          "address": "Số 117 Quốc lộ 10, Phường Nam Định, Nam Định",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH HÀ NAM",
+          "ceo": "",
+          "tax_code": "0700225104",
+          "address": "Phường Lê Hồng Phong, Phường Phù Vân, Hà Nam",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "HẬU CẦN CÔNG AN TỈNH",
+          "ceo": "",
+          "tax_code": "1700007556",
+          "address": "Khu phố 6, Rạch Sỏi, Thành phố Rạch Giá, Kiên Giang",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH BÌNH DƯƠNG",
+          "ceo": "",
+          "tax_code": "3701679226",
+          "address": "681 CMT8, Khu 10, Phường Chánh Nghĩa, Bình Dương",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH BÌNH PHƯỚC",
+          "ceo": "",
+          "tax_code": "3800472021",
+          "address": "Trần Hưng Đạo - Tân Phú, Phường Bình Phước, Bình Phước",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH TRÀ VINH",
+          "ceo": "",
+          "tax_code": "2100190982",
+          "address": "Khóm 6, Phường Nguyệt Hóa, Trà Vinh",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH HẬU GIANG",
+          "ceo": "",
+          "tax_code": "1800544970",
+          "address": "Số 9, đại lộ Võ Nguyên Giáp, Phường Vị Tân, Cần Thơ",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN XÃ PHƯỚC TỈNH",
+          "ceo": "",
+          "tax_code": "3502538710",
+          "address": "Ấp Phước Thắng, Xã Long Hải, Bà Rịa - Vũng Tàu",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH QUẢNG BÌNH",
+          "ceo": "",
+          "tax_code": "3100194241",
+          "address": "Đường Hùng Vương, Phường Đồng Hới, Quảng Bình",
+          "industry": "Công an và An ninh nhân dân"
+        },
+        {
+          "rank": null,
+          "name": "CÔNG AN TỈNH BẠC LIÊU",
+          "ceo": "",
+          "tax_code": "1900174681",
+          "address": "Số 05, Nguyễn Tất Thành, Phường Bạc Liêu, Cà Mau",
+          "industry": "Công an và An ninh nhân dân"
+        }
+      ]
+    }
+  ]
+}
