@@ -1,0 +1,176 @@
+{
+  "report_title": "Báo cáo làm giàu ranh giới hành chính danh mục đường OpenStreetMap",
+  "timestamp": "2026-10-30T03:46:24Z",
+  "boundary_data_source": "https://tinhthanhpho.com/api-docs",
+  "boundary_data_version": "2026.10.8",
+  "total_input_osm_locations": 145884,
+  "total_geojson_boundaries_loaded": 34,
+  "total_ward_polygons_count": 3321,
+  "unmatched_ward_codes_count": 0,
+  "streets_in_single_ward": 133873,
+  "streets_across_multiple_wards": 11726,
+  "streets_unresolved": 285,
+  "total_output_segments": 165310,
+  "segments_spatial_verified_new": 165025,
+  "segments_ambiguous_new": 0,
+  "segments_unresolved": 285,
+  "segments_crosswalk_unique_old": 1942,
+  "segments_ambiguous_old": 162990,
+  "provinces_with_named_streets_count": 34,
+  "wards_with_named_streets_count": 3154,
+  "wards_without_named_streets_count": 167,
+  "wards_without_named_streets_sample": [
+    {
+      "ward_code": "00829",
+      "ward_name": "Xã Thắng Mố",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00859",
+      "ward_name": "Xã Ngọc Long",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00892",
+      "ward_name": "Xã Tùng Vài",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00925",
+      "ward_name": "Xã Tùng Bá",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00937",
+      "ward_name": "Xã Lao Chải",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00958",
+      "ward_name": "Xã Thượng Sơn",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00970",
+      "ward_name": "Xã Linh Hồ",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00976",
+      "ward_name": "Xã Bạch Ngọc",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "00985",
+      "ward_name": "Xã Giáp Trung",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01057",
+      "ward_name": "Xã Pờ Ly Ngài",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01084",
+      "ward_name": "Xã Hồ Thầu",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01090",
+      "ward_name": "Xã Thông Nguyên",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01117",
+      "ward_name": "Xã Trung Thịnh",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01165",
+      "ward_name": "Xã Đồng Tâm",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01216",
+      "ward_name": "Xã Đồng Yên",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01225",
+      "ward_name": "Xã Tiên Nguyên",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01246",
+      "ward_name": "Xã Bằng Lang",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01255",
+      "ward_name": "Xã Xuân Giang",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01261",
+      "ward_name": "Xã Tiên Yên",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "01297",
+      "ward_name": "Xã Nam Quang",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01304",
+      "ward_name": "Xã Quảng Lâm",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01387",
+      "ward_name": "Xã Thanh Long",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01768",
+      "ward_name": "Xã Phan Thanh",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01789",
+      "ward_name": "Xã Canh Tân",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01795",
+      "ward_name": "Xã Minh Khai",
+      "province_name": "Tỉnh Cao Bằng"
+    },
+    {
+      "ward_code": "01879",
+      "ward_name": "Xã Cao Minh",
+      "province_name": "Tỉnh Thái Nguyên"
+    },
+    {
+      "ward_code": "01957",
+      "ward_name": "Xã Thượng Quan",
+      "province_name": "Tỉnh Thái Nguyên"
+    },
+    {
+      "ward_code": "02101",
+      "ward_name": "Xã Thanh Mai",
+      "province_name": "Tỉnh Thái Nguyên"
+    },
+    {
+      "ward_code": "02239",
+      "ward_name": "Xã Thượng Nông",
+      "province_name": "Tỉnh Tuyên Quang"
+    },
+    {
+      "ward_code": "02245",
+      "ward_name": "Xã Côn Lôn",
+      "province_name": "Tỉnh Tuyên Quang"
+    }
+  ],
+  "execution_time_seconds": 81.26,
+  "output_file_size_mb": 364.05
+}

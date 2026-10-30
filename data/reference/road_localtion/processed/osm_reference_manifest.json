@@ -1,0 +1,78 @@
+{
+  "source": "OpenStreetMap",
+  "source_file": "C:\\Users\\Admin\\Documents\\work\\ncs\\synthetic-cross-source-generator\\data\\reference\\road_localtion\\vietnam-261027.osm.pbf",
+  "source_file_bytes": 331767844,
+  "processed_at_utc": "2026-10-29T03:16:00.412945+00:00",
+  "status": "OFFICIAL_ROAD_REFERENCE",
+  "official_files": {
+    "hanoi": "hanoi_camera_roads.geojson",
+    "ho_chi_minh": "hcm_camera_roads.geojson"
+  },
+  "legacy_test_files_note": "hanoi_road_segments.geojson is a legacy POC test file and must NOT be used for camera production.",
+  "cities": {
+    "hanoi": {
+      "city_name": "Thành phố Hà Nội",
+      "bbox": [
+        20.95,
+        105.7,
+        21.15,
+        105.95
+      ],
+      "selected_roads": {
+        "Phạm Văn Đồng": {
+          "count": 88,
+          "total_len_m": 17808.934712557646,
+          "road_types": {
+            "primary": 81,
+            "trunk_link": 3,
+            "tertiary": 4
+          }
+        },
+        "Võ Chí Công": {
+          "count": 97,
+          "total_len_m": 15789.409819599136,
+          "road_types": {
+            "primary": 58,
+            "trunk_link": 1,
+            "trunk": 38
+          }
+        }
+      },
+      "total_segments": 185
+    },
+    "ho_chi_minh": {
+      "city_name": "Thành phố Hồ Chí Minh",
+      "bbox": [
+        10.65,
+        106.55,
+        10.9,
+        106.85
+      ],
+      "selected_roads": {
+        "Mai Chí Thọ": {
+          "count": 142,
+          "total_len_m": 26677.39309308566,
+          "road_types": {
+            "trunk": 62,
+            "trunk_link": 19,
+            "tertiary": 5,
+            "secondary": 5,
+            "primary": 51
+          }
+        },
+        "Võ Văn Kiệt": {
+          "count": 294,
+          "total_len_m": 54438.526676692476,
+          "road_types": {
+            "trunk": 129,
+            "trunk_link": 6,
+            "primary_link": 7,
+            "primary": 139,
+            "tertiary": 13
+          }
+        }
+      },
+      "total_segments": 436
+    }
+  }
+}

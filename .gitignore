@@ -220,3 +220,15 @@ __marimo__/
 .streamlit/secrets.toml
 
 scratch/
+
+# Environments
+.env.*
+!.env.example
+
+# Large Data & Output Artifacts
+output/
+*.osm.pbf
+
+data/reference/addresses/processed/street_location_catalog.json
+data/reference/addresses/processed/street_location_catalog_enriched.json
+data/reference/addresses/boundaries/new/*.geojson
