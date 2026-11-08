@@ -1,0 +1,187 @@
+services:
+
+  # ==================================================
+  # 1. POSTGRESQL
+  # ==================================================
+  postgres:
+    image: postgres:17
+    container_name: synthetic-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+    ports:
+      - "127.0.0.1:5432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U "$$POSTGRES_USER" -d "$$POSTGRES_DB"
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ==================================================
+  # 2. MONGODB
+  # ==================================================
+  mongodb:
+    image: mongo:8
+    container_name: synthetic-mongodb
+    restart: unless-stopped
+
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:?Set Mongo username in .env}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD:?Set Mongo password in .env}
+
+    ports:
+      - "127.0.0.1:27017:27017"
+
+    volumes:
+      - mongo_data:/data/db
+
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - 'mongosh --quiet --host 127.0.0.1 --username "$$MONGO_INITDB_ROOT_USERNAME" --password "$$MONGO_INITDB_ROOT_PASSWORD" --authenticationDatabase admin --eval "quit(db.adminCommand({ ping: 1 }).ok ? 0 : 1)"'
+      interval: 10s
+      timeout: 10s
+      retries: 10
+      start_period: 15s
+
+  # ==================================================
+  # 3. VEHICLE LOOKUP API
+  # ==================================================
+  vehicle-api:
+    build:
+      context: ./services/vehicle_api
+
+    container_name: vehicle-api
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8000:8000"
+
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+      VEHICLE_API_KEY: ${VEHICLE_API_KEY}
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # ==================================================
+  # 4. CAMERA PUBLISHER API
+  # ==================================================
+  camera-publisher:
+    build:
+      context: ./services/camera_publisher
+
+    container_name: camera-publisher
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8001:8001"
+
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+      PUBLISHER_ADMIN_KEY: ${PUBLISHER_ADMIN_KEY}
+      PUBLISHER_ALLOWED_HOSTS: ${PUBLISHER_ALLOWED_HOSTS}
+      PUBLISHER_ALLOW_HTTP: ${PUBLISHER_ALLOW_HTTP:-false}
+      PUBLISHER_TARGET_BEARER_TOKEN: ${PUBLISHER_TARGET_BEARER_TOKEN:-}
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # ==================================================
+  # 5. CAMERA QUERY API
+  # ==================================================
+  camera-query-api:
+    build:
+      context: ./services/camera_query_api
+
+    container_name: camera-query-api
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8002:8002"
+
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB}
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+
+      CAMERA_QUERY_API_KEY: ${CAMERA_QUERY_API_KEY}
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  # ==================================================
+  # 6. CAMERA WEBHOOK API
+  #    NANG CAP TU CAMERA TEST RECEIVER
+  # ==================================================
+  camera-webhook-api:
+    build:
+      context: ./services/camera_webhook_api
+
+    container_name: camera-webhook-api
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8080:8080"
+
+    environment:
+      MONGO_URI: ${MONGO_URI:-}
+
+      MONGO_HOST: mongodb
+      MONGO_PORT: 27017
+
+      MONGO_USERNAME: ${MONGO_INITDB_ROOT_USERNAME}
+      MONGO_PASSWORD: ${MONGO_INITDB_ROOT_PASSWORD}
+      MONGO_AUTH_SOURCE: admin
+
+      MONGO_DB: ${MONGO_DB:-synthetic_camera}
+      MONGO_COLLECTION: ${MONGO_COLLECTION:-camera_events}
+
+      CAMERA_WEBHOOK_BEARER_TOKEN: ${CAMERA_WEBHOOK_BEARER_TOKEN:?Set webhook token in .env}
+
+    depends_on:
+      mongodb:
+        condition: service_healthy
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8080/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+# ==================================================
+# VOLUMES
+# ==================================================
+volumes:
+  postgres_data:
+  mongo_data:

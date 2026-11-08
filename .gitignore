@@ -231,4 +231,5 @@ output/
 
 data/reference/addresses/processed/street_location_catalog.json
 data/reference/addresses/processed/street_location_catalog_enriched.json
-data/reference/addresses/boundaries/new/*.geojson
+data/reference/addresses/boundaries/new/*.geojson
+note.txt
