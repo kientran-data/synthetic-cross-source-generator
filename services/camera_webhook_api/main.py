@@ -1,20 +1,25 @@
-"""Camera AI webhook receiver backed by MongoDB.
+"""Camera AI webhook receiver with optional MongoDB or bounded RAM storage.
 
 Compatible with Camera Publisher:
   - POST /api/camera/events: one 21-field event, or {"events": [..]}.
   - Idempotency-Key: observation_id for single; batch-<sha256(join(ids, '\\x1f'))> for batch.
   - Optional Bearer auth configured with CAMERA_WEBHOOK_BEARER_TOKEN.
   - POST response still exposes accepted_count and duplicates.
-  - GET /received statistics are persisted in MongoDB (not RAM).
+  - GET /received reports statistics from the selected storage mode.
 
 MongoDB uses observation_id as _id for durable event-level deduplication.
+RAM mode retains only a bounded window of observation IDs and five recent payloads.
 """
 
+from collections import deque
 from contextlib import asynccontextmanager
 from datetime import datetime, timezone
+import asyncio
 import hashlib
 import hmac
+import logging
 import os
+from threading import Lock
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
 
@@ -23,6 +28,7 @@ from fastapi.encoders import jsonable_encoder
 from pymongo import ASCENDING, DESCENDING, MongoClient
 from pymongo.errors import BulkWriteError, PyMongoError
 
+LOG = logging.getLogger("camera_webhook")
 VN_TZ = ZoneInfo("Asia/Ho_Chi_Minh")
 
 SOURCE_FIELDS = {
@@ -125,12 +131,63 @@ def validate_and_normalize(payload: dict, idempotency_key: str):
     return normalized
 
 
+def parse_memory_max_seen_ids() -> int:
+    """Validate the maximum number of IDs held for temporary deduplication.
+
+    A bounded cache prevents RAM from growing with the complete source dataset.
+    These IDs are only used while memory mode is running; no persistence/TTL.
+    """
+    raw = os.getenv("MEMORY_MAX_SEEN_IDS", "10000").strip()
+    try:
+        value = int(raw)
+    except ValueError as exc:
+        raise RuntimeError("MEMORY_MAX_SEEN_IDS must be an integer between 1 and 1000000") from exc
+    if not 1 <= value <= 1_000_000:
+        raise RuntimeError("MEMORY_MAX_SEEN_IDS must be an integer between 1 and 1000000")
+    return value
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    mode = os.getenv("WEBHOOK_STORAGE_MODE", "memory").strip().lower()
+    if mode not in {"memory", "mongo"}:
+        raise RuntimeError("WEBHOOK_STORAGE_MODE must be 'memory' or 'mongo'")
+    app.state.storage_mode = mode
+
+    if mode == "memory":
+        # The RAM-only mode must never access MongoDB. Keep a FIFO window of IDs
+        # for best-effort deduplication; eject oldest IDs when the cap is reached.
+        app.state.memory_lock = Lock()
+        app.state.memory_max_seen_ids = parse_memory_max_seen_ids()
+        app.state.seen_ids = set()
+        app.state.seen_id_order = deque()
+        app.state.last_five = deque(maxlen=5)
+        app.state.total_requests = 0
+        app.state.duplicates = 0
+        app.state.accepted_new = 0
+        app.state.evicted_ids = 0
+        LOG.info(
+            "Camera Webhook started in MEMORY mode (MongoDB disabled; max_cached_ids=%d)",
+            app.state.memory_max_seen_ids,
+        )
+        yield
+        return
+
     uri = build_mongo_uri()
-    client = MongoClient(uri, tz_aware=True, serverSelectionTimeoutMS=5000)
+    client = MongoClient(uri, tz_aware=True, serverSelectionTimeoutMS=3000)
     try:
-        client.admin.command("ping")
+        # Compose profiles do not create a hard dependency between Webhook and
+        # Mongo. Allow Mongo time to initialize without crashing the Webhook.
+        for attempt in range(1, 31):
+            try:
+                client.admin.command("ping")
+                break
+            except PyMongoError:
+                if attempt == 30:
+                    raise RuntimeError("MongoDB did not become ready")
+                LOG.warning("MongoDB not ready; retrying (%s/30)", attempt)
+                await asyncio.sleep(2)
+
         database = client[os.getenv("MONGO_DB", "synthetic_camera")]
         app.state.events = database[os.getenv("MONGO_COLLECTION", "camera_events")]
         app.state.stats = database["webhook_stats"]
@@ -138,12 +195,13 @@ async def lifespan(app: FastAPI):
             [("camera_id", ASCENDING), ("observed_at", DESCENDING)],
             name="idx_camera_observed_at",
         )
+        LOG.info("Camera Webhook started in MONGO mode")
         yield
     finally:
         client.close()
 
 
-app = FastAPI(title="Camera AI Webhook API (MongoDB)", lifespan=lifespan)
+app = FastAPI(title="Camera AI Webhook API (optional MongoDB)", lifespan=lifespan)
 
 
 def check_auth(authorization: str) -> None:
@@ -156,6 +214,8 @@ def check_auth(authorization: str) -> None:
 
 @app.get("/health")
 def health():
+    if app.state.storage_mode == "memory":
+        return {"status": "ok", "storage": "memory"}
     try:
         app.state.events.database.client.admin.command("ping")
     except PyMongoError:
@@ -171,6 +231,43 @@ def receive(
 ):
     check_auth(authorization)
     docs = validate_and_normalize(payload, idempotency_key)
+
+    if app.state.storage_mode == "memory":
+        with app.state.memory_lock:
+            inserted_count = 0
+            # Also track IDs inside this request, so duplicates in the same
+            # batch are rejected even with a tiny MEMORY_MAX_SEEN_IDS cap.
+            request_ids = set()
+            for doc in docs:
+                oid = doc["observation_id"]
+                if oid in request_ids:
+                    continue
+                request_ids.add(oid)
+                if oid in app.state.seen_ids:
+                    continue
+                app.state.seen_ids.add(oid)
+                app.state.seen_id_order.append(oid)
+
+                if len(app.state.seen_id_order) > app.state.memory_max_seen_ids:
+                    oldest_id = app.state.seen_id_order.popleft()
+                    app.state.seen_ids.remove(oldest_id)
+                    app.state.evicted_ids += 1
+
+                # Only the five most recent payloads are retained in memory.
+                app.state.last_five.appendleft(
+                    {k: v for k, v in doc.items() if k != "_id"}
+                )
+                inserted_count += 1
+            duplicates = len(docs) - inserted_count
+            app.state.total_requests += 1
+            app.state.duplicates += duplicates
+            app.state.accepted_new += inserted_count
+        return {
+            "ok": True,
+            "accepted_count": len(docs),
+            "inserted_count": inserted_count,  # Accepted for temporary in-memory tracking.
+            "duplicates": duplicates,
+        }
 
     try:
         try:
@@ -209,7 +306,23 @@ def receive(
 
 @app.get("/received")
 def received():
-    """Backward-compatible inspection endpoint, now backed by MongoDB."""
+    """Backward-compatible inspection endpoint for either storage mode."""
+    if app.state.storage_mode == "memory":
+        with app.state.memory_lock:
+            result = {
+                "storage": "memory",
+                "total_requests": app.state.total_requests,
+                # Cumulative newly accepted observations; after eviction,
+                # previously seen IDs can count again if replayed.
+                "unique_events": app.state.accepted_new,
+                "duplicates": app.state.duplicates,
+                "last_5_events": list(app.state.last_five),
+                "cached_ids": len(app.state.seen_ids),
+                "max_cached_ids": app.state.memory_max_seen_ids,
+                "evicted_ids": app.state.evicted_ids,
+            }
+        return jsonable_encoder(result)
+
     try:
         counts = app.state.stats.find_one({"_id": "global"}) or {}
         last_five = list(
@@ -218,6 +331,7 @@ def received():
             .limit(5)
         )
         result = {
+            "storage": "mongodb",
             "total_requests": counts.get("total_requests", 0),
             "unique_events": app.state.events.count_documents({}),
             "duplicates": counts.get("duplicates", 0),

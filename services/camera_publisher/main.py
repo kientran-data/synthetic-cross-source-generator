@@ -36,6 +36,7 @@ SOURCE_COLS = """
     camera_location_address, camera_managing_agency, source_updated_at,
     plate_crop_image_path
 """
+REQUIRED_COLUMNS = {c.strip() for c in SOURCE_COLS.split(",") if c.strip()}
 
 
 def normalize_plate(plate: str | None) -> str:
@@ -55,6 +56,96 @@ def db():
         connect_timeout=5,
         row_factory=dict_row,
     )
+
+
+def check_data_source_readiness() -> dict:
+    """Check if public.camera_observations exists and has the required schema.
+
+    Returns a status dict:
+      - ready (bool): whether the table is fully ready for querying/publishing
+      - table_exists (bool)
+      - columns_valid (bool)
+      - total_rows (int)
+      - missing_columns (list[str])
+      - message (str)
+    """
+    try:
+        with db() as conn, conn.cursor() as cur:
+            # 1. Check table existence
+            cur.execute("""
+                SELECT EXISTS (
+                    SELECT 1 FROM information_schema.tables
+                    WHERE table_schema = 'public'
+                      AND table_name = 'camera_observations'
+                ) AS table_exists
+            """)
+            row = cur.fetchone()
+            if not row or not row["table_exists"]:
+                return {
+                    "ready": False,
+                    "table_exists": False,
+                    "columns_valid": False,
+                    "total_rows": 0,
+                    "missing_columns": [],
+                    "message": "Table 'public.camera_observations' does not exist. Run database/loaders/load_camera_observation.ipynb first.",
+                }
+
+            # 2. Check required columns
+            cur.execute("""
+                SELECT column_name
+                FROM information_schema.columns
+                WHERE table_schema = 'public'
+                  AND table_name = 'camera_observations'
+            """)
+            existing_cols = {r["column_name"] for r in cur.fetchall()}
+            missing = sorted(REQUIRED_COLUMNS - existing_cols)
+            if missing:
+                return {
+                    "ready": False,
+                    "table_exists": True,
+                    "columns_valid": False,
+                    "total_rows": 0,
+                    "missing_columns": missing,
+                    "message": f"Table 'public.camera_observations' is missing required columns: {missing}",
+                }
+
+            # 3. Check null source_updated_at and count rows safely
+            cur.execute("""
+                SELECT COUNT(*) AS total_count,
+                       COUNT(*) FILTER (WHERE source_updated_at IS NULL) AS null_count
+                FROM public.camera_observations
+            """)
+            stats = cur.fetchone()
+            total_count = stats["total_count"]
+            null_count = stats["null_count"]
+
+            if null_count > 0:
+                return {
+                    "ready": False,
+                    "table_exists": True,
+                    "columns_valid": True,
+                    "total_rows": total_count,
+                    "missing_columns": [],
+                    "message": f"Camera source contains {null_count} rows with NULL source_updated_at",
+                }
+
+            return {
+                "ready": True,
+                "table_exists": True,
+                "columns_valid": True,
+                "total_rows": total_count,
+                "missing_columns": [],
+                "message": f"Data source is ready with {total_count:,} records",
+            }
+    except Exception as exc:
+        return {
+            "ready": False,
+            "table_exists": False,
+            "columns_valid": False,
+            "total_rows": 0,
+            "missing_columns": [],
+            "message": f"Failed to check data source readiness: {type(exc).__name__}: {exc}",
+        }
 
 
 def initialize():
@@ -120,14 +211,13 @@ def initialize():
             INSERT INTO public.camera_publisher_state (id) VALUES (1)
             ON CONFLICT (id) DO NOTHING
         """)
-        cur.execute("""
-            SELECT 1 FROM information_schema.columns
-            WHERE table_schema = 'public'
-              AND table_name = 'camera_observations'
-              AND column_name = 'source_updated_at'
-        """)
-        if not cur.fetchone():
-            raise RuntimeError("camera_observations.source_updated_at not found")
+
+    # Check data source readiness and log status, but DO NOT crash on startup if missing.
+    ds_status = check_data_source_readiness()
+    if ds_status["ready"]:
+        LOG.info("Camera observations data source is ready (%d rows)", ds_status["total_rows"])
+    else:
+        LOG.warning("Camera observations data source not ready yet: %s", ds_status["message"])
 
 
 def get_state():
@@ -260,6 +350,13 @@ class PublisherConfig(BaseModel):
     reset_checkpoint: bool = False
 
 
+class ReplayConfig(BaseModel):
+    confirm: bool = Field(..., description="Must be true to confirm replaying all events from the beginning")
+    target_url: str | None = None
+    requests_per_second: int | None = Field(default=None, ge=1, le=MAX_REQUESTS_PER_SECOND)
+    records_per_request: int | None = Field(default=None, ge=1, le=MAX_RECORDS_PER_REQUEST)
+
+
 async def post_batch(client, semaphore, target, batch, delay, batch_mode):
     await asyncio.sleep(delay)
     payload, key = build_payload(batch, batch_mode=batch_mode)
@@ -386,6 +483,7 @@ def status():
     state["target_records_per_second"] = (
         state["requests_per_second"] * state["records_per_request"]
     )
+    state["data_source"] = check_data_source_readiness()
     return state
 
 
@@ -422,6 +520,14 @@ def config(body: PublisherConfig):
 
 @app.post("/publisher/start", dependencies=[Depends(authenticate)])
 def start():
+    # 1. Validate data source readiness before starting
+    ds = check_data_source_readiness()
+    if not ds["ready"]:
+        raise HTTPException(
+            status_code=503,
+            detail=f"Cannot start publisher: {ds['message']}"
+        )
+
     with db() as conn, conn.cursor() as cur:
         cur.execute("SELECT * FROM public.camera_publisher_state WHERE id=1 FOR UPDATE")
         state = cur.fetchone()
@@ -431,21 +537,91 @@ def start():
             return {"status": "running"}
         if state["status"] == "completed":
             raise HTTPException(409, "Completed. Reset checkpoint to replay from start")
-        cur.execute("""
-            SELECT EXISTS (
-                SELECT 1 FROM public.camera_observations
-                WHERE source_updated_at IS NULL
-                LIMIT 1
-            ) AS has_null
-        """)
-        if cur.fetchone()["has_null"]:
-            raise HTTPException(422, "Camera source contains NULL source_updated_at")
+
         cur.execute("""
             UPDATE public.camera_publisher_state
             SET status='running', last_error=NULL, epoch=epoch+1, modified_at=NOW()
             WHERE id=1
         """)
     return {"status": "running"}
+
+
+@app.post("/publisher/replay", dependencies=[Depends(authenticate)])
+async def replay(body: ReplayConfig):
+    if not body.confirm:
+        raise HTTPException(
+            400,
+            "Replaying will reset the publisher checkpoint and re-send all camera events from PostgreSQL. "
+            "Pass confirm=true in the request body to confirm."
+        )
+
+    # 1. Validate data source readiness
+    ds = check_data_source_readiness()
+    if not ds["ready"]:
+        raise HTTPException(503, f"Cannot replay: {ds['message']}")
+
+    # 2. Check current publisher state
+    state = get_state()
+    if state["status"] == "running":
+        raise HTTPException(409, "Publisher is currently running. Stop publisher before starting replay.")
+
+    target = body.target_url or state["target_url"]
+    if not target:
+        raise HTTPException(400, "Configure target URL first")
+    url = verify_target(target)
+
+    rps = body.requests_per_second or state["requests_per_second"]
+    rpr = body.records_per_request or state["records_per_request"]
+
+    # 3. Verify target webhook is running and storage mode is MongoDB
+    parsed = urlsplit(url)
+    health_url = f"{parsed.scheme}://{parsed.netloc}/health"
+    try:
+        async with httpx.AsyncClient(timeout=httpx.Timeout(5.0)) as client:
+            resp = await client.get(health_url)
+            if resp.status_code != 200:
+                raise HTTPException(
+                    503,
+                    f"Target webhook health check failed (HTTP {resp.status_code} at {health_url}). "
+                    "Ensure webhook service is running."
+                )
+            data = resp.json()
+            storage_mode = data.get("storage")
+            if storage_mode != "mongodb":
+                raise HTTPException(
+                    409,
+                    f"Target webhook storage mode is '{storage_mode}', not 'mongodb'. "
+                    "Replaying data to MongoDB requires the webhook to be running in 'mongo' mode. "
+                    "Please switch the webhook to Mongo mode before replaying."
+                )
+    except httpx.RequestError as exc:
+        raise HTTPException(
+            503,
+            f"Could not reach target webhook at {health_url}: {type(exc).__name__}. "
+            "Ensure webhook service is running."
+        )
+
+    # 4. Reset checkpoint and start replay
+    with db() as conn, conn.cursor() as cur:
+        cur.execute("""
+            UPDATE public.camera_publisher_state
+            SET target_url=%s, requests_per_second=%s, records_per_request=%s,
+                status='running', cursor_updated_at=NULL, cursor_observation_id=NULL,
+                sent_count=0, failure_count=0, last_error=NULL,
+                epoch=epoch+1, modified_at=NOW()
+            WHERE id=1
+        """, (url, rps, rpr))
+
+    return {
+        "status": "running",
+        "mode": "replay",
+        "message": "Replay confirmed. Checkpoint reset to beginning and publisher started in Mongo mode.",
+        "target_url": url,
+        "target_storage": "mongodb",
+        "requests_per_second": rps,
+        "records_per_request": rpr,
+        "total_source_rows": ds.get("total_rows", 0),
+    }
 
 
 @app.post("/publisher/stop", dependencies=[Depends(authenticate)])
