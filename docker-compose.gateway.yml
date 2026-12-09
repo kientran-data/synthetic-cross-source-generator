@@ -1,0 +1,388 @@
+# ============================================================
+# Standalone Secure Delivery Compose Configuration (STEP-08 + STEP-09 + STEP-10 + STEP-11)
+# ============================================================
+# Intended startup command (do NOT run concurrently with docker-compose.yml
+# and do NOT run against a populated main DB without operator approval):
+#
+#   docker compose -f docker-compose.gateway.yml up -d
+#
+# Operator-only manual batch CSV publication commands (never auto-run on `up`):
+#
+#   docker compose -f docker-compose.gateway.yml --profile tools run --rm batch-uploader upload --dataset telecom
+#   docker compose -f docker-compose.gateway.yml --profile tools run --rm batch-uploader upload --dataset vehicle
+#
+# Architecture:
+#   - Active delivery services (8):
+#       postgres, schema-initializer, bhxh-query-api, camera-query-api,
+#       object-storage, storage-initializer, batch-api, node-gateway
+#   - Operator-only profile service (1): batch-uploader (profile: tools)
+#   - Only node-gateway publishes a host port (default 127.0.0.1:8088 -> :8000).
+#   - 5 isolated Docker networks (no implicit default network):
+#       * gateway_edge      : node-gateway (+ future OUT consumer)
+#       * query_internal    : internal-only (node-gateway, bhxh-query-api, camera-query-api)
+#       * database_internal : internal-only (postgres, schema-initializer, bhxh-query-api, camera-query-api)
+#       * batch_internal    : internal-only (node-gateway, batch-api)
+#       * storage_internal  : internal-only (object-storage, storage-initializer, batch-api, batch-uploader)
+# ============================================================
+
+services:
+  postgres:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${POSTGRES_USER:?Set POSTGRES_USER in .env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - database_internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  schema-initializer:
+    build:
+      context: .
+      dockerfile: services/schema_initializer/Dockerfile
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    environment:
+      SCHEMA_INIT_DB_HOST: ${SCHEMA_INIT_DB_HOST:-postgres}
+      SCHEMA_INIT_DB_PORT: ${SCHEMA_INIT_DB_PORT:-5432}
+      SCHEMA_INIT_DB_NAME: ${SCHEMA_INIT_DB_NAME:-${POSTGRES_DB:?Set POSTGRES_DB in .env}}
+      SCHEMA_INIT_DB_USER: ${SCHEMA_INIT_DB_USER:-${POSTGRES_USER:?Set POSTGRES_USER in .env}}
+      SCHEMA_INIT_DB_PASSWORD: ${SCHEMA_INIT_DB_PASSWORD:-${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}}
+      BHXH_DB_READER_USER: ${BHXH_DB_READER_USER:-bhxh_query_ro}
+      BHXH_DB_READER_PASSWORD: ${BHXH_DB_READER_PASSWORD:?Set BHXH_DB_READER_PASSWORD in .env}
+      CAMERA_DB_READER_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
+      CAMERA_DB_READER_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
+      SCHEMA_INIT_MAX_RETRIES: ${SCHEMA_INIT_MAX_RETRIES:-20}
+      SCHEMA_INIT_RETRY_DELAY_SECONDS: ${SCHEMA_INIT_RETRY_DELAY_SECONDS:-2.0}
+      SCHEMA_INIT_CONNECT_TIMEOUT: ${SCHEMA_INIT_CONNECT_TIMEOUT:-5}
+      SCHEMA_INIT_LOCK_TIMEOUT_MS: ${SCHEMA_INIT_LOCK_TIMEOUT_MS:-30000}
+      SCHEMA_INIT_STATEMENT_TIMEOUT_MS: ${SCHEMA_INIT_STATEMENT_TIMEOUT_MS:-300000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - database_internal
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  bhxh-query-api:
+    build:
+      context: ./services/bhxh_query_api
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    expose:
+      - "8005"
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${BHXH_DB_READER_USER:-bhxh_query_ro}
+      POSTGRES_PASSWORD: ${BHXH_DB_READER_PASSWORD:?Set BHXH_DB_READER_PASSWORD in .env}
+      BHXH_API_BEARER_TOKEN: ${BHXH_API_BEARER_TOKEN:?Set BHXH_API_BEARER_TOKEN in .env}
+      DB_POOL_MIN_SIZE: ${DB_POOL_MIN_SIZE:-2}
+      DB_POOL_MAX_SIZE: ${DB_POOL_MAX_SIZE:-10}
+      DB_POOL_TIMEOUT: ${DB_POOL_TIMEOUT:-5}
+      DB_CONNECT_TIMEOUT: ${DB_CONNECT_TIMEOUT:-5}
+      DB_STATEMENT_TIMEOUT_MS: ${DB_STATEMENT_TIMEOUT_MS:-5000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - database_internal
+      - query_internal
+    depends_on:
+      postgres:
+        condition: service_healthy
+      schema-initializer:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8005/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  camera-query-api:
+    build:
+      context: ./services/camera_query_api
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    expose:
+      - "8002"
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
+      POSTGRES_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
+      CAMERA_QUERY_API_KEY: ${CAMERA_QUERY_API_KEY:?Set CAMERA_QUERY_API_KEY in .env}
+      CAMERA_QUERY_V2_ENABLED: "true"
+      CAMERA_QUERY_V2_DB_HOST: postgres
+      CAMERA_QUERY_V2_DB_PORT: 5432
+      CAMERA_QUERY_V2_DB_NAME: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      CAMERA_QUERY_V2_DB_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
+      CAMERA_QUERY_V2_DB_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
+      CAMERA_QUERY_V2_BEARER_TOKEN: ${CAMERA_QUERY_V2_BEARER_TOKEN:?Set CAMERA_QUERY_V2_BEARER_TOKEN in .env}
+      CAMERA_QUERY_V2_POOL_MIN_SIZE: ${CAMERA_QUERY_V2_POOL_MIN_SIZE:-2}
+      CAMERA_QUERY_V2_POOL_MAX_SIZE: ${CAMERA_QUERY_V2_POOL_MAX_SIZE:-10}
+      CAMERA_QUERY_V2_POOL_TIMEOUT: ${CAMERA_QUERY_V2_POOL_TIMEOUT:-5}
+      CAMERA_QUERY_V2_CONNECT_TIMEOUT: ${CAMERA_QUERY_V2_CONNECT_TIMEOUT:-5}
+      CAMERA_QUERY_V2_STATEMENT_TIMEOUT_MS: ${CAMERA_QUERY_V2_STATEMENT_TIMEOUT_MS:-5000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - database_internal
+      - query_internal
+    depends_on:
+      postgres:
+        condition: service_healthy
+      schema-initializer:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/api/v2/camera/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  object-storage:
+    # Pinned official MinIO release verified on Docker Hub (overridable via MINIO_IMAGE)
+    image: ${MINIO_IMAGE:-minio/minio:RELEASE.2024-05-28T17-19-04Z}
+    restart: unless-stopped
+    command: ["server", "/data", "--address", ":9000", "--console-address", ":9001"]
+    environment:
+      MINIO_ROOT_USER: ${S3_ADMIN_ACCESS_KEY:?Set S3_ADMIN_ACCESS_KEY in .env}
+      MINIO_ROOT_PASSWORD: ${S3_ADMIN_SECRET_KEY:?Set S3_ADMIN_SECRET_KEY in .env}
+    volumes:
+      - object_storage_data:/data
+    networks:
+      - storage_internal
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:9000/minio/health/live || exit 1"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  storage-initializer:
+    build:
+      context: ./services/storage_initializer
+      args:
+        MINIO_MC_IMAGE: ${MINIO_MC_IMAGE:-minio/minio:RELEASE.2024-05-28T17-19-04Z}
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    environment:
+      S3_ENDPOINT_URL: ${S3_ENDPOINT_URL:-http://object-storage:9000}
+      S3_ADMIN_ACCESS_KEY: ${S3_ADMIN_ACCESS_KEY:?Set S3_ADMIN_ACCESS_KEY in .env}
+      S3_ADMIN_SECRET_KEY: ${S3_ADMIN_SECRET_KEY:?Set S3_ADMIN_SECRET_KEY in .env}
+      S3_UPLOADER_ACCESS_KEY: ${S3_UPLOADER_ACCESS_KEY:?Set S3_UPLOADER_ACCESS_KEY in .env}
+      S3_UPLOADER_SECRET_KEY: ${S3_UPLOADER_SECRET_KEY:?Set S3_UPLOADER_SECRET_KEY in .env}
+      S3_READER_ACCESS_KEY: ${S3_READER_ACCESS_KEY:?Set S3_READER_ACCESS_KEY in .env}
+      S3_READER_SECRET_KEY: ${S3_READER_SECRET_KEY:?Set S3_READER_SECRET_KEY in .env}
+      S3_TELECOM_BUCKET: ${S3_TELECOM_BUCKET:-telecom-batches}
+      S3_VEHICLE_BUCKET: ${S3_VEHICLE_BUCKET:-vehicle-batches}
+      STORAGE_INIT_MAX_RETRIES: ${STORAGE_INIT_MAX_RETRIES:-20}
+      STORAGE_INIT_RETRY_DELAY_SECONDS: ${STORAGE_INIT_RETRY_DELAY_SECONDS:-2}
+    networks:
+      - storage_internal
+    depends_on:
+      object-storage:
+        condition: service_healthy
+
+  batch-api:
+    build:
+      context: ./services/batch_api
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    expose:
+      - "8006"
+    environment:
+      # Holds read-only S3 reader credentials and BATCH_API_BEARER_TOKEN only (zero PostgreSQL creds).
+      S3_ENDPOINT_URL: ${S3_ENDPOINT_URL:-http://object-storage:9000}
+      S3_REGION: ${S3_REGION:-us-east-1}
+      S3_ADDRESSING_STYLE: ${S3_ADDRESSING_STYLE:-path}
+      S3_READER_ACCESS_KEY: ${S3_READER_ACCESS_KEY:?Set S3_READER_ACCESS_KEY in .env}
+      S3_READER_SECRET_KEY: ${S3_READER_SECRET_KEY:?Set S3_READER_SECRET_KEY in .env}
+      S3_TELECOM_BUCKET: ${S3_TELECOM_BUCKET:-telecom-batches}
+      S3_VEHICLE_BUCKET: ${S3_VEHICLE_BUCKET:-vehicle-batches}
+      S3_CONNECT_TIMEOUT: ${S3_CONNECT_TIMEOUT:-5}
+      S3_READ_TIMEOUT: ${S3_READ_TIMEOUT:-60}
+      S3_MAX_POOL_CONNECTIONS: ${S3_MAX_POOL_CONNECTIONS:-32}
+      BATCH_STREAM_CHUNK_BYTES: ${BATCH_STREAM_CHUNK_BYTES:-65536}
+      BATCH_API_BEARER_TOKEN: ${BATCH_API_BEARER_TOKEN:?Set BATCH_API_BEARER_TOKEN in .env}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - storage_internal
+      - batch_internal
+    depends_on:
+      object-storage:
+        condition: service_healthy
+      storage-initializer:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8006/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  batch-uploader:
+    # Operator-only one-shot tool; never starts during normal `docker compose up -d`.
+    profiles: ["tools"]
+    build:
+      context: ./services/batch_uploader
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    volumes:
+      # Mount ONLY the two approved source CSV files read-only (never ground_truth or repo root).
+      - ./output/sources/src_telecom_customers.csv:/data/sources/src_telecom_customers.csv:ro
+      - ./output/sources/src_vehicle_registrations.csv:/data/sources/src_vehicle_registrations.csv:ro
+    environment:
+      S3_ENDPOINT_URL: ${S3_ENDPOINT_URL:-http://object-storage:9000}
+      S3_REGION: ${S3_REGION:-us-east-1}
+      S3_ADDRESSING_STYLE: ${S3_ADDRESSING_STYLE:-path}
+      S3_UPLOADER_ACCESS_KEY: ${S3_UPLOADER_ACCESS_KEY:?Set S3_UPLOADER_ACCESS_KEY in .env}
+      S3_UPLOADER_SECRET_KEY: ${S3_UPLOADER_SECRET_KEY:?Set S3_UPLOADER_SECRET_KEY in .env}
+      S3_TELECOM_BUCKET: ${S3_TELECOM_BUCKET:-telecom-batches}
+      S3_VEHICLE_BUCKET: ${S3_VEHICLE_BUCKET:-vehicle-batches}
+      S3_CONNECT_TIMEOUT: ${S3_CONNECT_TIMEOUT:-5}
+      S3_READ_TIMEOUT: ${S3_READ_TIMEOUT:-60}
+      BATCH_SOURCES_DIR: /data/sources
+    networks:
+      - storage_internal
+
+  node-gateway:
+    build:
+      context: ./services/node_gateway
+    restart: unless-stopped
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    ports:
+      - "${NODE_GATEWAY_HOST:-127.0.0.1}:${NODE_GATEWAY_PORT:-8088}:8000"
+    environment:
+      # Holds API Bearer tokens ONLY; zero PostgreSQL and zero S3 credentials.
+      NODE_GATEWAY_BEARER_TOKEN: ${NODE_GATEWAY_BEARER_TOKEN:?Set NODE_GATEWAY_BEARER_TOKEN in .env}
+      BHXH_API_BEARER_TOKEN: ${BHXH_API_BEARER_TOKEN:?Set BHXH_API_BEARER_TOKEN in .env}
+      CAMERA_QUERY_V2_BEARER_TOKEN: ${CAMERA_QUERY_V2_BEARER_TOKEN:?Set CAMERA_QUERY_V2_BEARER_TOKEN in .env}
+      NODE_BATCH_ENABLED: "true"
+      BATCH_API_BEARER_TOKEN: ${BATCH_API_BEARER_TOKEN:?Set BATCH_API_BEARER_TOKEN in .env}
+      NODE_BHXH_BASE_URL: ${NODE_BHXH_BASE_URL:-http://bhxh-query-api:8005}
+      NODE_CAMERA_BASE_URL: ${NODE_CAMERA_BASE_URL:-http://camera-query-api:8002}
+      NODE_BATCH_BASE_URL: ${NODE_BATCH_BASE_URL:-http://batch-api:8006}
+      NODE_UPSTREAM_CONNECT_TIMEOUT: ${NODE_UPSTREAM_CONNECT_TIMEOUT:-3}
+      NODE_UPSTREAM_READ_TIMEOUT: ${NODE_UPSTREAM_READ_TIMEOUT:-10}
+      NODE_UPSTREAM_WRITE_TIMEOUT: ${NODE_UPSTREAM_WRITE_TIMEOUT:-5}
+      NODE_UPSTREAM_POOL_TIMEOUT: ${NODE_UPSTREAM_POOL_TIMEOUT:-5}
+      NODE_UPSTREAM_TOTAL_DEADLINE: ${NODE_UPSTREAM_TOTAL_DEADLINE:-15}
+      NODE_UPSTREAM_HEALTH_TIMEOUT: ${NODE_UPSTREAM_HEALTH_TIMEOUT:-2.5}
+      NODE_UPSTREAM_MAX_CONNECTIONS: ${NODE_UPSTREAM_MAX_CONNECTIONS:-100}
+      NODE_UPSTREAM_MAX_KEEPALIVE_CONNECTIONS: ${NODE_UPSTREAM_MAX_KEEPALIVE_CONNECTIONS:-20}
+      NODE_UPSTREAM_MAX_RESPONSE_BYTES: ${NODE_UPSTREAM_MAX_RESPONSE_BYTES:-10485760}
+      NODE_BATCH_CONNECT_TIMEOUT: ${NODE_BATCH_CONNECT_TIMEOUT:-5}
+      NODE_BATCH_READ_TIMEOUT: ${NODE_BATCH_READ_TIMEOUT:-60}
+      NODE_BATCH_TOTAL_TIMEOUT: ${NODE_BATCH_TOTAL_TIMEOUT:-1800}
+      NODE_BATCH_STREAM_CHUNK_BYTES: ${NODE_BATCH_STREAM_CHUNK_BYTES:-65536}
+      NODE_BATCH_MAX_CONCURRENT_DOWNLOADS: ${NODE_BATCH_MAX_CONCURRENT_DOWNLOADS:-10}
+      NODE_GATEWAY_ENABLE_DOCS: ${NODE_GATEWAY_ENABLE_DOCS:-false}
+      NODE_GATEWAY_TLS_ENABLED: ${NODE_GATEWAY_TLS_ENABLED:-false}
+      NODE_GATEWAY_TLS_CERTFILE: ${NODE_GATEWAY_TLS_CERTFILE:-}
+      NODE_GATEWAY_TLS_KEYFILE: ${NODE_GATEWAY_TLS_KEYFILE:-}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - gateway_edge
+      - query_internal
+      - batch_internal
+    depends_on:
+      bhxh-query-api:
+        condition: service_healthy
+      camera-query-api:
+        condition: service_healthy
+      # Temporary storage/batch unavailability does not block healthy BHXH/Camera queries.
+      batch-api:
+        condition: service_started
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/live', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+networks:
+  gateway_edge:
+    driver: bridge
+  query_internal:
+    driver: bridge
+    internal: true
+  database_internal:
+    driver: bridge
+    internal: true
+  batch_internal:
+    driver: bridge
+    internal: true
+  storage_internal:
+    driver: bridge
+    internal: true
+
+volumes:
+  postgres_data:
+  object_storage_data:

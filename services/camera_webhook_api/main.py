@@ -22,7 +22,9 @@ import os
 from threading import Lock
 from urllib.parse import quote_plus
 from zoneinfo import ZoneInfo
-
+import json
+import math
+import re
 from fastapi import Body, FastAPI, Header, HTTPException
 from fastapi.encoders import jsonable_encoder
 from pymongo import ASCENDING, DESCENDING, MongoClient
@@ -39,7 +41,24 @@ SOURCE_FIELDS = {
     "camera_location_address", "camera_managing_agency", "source_updated_at",
     "plate_crop_image_path",
 }
+NUMERIC_FIELDS = {
+    "latitude",
+    "longitude",
+    "confidence_score",
+    "speed_kph",
+}
 
+TIME_FIELDS = {
+    "observed_at",
+    "source_updated_at",
+}
+
+TEXT_FIELDS = (
+    SOURCE_FIELDS
+    - NUMERIC_FIELDS
+    - TIME_FIELDS
+    - {"lane_number"}
+)
 
 def build_mongo_uri() -> str:
     """Read Mongo connection details from environment (no hardcoded passwords)."""
@@ -82,55 +101,287 @@ def parse_timestamp(value, field_name: str):
     return result.astimezone(timezone.utc)
 
 
-def validate_and_normalize(payload: dict, idempotency_key: str):
+def validate_and_normalize(
+    payload: dict,
+    idempotency_key: str,
+):
     batch = "events" in payload
+
+    # 1. Validate request structure.
     if batch:
-        if set(payload) != {"events"} or not isinstance(payload["events"], list):
-            raise HTTPException(422, "Batch body must contain only an events list")
+        if (
+            set(payload) != {"events"}
+            or not isinstance(payload["events"], list)
+        ):
+            raise HTTPException(
+                422,
+                "Batch body must contain only an events list",
+            )
+
         rows = payload["events"]
+
     else:
         rows = [payload]
 
-    if not rows:
-        raise HTTPException(422, "Empty batch is not allowed")
-    if len(rows) > 1000:
-        raise HTTPException(422, "Maximum 1000 events per request")
+    if not rows or len(rows) > 1000:
+        raise HTTPException(
+            422,
+            "Expected 1 to 1000 events",
+        )
 
     ids = []
     normalized = []
     now = datetime.now(timezone.utc)
+
     for index, row in enumerate(rows):
+
+        # 2. Validate schema.
         if not isinstance(row, dict):
-            raise HTTPException(422, f"Event {index}: expected a JSON object")
+            raise HTTPException(
+                422,
+                f"Event {index}: expected a JSON object",
+            )
+
         if set(row) != SOURCE_FIELDS:
-            missing = sorted(SOURCE_FIELDS - set(row))
-            extra = sorted(set(row) - SOURCE_FIELDS)
-            raise HTTPException(422, {"event_index": index, "missing": missing, "extra": extra})
+            raise HTTPException(
+                422,
+                {
+                    "event_index": index,
+                    "missing": sorted(
+                        SOURCE_FIELDS - set(row)
+                    ),
+                    "extra": sorted(
+                        set(row) - SOURCE_FIELDS
+                    ),
+                },
+            )
 
-        oid = row.get("observation_id")
-        if not isinstance(oid, str) or not oid.strip():
-            raise HTTPException(422, f"Event {index}: observation_id is required")
-        if not isinstance(row.get("camera_id"), str) or not row["camera_id"].strip():
-            raise HTTPException(422, f"Event {index}: camera_id is required")
-
-        ids.append(oid)
         record = dict(row)
-        record["observed_at"] = parse_timestamp(row["observed_at"], "observed_at")
-        record["source_updated_at"] = parse_timestamp(row["source_updated_at"], "source_updated_at")
-        record["_id"] = oid  # Mongo's built-in unique key, durable across restarts.
+
+        # 3. Validate text fields.
+        for field in TEXT_FIELDS:
+            value = row[field]
+
+            if (
+                not isinstance(value, str)
+                or not value.strip()
+            ):
+                raise HTTPException(
+                    422,
+                    f"Event {index}: "
+                    f"{field} must be non-empty text",
+                )
+
+        # 4. Validate identifiers.
+        oid = row["observation_id"]
+
+        if not re.fullmatch(r"[A-Za-z0-9_-]+", oid):
+            raise HTTPException(
+                422,
+                "Invalid observation_id",
+            )
+
+        if not re.fullmatch(
+            r"[A-Z0-9]+",
+            row["detected_plate_number"],
+        ):
+            raise HTTPException(
+                422,
+                "Invalid detected_plate_number",
+            )
+
+        # 5. Validate numeric types.
+        for field in NUMERIC_FIELDS:
+            value = row[field]
+
+            if type(value) not in (int, float):
+                raise HTTPException(
+                    422,
+                    f"{field} must be a number",
+                )
+
+            try:
+                value = float(value)
+            except OverflowError:
+                raise HTTPException(
+                    422,
+                    f"{field} out of range",
+                ) from None
+
+            if not math.isfinite(value):
+                raise HTTPException(
+                    422,
+                    f"{field} must be finite",
+                )
+
+            record[field] = value or 0.0
+
+        # 6. Validate numeric ranges.
+        if not -90 <= record["latitude"] <= 90:
+            raise HTTPException(
+                422,
+                "latitude out of range",
+            )
+
+        if not -180 <= record["longitude"] <= 180:
+            raise HTTPException(
+                422,
+                "longitude out of range",
+            )
+
+        if not 0 <= record["confidence_score"] <= 1:
+            raise HTTPException(
+                422,
+                "confidence_score out of range",
+            )
+
+        if record["speed_kph"] < 0:
+            raise HTTPException(
+                422,
+                "speed_kph must be non-negative",
+            )
+
+        if (
+            type(row["lane_number"]) is not int
+            or not 1 <= row["lane_number"] <= 2**63 - 1
+        ):
+            raise HTTPException(
+                422,
+                "lane_number must be a positive integer",
+            )
+
+        # 7. Validate timestamps.
+        for field in TIME_FIELDS:
+            value = row[field]
+
+            if (
+                not isinstance(value, str)
+                or len(value.strip()) < 16
+            ):
+                raise HTTPException(
+                    422,
+                    f"{field} must include date and time",
+                )
+
+            try:
+                dt = parse_timestamp(value, field)
+            except (OverflowError, ValueError):
+                raise HTTPException(
+                    422,
+                    f"Invalid {field}",
+                ) from None
+
+            # MongoDB BSON datetime uses milliseconds.
+            if dt.microsecond % 1000:
+                raise HTTPException(
+                    422,
+                    f"{field} must have "
+                    "millisecond precision or less",
+                )
+
+            record[field] = dt
+
+        # 8. Validate temporal consistency.
+        if (
+            record["source_updated_at"]
+            < record["observed_at"]
+        ):
+            raise HTTPException(
+                422,
+                "source_updated_at precedes observed_at",
+            )
+
+        # 9. Add internal storage metadata.
+        ids.append(oid)
+
+        record["_id"] = oid
         record["received_at"] = now
+
         normalized.append(record)
 
+    # 10. Verify Idempotency-Key.
     if batch:
-        digest = hashlib.sha256("\x1f".join(ids).encode("utf-8")).hexdigest()
+        digest = hashlib.sha256(
+            "\x1f".join(ids).encode("utf-8")
+        ).hexdigest()
+
         expected_key = "batch-" + digest
+
     else:
         expected_key = ids[0]
-    if not hmac.compare_digest(idempotency_key, expected_key):
-        raise HTTPException(422, "Incorrect Idempotency-Key")
+
+    if not hmac.compare_digest(
+        idempotency_key.encode("utf-8"),
+        expected_key.encode("utf-8"),
+    ):
+        raise HTTPException(
+            422,
+            "Incorrect Idempotency-Key",
+        )
+
     return normalized
+def event_fingerprint(doc: dict) -> str:
+    """
+    Generate a deterministic fingerprint using
+    only the original 21 source fields.
+    """
+
+    source = {
+        field: doc[field]
+        for field in SOURCE_FIELDS
+    }
+
+    # Normalize equivalent numeric values.
+    # Example: 40 and 40.0 represent the same value.
+    for field in NUMERIC_FIELDS:
+        if type(source[field]) in (int, float):
+            source[field] = (
+                float(source[field]) or 0.0
+            )
+
+    encoded = json.dumps(
+        jsonable_encoder(source),
+        sort_keys=True,
+        ensure_ascii=False,
+        separators=(",", ":"),
+        allow_nan=False,
+    )
+
+    return hashlib.sha256(
+        encoded.encode("utf-8")
+    ).hexdigest()
 
 
+def verify_existing_event(
+    stored,
+    expected_hash,
+    oid,
+):
+    if stored is None:
+        raise HTTPException(
+            503,
+            "MongoDB write not confirmed; retry",
+        )
+
+    try:
+        matches = (
+            event_fingerprint(stored)
+            == expected_hash
+        )
+
+    except (
+        KeyError,
+        TypeError,
+        ValueError,
+        OverflowError,
+    ):
+        matches = False
+
+    if not matches:
+        raise HTTPException(
+            409,
+            f"Conflicting payload for observation_id={oid}",
+        )
 def parse_memory_max_seen_ids() -> int:
     """Validate the maximum number of IDs held for temporary deduplication.
 
@@ -159,7 +410,7 @@ async def lifespan(app: FastAPI):
         # for best-effort deduplication; eject oldest IDs when the cap is reached.
         app.state.memory_lock = Lock()
         app.state.memory_max_seen_ids = parse_memory_max_seen_ids()
-        app.state.seen_ids = set()
+        app.state.seen_ids = {}
         app.state.seen_id_order = deque()
         app.state.last_five = deque(maxlen=5)
         app.state.total_requests = 0
@@ -206,10 +457,23 @@ app = FastAPI(title="Camera AI Webhook API (optional MongoDB)", lifespan=lifespa
 
 def check_auth(authorization: str) -> None:
     token = os.getenv("CAMERA_WEBHOOK_BEARER_TOKEN", "")
-    if token:
-        expected = "Bearer " + token
-        if not hmac.compare_digest(authorization, expected):
-            raise HTTPException(401, "Missing or invalid Bearer token")
+
+    # Fail Closed: Reject requests if token is not configured
+    if not token.strip():
+        raise HTTPException(
+            status_code=503,
+            detail="Bearer authentication is not configured"
+        )
+
+    expected = "Bearer " + token
+
+    # Validate Bearer Token
+    if not hmac.compare_digest(authorization, expected):
+        raise HTTPException(
+            status_code=401,
+            detail="Missing or invalid Bearer token",
+            headers={"WWW-Authenticate": "Bearer"}
+        )
 
 
 @app.get("/health")
@@ -226,76 +490,238 @@ def health():
 @app.post("/api/camera/events")
 def receive(
     payload: dict = Body(...),
-    idempotency_key: str = Header(..., alias="Idempotency-Key"),
-    authorization: str = Header(default="", alias="Authorization"),
+    idempotency_key: str = Header(
+        ...,
+        alias="Idempotency-Key",
+    ),
+    authorization: str = Header(
+        default="",
+        alias="Authorization",
+    ),
 ):
+    # BUG-01 and BUG-02 authentication remains unchanged.
     check_auth(authorization)
-    docs = validate_and_normalize(payload, idempotency_key)
 
+    # BUG-04: Validate the complete request.
+    docs = validate_and_normalize(
+        payload,
+        idempotency_key,
+    )
+
+    by_id = {}
+    hashes = {}
+
+    # Detect conflicting observations inside
+    # the same request before writing anything.
+    for doc in docs:
+        oid = doc["observation_id"]
+        digest = event_fingerprint(doc)
+
+        if oid in hashes and hashes[oid] != digest:
+            raise HTTPException(
+                409,
+                f"Conflicting payload for observation_id={oid}",
+            )
+
+        by_id[oid] = doc
+        hashes[oid] = digest
+
+    # ==========================================
+    # MEMORY STORAGE
+    # ==========================================
     if app.state.storage_mode == "memory":
+
         with app.state.memory_lock:
-            inserted_count = 0
-            # Also track IDs inside this request, so duplicates in the same
-            # batch are rejected even with a tiny MEMORY_MAX_SEEN_IDS cap.
-            request_ids = set()
-            for doc in docs:
+
+            # Check all conflicts before inserting.
+            for oid, digest in hashes.items():
+                if (
+                    oid in app.state.seen_ids
+                    and app.state.seen_ids[oid] != digest
+                ):
+                    raise HTTPException(
+                        409,
+                        f"Conflicting payload "
+                        f"for observation_id={oid}",
+                    )
+
+            # Select genuinely new observations.
+            pending = [
+                doc
+                for oid, doc in by_id.items()
+                if oid not in app.state.seen_ids
+            ]
+
+            for doc in pending:
                 oid = doc["observation_id"]
-                if oid in request_ids:
-                    continue
-                request_ids.add(oid)
-                if oid in app.state.seen_ids:
-                    continue
-                app.state.seen_ids.add(oid)
+
+                # Store observation ID and fingerprint.
+                app.state.seen_ids[oid] = hashes[oid]
+
                 app.state.seen_id_order.append(oid)
 
-                if len(app.state.seen_id_order) > app.state.memory_max_seen_ids:
-                    oldest_id = app.state.seen_id_order.popleft()
-                    app.state.seen_ids.remove(oldest_id)
+                # Keep the existing bounded cache.
+                if (
+                    len(app.state.seen_id_order)
+                    > app.state.memory_max_seen_ids
+                ):
+                    oldest_id = (
+                        app.state.seen_id_order.popleft()
+                    )
+
+                    del app.state.seen_ids[oldest_id]
+
                     app.state.evicted_ids += 1
 
-                # Only the five most recent payloads are retained in memory.
+                # Preserve the existing response structure.
                 app.state.last_five.appendleft(
-                    {k: v for k, v in doc.items() if k != "_id"}
+                    {
+                        k: v
+                        for k, v in doc.items()
+                        if k != "_id"
+                    }
                 )
-                inserted_count += 1
+
+            inserted_count = len(pending)
+
             duplicates = len(docs) - inserted_count
+
             app.state.total_requests += 1
             app.state.duplicates += duplicates
             app.state.accepted_new += inserted_count
-        return {
-            "ok": True,
-            "accepted_count": len(docs),
-            "inserted_count": inserted_count,  # Accepted for temporary in-memory tracking.
-            "duplicates": duplicates,
-        }
 
-    try:
+    # ==========================================
+    # MONGODB STORAGE
+    # ==========================================
+    else:
         try:
-            result = app.state.events.insert_many(docs, ordered=False)
-            inserted_count = len(result.inserted_ids)
-        except BulkWriteError as exc:
-            details = exc.details or {}
-            errors = details.get("writeErrors", [])
-            # Duplicate _id is expected when Publisher retries a batch.
-            # Any other error (including write concern errors) must be retried.
-            if (not errors or any(err.get("code") != 11000 for err in errors)
-                    or details.get("writeConcernErrors")):
-                raise HTTPException(503, "MongoDB write not confirmed; retry") from exc
-            inserted_count = int(details.get("nInserted", 0))
+            events = app.state.events
 
-        duplicates = len(docs) - inserted_count
-        # Statistics are separate, best-effort operational counters; event
-        # uniqueness is enforced by Mongo _id, not by these counters.
-        app.state.stats.update_one(
-            {"_id": "global"},
-            {"$inc": {"total_requests": 1, "duplicates": duplicates}},
-            upsert=True,
-        )
-    except HTTPException:
-        raise
-    except PyMongoError as exc:
-        raise HTTPException(503, "MongoDB unavailable or write not confirmed; retry") from exc
+            # Retrieve observations that already exist.
+            existing = {
+                doc["_id"]: doc
+                for doc in events.find(
+                    {
+                        "_id": {
+                            "$in": list(by_id)
+                        }
+                    }
+                )
+            }
 
+            # Reject existing IDs with changed payloads
+            # before attempting new inserts.
+            for oid, stored in existing.items():
+                verify_existing_event(
+                    stored,
+                    hashes[oid],
+                    oid,
+                )
+
+            pending = [
+                doc
+                for oid, doc in by_id.items()
+                if oid not in existing
+            ]
+
+            inserted_count = 0
+
+            if pending:
+                try:
+                    result = events.insert_many(
+                        pending,
+                        ordered=False,
+                    )
+
+                    if not result.acknowledged:
+                        raise HTTPException(
+                            503,
+                            "MongoDB write not confirmed; retry",
+                        )
+
+                    inserted_count = len(
+                        result.inserted_ids
+                    )
+
+                except BulkWriteError as exc:
+                    details = exc.details or {}
+
+                    errors = details.get(
+                        "writeErrors",
+                        [],
+                    )
+
+                    # Other write errors are not safe ACKs.
+                    if (
+                        not errors
+                        or any(
+                            err.get("code") != 11000
+                            for err in errors
+                        )
+                        or details.get(
+                            "writeConcernErrors"
+                        )
+                    ):
+                        raise HTTPException(
+                            503,
+                            "MongoDB write not confirmed; retry",
+                        ) from exc
+
+                    inserted_count = int(
+                        details.get("nInserted", 0)
+                    )
+
+                    # Another request may have inserted
+                    # the same observation concurrently.
+                    pending_ids = [
+                        doc["_id"]
+                        for doc in pending
+                    ]
+
+                    stored_docs = {
+                        doc["_id"]: doc
+                        for doc in events.find(
+                            {
+                                "_id": {
+                                    "$in": pending_ids
+                                }
+                            }
+                        )
+                    }
+
+                    # Do not blindly accept duplicate-key
+                    # errors. Verify the stored payload.
+                    for oid in pending_ids:
+                        verify_existing_event(
+                            stored_docs.get(oid),
+                            hashes[oid],
+                            oid,
+                        )
+
+            duplicates = len(docs) - inserted_count
+
+            # Preserve existing operational counters.
+            app.state.stats.update_one(
+                {"_id": "global"},
+                {
+                    "$inc": {
+                        "total_requests": 1,
+                        "duplicates": duplicates,
+                    }
+                },
+                upsert=True,
+            )
+
+        except PyMongoError as exc:
+            raise HTTPException(
+                503,
+                "MongoDB unavailable "
+                "or write not confirmed; retry",
+            ) from exc
+
+    # ==========================================
+    # STRICT ACK CONTRACT
+    # ==========================================
     return {
         "ok": True,
         "accepted_count": len(docs),
@@ -303,9 +729,11 @@ def receive(
         "duplicates": duplicates,
     }
 
-
 @app.get("/received")
-def received():
+def received(
+    authorization: str = Header(default="", alias="Authorization")
+):
+    check_auth(authorization)
     """Backward-compatible inspection endpoint for either storage mode."""
     if app.state.storage_mode == "memory":
         with app.state.memory_lock:

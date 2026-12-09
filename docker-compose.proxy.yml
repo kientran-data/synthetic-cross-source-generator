@@ -1,0 +1,88 @@
+services:
+
+  # ==========================================
+  # NGINX REVERSE PROXY
+  # ==========================================
+
+  proxy-nginx:
+    image: nginx:stable-alpine
+
+    restart: unless-stopped
+
+    ports:
+      - "127.0.0.1:8003:8003"
+
+    volumes:
+      - ./services/proxy_nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+
+    depends_on:
+      proxy-security:
+        condition: service_healthy
+
+    healthcheck:
+      test:
+        - CMD
+        - wget
+        - -q
+        - -O
+        - /dev/null
+        - http://127.0.0.1:8003/health
+
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ==========================================
+  # FASTAPI SECURITY SERVICE
+  # ==========================================
+
+  proxy-security:
+
+    build:
+      context: ./services/proxy_security
+
+    restart: unless-stopped
+
+    expose:
+      - "8004"
+
+    environment:
+
+      PROXY_INBOUND_TOKEN: ${PROXY_INBOUND_TOKEN:?Set proxy inbound token}
+
+      PROXY_OUTBOUND_TOKEN: ${CAMERA_WEBHOOK_BEARER_TOKEN:?Set webhook token}
+
+      PROXY_DOWNSTREAM_URL: http://camera-webhook-api:8080/api/camera/events
+
+    depends_on:
+      camera-webhook-api:
+        condition: service_healthy
+
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8004/live', timeout=3)"
+
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ==========================================
+  # CAMERA PUBLISHER OVERRIDE
+  # ==========================================
+
+  camera-publisher:
+
+    environment:
+
+      PUBLISHER_ALLOWED_HOSTS: proxy-nginx
+
+      PUBLISHER_ALLOW_HTTP: "true"
+
+      PUBLISHER_TARGET_BEARER_TOKEN: ${PROXY_INBOUND_TOKEN:?Set proxy inbound token}
+
+    depends_on:
+      proxy-nginx:
+        condition: service_healthy

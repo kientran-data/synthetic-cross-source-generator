@@ -1,0 +1,131 @@
+# ============================================================
+# Independent OUT Consumer Compose Configuration (STEP-12 + STEP-13)
+# ============================================================
+# Supports two explicit modes without ever touching Source System internal networks
+# (query_internal, database_internal, batch_internal, storage_internal) or source volumes:
+#
+# 1. File-only mode (default; NO PostgreSQL started, NO OUT_DB_* credentials required):
+#    docker compose -f docker-compose.out.yml --profile cli run --rm out-consumer health
+#    docker compose -f docker-compose.out.yml --profile cli run --rm out-consumer query bhxh --from-date 2025-01-01 --to-date 2026-12-31 --page-size 100
+#    docker compose -f docker-compose.out.yml --profile cli run --rm out-consumer batches list --dataset telecom
+#    docker compose -f docker-compose.out.yml --profile cli run --rm out-consumer batches download --dataset telecom --batch-id <uuid>
+#
+# 2. Optional independent OUT PostgreSQL persistence mode:
+#    docker compose -f docker-compose.out.yml --profile persistence up -d
+#    docker compose -f docker-compose.out.yml --profile cli --profile persistence run --rm \
+#      -e OUT_PERSISTENCE_ENABLED=true out-consumer persist --dataset telecom --batch-id <uuid>
+#
+# Note on accessing a local Source System Gateway:
+#   - Standalone / remote host: set OUT_GATEWAY_URL=https://<gateway-host> (or http://host.docker.internal:8088 for local dev).
+#   - Same Docker host via gateway_edge: attach to the existing gateway_edge network via a local override
+#     referencing external network `${OUT_GATEWAY_EDGE_NETWORK:-synthetic-cross-source-generator_gateway_edge}`
+#     and set OUT_GATEWAY_URL=http://node-gateway:8000.
+# ============================================================
+
+services:
+  out-postgres:
+    # Starts ONLY when `--profile persistence` is explicitly requested.
+    profiles: ["persistence"]
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      # Official postgres:17 entrypoint fails closed if POSTGRES_PASSWORD is empty.
+      POSTGRES_DB: ${OUT_DB_NAME:-out_db}
+      POSTGRES_USER: ${OUT_DB_USER:-out_user}
+      POSTGRES_PASSWORD: ${OUT_DB_PASSWORD:-}
+    volumes:
+      - out_postgres_data:/var/lib/postgresql/data
+    networks:
+      - out_database_internal
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U \"$$POSTGRES_USER\" -d \"$$POSTGRES_DB\""]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  out-schema-initializer:
+    # One-shot OUT schema initializer; runs ONLY under `--profile persistence`.
+    profiles: ["persistence"]
+    build:
+      context: .
+      dockerfile: services/out_consumer/Dockerfile
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    command: ["init-db"]
+    environment:
+      OUT_PERSISTENCE_ENABLED: "true"
+      OUT_DB_HOST: out-postgres
+      OUT_DB_PORT: 5432
+      OUT_DB_NAME: ${OUT_DB_NAME:-out_db}
+      OUT_DB_USER: ${OUT_DB_USER:-out_user}
+      OUT_DB_PASSWORD: ${OUT_DB_PASSWORD:-}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - out_database_internal
+    depends_on:
+      out-postgres:
+        condition: service_healthy
+
+  out-consumer:
+    # Operator-invoked CLI container; NEVER runs automatic retrieval on `docker compose up`.
+    profiles: ["cli"]
+    build:
+      context: .
+      dockerfile: services/out_consumer/Dockerfile
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      # Dedicated writable volume owned by appuser (UID 10001); never mounts source CSVs or GT.
+      - out_data_volume:/data/out_data
+    environment:
+      # Holds ONLY the external NODE Gateway token + optional independent OUT_DB_* credentials.
+      # ZERO internal backend tokens, ZERO source DB credentials, ZERO S3 credentials.
+      OUT_GATEWAY_URL: ${OUT_GATEWAY_URL:-http://host.docker.internal:8088}
+      OUT_GATEWAY_BEARER_TOKEN: ${OUT_GATEWAY_BEARER_TOKEN:-}
+      OUT_ALLOW_INSECURE_HTTP: ${OUT_ALLOW_INSECURE_HTTP:-false}
+      OUT_DATA_DIR: /data/out_data
+      OUT_CONNECT_TIMEOUT: ${OUT_CONNECT_TIMEOUT:-5}
+      OUT_QUERY_TIMEOUT: ${OUT_QUERY_TIMEOUT:-15}
+      OUT_METADATA_TIMEOUT: ${OUT_METADATA_TIMEOUT:-15}
+      OUT_DOWNLOAD_READ_TIMEOUT: ${OUT_DOWNLOAD_READ_TIMEOUT:-60}
+      OUT_DOWNLOAD_TOTAL_TIMEOUT: ${OUT_DOWNLOAD_TOTAL_TIMEOUT:-1800}
+      OUT_DOWNLOAD_CHUNK_BYTES: ${OUT_DOWNLOAD_CHUNK_BYTES:-65536}
+      OUT_MAX_RETRIES: ${OUT_MAX_RETRIES:-3}
+      OUT_RETRY_BACKOFF_SECONDS: ${OUT_RETRY_BACKOFF_SECONDS:-1.0}
+      OUT_MAX_PAGES: ${OUT_MAX_PAGES:-10000}
+      OUT_MAX_RECORDS: ${OUT_MAX_RECORDS:-1000000}
+      OUT_PERSISTENCE_ENABLED: ${OUT_PERSISTENCE_ENABLED:-false}
+      OUT_DB_HOST: ${OUT_DB_HOST:-out-postgres}
+      OUT_DB_PORT: ${OUT_DB_PORT:-5432}
+      OUT_DB_NAME: ${OUT_DB_NAME:-out_db}
+      OUT_DB_USER: ${OUT_DB_USER:-}
+      OUT_DB_PASSWORD: ${OUT_DB_PASSWORD:-}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    networks:
+      - out_edge
+      - out_database_internal
+
+networks:
+  out_edge:
+    driver: bridge
+  out_database_internal:
+    driver: bridge
+    internal: true
+
+volumes:
+  out_data_volume:
+  out_postgres_data:

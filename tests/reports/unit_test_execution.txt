@@ -1,0 +1,82 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\Admin\Documents\work\ncs\synthetic-cross-source-generator\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\Admin\Documents\work\ncs\synthetic-cross-source-generator
+plugins: anyio-4.16.0, cov-7.1.0
+collecting ... collected 60 items
+
+tests/unit/test_batch_api.py::TestBatchApiConfigAndSchemas::test_continuation_token_dataset_binding PASSED [  1%]
+tests/unit/test_batch_api.py::TestBatchApiConfigAndSchemas::test_manifest_validation_enforces_contract_strictly PASSED [  3%]
+tests/unit/test_batch_api.py::TestBatchApiConfigAndSchemas::test_settings_validation_and_secret_masking PASSED [  5%]
+tests/unit/test_batch_api.py::TestBatchApiRoutesAndStorage::test_auth_dataset_uuid_pagination_and_error_mapping PASSED [  6%]
+tests/unit/test_batch_api.py::TestBatchApiRoutesAndStorage::test_download_response_headers_and_stream_body_close PASSED [  8%]
+tests/unit/test_batch_api.py::TestBatchApiRoutesAndStorage::test_storage_client_manifest_consistency_and_boto_error_translation PASSED [ 10%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderConfigAndValidation::test_csv_schema_row_column_count_and_raw_sha256_including_bom PASSED [ 11%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderConfigAndValidation::test_csv_validation_rejects_missing_empty_gt_wrong_header_and_bad_rows PASSED [ 13%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderConfigAndValidation::test_settings_validation_and_secret_masking PASSED [ 15%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderPublishAndFailures::test_cli_exit_codes_for_config_and_validation_errors PASSED [ 16%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderPublishAndFailures::test_overwrite_protection_aborts_before_upload_on_collision PASSED [ 18%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderPublishAndFailures::test_two_phase_publish_generates_manifest_after_data_verification PASSED [ 20%]
+tests/unit/test_batch_uploader.py::TestBatchUploaderPublishAndFailures::test_upload_size_mismatch_and_transport_error_do_not_publish_manifest PASSED [ 21%]
+tests/unit/test_bhxh_query_api.py::TestSQLConstructionAndClassification::test_build_queries_uses_explicit_26_columns_and_deterministic_order PASSED [ 23%]
+tests/unit/test_bhxh_query_api.py::TestSQLConstructionAndClassification::test_error_classification_distinguishes_runtime_and_sql_errors PASSED [ 25%]
+tests/unit/test_bhxh_query_api.py::TestAuthentication::test_auth_success_and_all_failure_modes PASSED [ 26%]
+tests/unit/test_bhxh_query_api.py::TestAuthentication::test_startup_fails_cleanly_when_bearer_token_missing_or_invalid PASSED [ 28%]
+tests/unit/test_bhxh_query_api.py::TestFilteringValidationAndSQLInjection::test_invalid_inputs_return_exact_sanitized_codes PASSED [ 30%]
+tests/unit/test_bhxh_query_api.py::TestFilteringValidationAndSQLInjection::test_valid_filters_and_sql_injection_binding PASSED [ 31%]
+tests/unit/test_bhxh_query_api.py::TestPaginationContractAndErrorHandling::test_error_handling_rollback_and_recovery PASSED [ 33%]
+tests/unit/test_bhxh_query_api.py::TestPaginationContractAndErrorHandling::test_pagination_math_and_same_transaction_count_select PASSED [ 35%]
+tests/unit/test_bhxh_query_api.py::TestPaginationContractAndErrorHandling::test_record_serialization_and_no_extra_fields PASSED [ 36%]
+tests/unit/test_bhxh_query_api.py::TestStep04DHardening::test_bhxh_001_strict_integer_validation_edge_cases PASSED [ 38%]
+tests/unit/test_bhxh_query_api.py::TestStep04DHardening::test_bhxh_002_003_bearer_auth_hardening PASSED [ 40%]
+tests/unit/test_bhxh_query_api.py::TestStep04DHardening::test_bhxh_004_large_offset_skips_select_query PASSED [ 41%]
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_invalid_pool_port_timeout_and_log_level_fail 
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_invalid_pool_port_timeout_and_log_level_fail PASSED [ 43%]
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_missing_required_config_fails PASSED [ 45%]
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_password_not_exposed_in_repr_str_or_summary PASSED [ 46%]
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_psycopg_kwargs_avoid_dsn_interpolation PASSED [ 48%]
+tests/unit/test_bhxh_query_api_foundation.py::TestSettings::test_valid_config_loads_with_defaults PASSED [ 50%]
+tests/unit/test_bhxh_query_api_foundation.py::TestDatabasePoolLifecycle::test_connection_context_manager_returns_connection_on_success_and_error PASSED [ 51%]
+tests/unit/test_bhxh_query_api_foundation.py::TestAppLifecycleAndHealthEndpoints::test_health_returns_503_on_db_failure_while_live_stays_200 PASSED [ 53%]
+tests/unit/test_bhxh_query_api_foundation.py::TestAppLifecycleAndHealthEndpoints::test_health_returns_503_when_schema_unavailable PASSED [ 55%]
+tests/unit/test_bhxh_query_api_foundation.py::TestAppLifecycleAndHealthEndpoints::test_live_health_and_shutdown_close_pool PASSED [ 56%]
+tests/unit/test_bhxh_query_api_foundation.py::TestAppLifecycleAndHealthEndpoints::test_startup_failure_cleans_up_pool_with_sanitized_exception PASSED [ 58%]
+tests/unit/test_camera_query_api_v2.py::TestV2ConfigAndTimestampSemantics::test_sql_builder_21_columns_and_upper_bound_operator PASSED [ 60%]
+tests/unit/test_camera_query_api_v2.py::TestV2ConfigAndTimestampSemantics::test_timestamp_parsing_vn_day_boundaries_and_utc_normalization PASSED [ 61%]
+tests/unit/test_camera_query_api_v2.py::TestV2ConfigAndTimestampSemantics::test_v2_config_validation_and_secret_masking PASSED [ 63%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_cam_003_extreme_timestamp_boundaries PASSED [ 65%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_cam_004_microsecond_precision_and_tiebreaker_ordering PASSED [ 66%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_health_and_bearer_auth_hardening PASSED [ 68%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_offset_optimization_errors_rollback_and_serialization PASSED [ 70%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_startup_fails_safely_when_enabled_with_missing_token PASSED [ 71%]
+tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_validation_hardening_and_sqli_binding PASSED [ 73%]
+tests/unit/test_node_gateway.py::TestNodeGatewayConfig::test_settings_validation_distinct_tokens_and_secret_masking PASSED [ 75%]
+tests/unit/test_node_gateway.py::TestNodeGatewayAuthAndRouting::test_backend_routing_and_internal_token_substitution PASSED [ 76%]
+tests/unit/test_node_gateway.py::TestNodeGatewayAuthAndRouting::test_batch_routes_hidden_when_feature_flag_disabled PASSED [ 78%]
+tests/unit/test_node_gateway.py::TestNodeGatewayAuthAndRouting::test_bearer_auth_missing_invalid_duplicate_and_query_creds PASSED [ 80%]
+tests/unit/test_node_gateway.py::TestNodeGatewayErrorTimeoutAndStreaming::test_streaming_batch_download_headers_timeout_and_health PASSED [ 81%]
+tests/unit/test_node_gateway.py::TestNodeGatewayErrorTimeoutAndStreaming::test_upstream_error_mapping_and_timeout_handling PASSED [ 83%]
+tests/unit/test_out_consumer.py::TestOutConsumerConfigAndGatewayClient::test_gateway_client_retries_transient_503_and_rejects_invalid_responses PASSED [ 85%]
+tests/unit/test_out_consumer.py::TestOutConsumerConfigAndGatewayClient::test_gateway_connection_config_tls_enforcement_and_secret_masking PASSED [ 86%]
+tests/unit/test_out_consumer.py::TestOutQueryConsumer::test_automatic_multi_page_bhxh_export_and_atomic_cleanup PASSED [ 88%]
+tests/unit/test_out_consumer.py::TestOutQueryConsumer::test_duplicate_record_detection_and_invalid_pagination_responses PASSED [ 90%]
+tests/unit/test_out_consumer.py::TestOutBatchConsumer::test_batch_checksum_size_interrupted_retry_and_local_conflict_handling PASSED [ 91%]
+tests/unit/test_out_consumer.py::TestOutBatchConsumer::test_batch_list_cursor_loop_protection PASSED [ 93%]
+tests/unit/test_out_persistence.py::TestOutPersistenceValidationAndSchema::test_input_validation_normalization_and_schema_checks PASSED [ 95%]
+tests/unit/test_out_persistence.py::TestOutPersistenceValidationAndSchema::test_precondition_and_tampered_artifact_rejection PASSED [ 96%]
+tests/unit/test_out_persistence.py::TestOutPersistenceQueryAndBatchTransactions::test_batch_csv_advisory_lock_idempotency_conflict_rollback_and_metadata PASSED [ 98%]
+tests/unit/test_out_persistence.py::TestOutPersistenceQueryAndBatchTransactions::test_query_export_insert_duplicate_skip_conflict_rollback_and_metadata PASSED [100%]
+
+- generated xml file: C:\Users\Admin\Documents\work\ncs\synthetic-cross-source-generator\tests\reports\unit_test_results.xml -
+============================ slowest 10 durations =============================
+0.03s call     tests/unit/test_node_gateway.py::TestNodeGatewayErrorTimeoutAndStreaming::test_streaming_batch_download_headers_timeout_and_health
+0.03s call     tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_validation_hardening_and_sqli_binding
+0.02s call     tests/unit/test_node_gateway.py::TestNodeGatewayErrorTimeoutAndStreaming::test_upstream_error_mapping_and_timeout_handling
+0.02s call     tests/unit/test_node_gateway.py::TestNodeGatewayAuthAndRouting::test_bearer_auth_missing_invalid_duplicate_and_query_creds
+0.02s call     tests/unit/test_node_gateway.py::TestNodeGatewayAuthAndRouting::test_backend_routing_and_internal_token_substitution
+0.02s call     tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_cam_003_extreme_timestamp_boundaries
+0.02s call     tests/unit/test_bhxh_query_api.py::TestFilteringValidationAndSQLInjection::test_invalid_inputs_return_exact_sanitized_codes
+0.02s call     tests/unit/test_out_persistence.py::TestOutPersistenceQueryAndBatchTransactions::test_batch_csv_advisory_lock_idempotency_conflict_rollback_and_metadata
+0.02s call     tests/unit/test_batch_api.py::TestBatchApiRoutesAndStorage::test_auth_dataset_uuid_pagination_and_error_mapping
+0.02s call     tests/unit/test_camera_query_api_v2.py::TestV2AuthFilteringPaginationAndErrors::test_v2_offset_optimization_errors_rollback_and_serialization
+=================== 60 passed, 17 subtests passed in 1.49s ====================

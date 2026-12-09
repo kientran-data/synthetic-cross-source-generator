@@ -227,6 +227,7 @@ scratch/
 
 # Large Data & Output Artifacts
 output/
+out_data/
 *.osm.pbf
 
 data/reference/addresses/processed/street_location_catalog.json

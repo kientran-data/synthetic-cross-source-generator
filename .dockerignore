@@ -1,0 +1,11 @@
+.git/
+.env
+.env.*
+!.env.example
+output/
+out_data/
+scratch/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+generator/

@@ -1,98 +1,126 @@
-# Synthetic Cross-Source Data Generator
+---
+title: Synthetic Cross-Source Identity Data Generator (Vietnam)
+status: current
+last_verified: 2026-11-26
+verified_commit: fad9168
+---
 
-Hệ thống sinh dữ liệu giả lập đa nguồn (Cross-Source Synthetic Data Generator), lưu trữ PostgreSQL/MongoDB và cung cấp các dịch vụ API tra cứu phương tiện, phát luồng sự kiện Camera AI và Webhook tiếp nhận dữ liệu.
+# Synthetic Cross-Source Identity Data Generator (Vietnam)
+
+An end-to-end synthetic data generation and streaming platform modeling interconnected Vietnamese entities across four operational domains—**Social/Health Insurance (BHXH/BHYT)**, **Mobile Telecommunications**, **Vehicle Registrations**, and **AI Traffic Camera (ANPR) Observations**—backed by isolated ground-truth tables, PostgreSQL loaders, and four Dockerized FastAPI microservices with optional MongoDB persistence.
+
+> **New AI Agent?** Start with [`AGENTS.md`](AGENTS.md) and [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md).  
+> **Looking for specific docs?** See [`docs/INDEX.md`](docs/INDEX.md).
 
 ---
 
-## 1. Kiến trúc hệ thống
+## 1. Problem Statement & Intended Use Cases
 
-```mermaid
-flowchart LR
-    GEN["Data Generator<br/>(Jupyter Notebook)"] -->|CSV Export| CSV["output/sources/*.csv"]
-    CSV -->|Loaders COPY| PG[(PostgreSQL<br/>5432)]
-    
-    PG -->|SQL Query| V_API["Vehicle Lookup API<br/>(:8000)"]
-    PG -->|SQL Query| CQ_API["Camera Query API<br/>(:8002)"]
-    PG -->|Bounded Batches| PUB["Camera Publisher API<br/>(:8001)"]
-    
-    PUB -->|HTTP POST /api/camera/events| WH["Camera Webhook API<br/>(:8080)"]
-    
-    WH -.->|Mode: memory| RAM["Bounded RAM Cache<br/>(FIFO Eviction)"]
-    WH -.->|Mode: mongo| MONGO[(MongoDB :27017<br/>Collection: camera_events)]
-```
+Evaluating Entity Resolution (ER), Record Linkage, and Cross-Source Identity Correlation pipelines requires realistic multi-source datasets with known ground truth, controlled overlap, and domain-authentic identifiers—without exposing real citizen PII.
 
-### Các thành phần chính:
+This repository provides:
+- **Synthetic multi-source CSV datasets** (`output/sources/`) paired with canonical ground-truth tables (`output/ground_truth/`).
+- **Database loaders** (`database/loaders/`) to bulk-import Vehicle Registrations and Camera Observations into PostgreSQL 17.
+- **Operational APIs** (`services/`) simulating real-world Vehicle lookup, Camera history query, stateful Camera event streaming (Publisher), and a Webhook receiver supporting either bounded in-memory RAM mode or durable MongoDB 8 persistence.
 
-1. **Data Generator (`generator/notebooks/generate.ipynb`):**
-   - Sinh dữ liệu synthetic đa nguồn: Dân cư (Person Master), Đăng ký phương tiện (Vehicle Registration), Bảo hiểm xã hội (BHXH), Viễn thông (Telecom) và Quan sát camera giao thông (Camera AI).
-   - Xuất dữ liệu ra các file CSV chuẩn hóa trong `output/sources/` và `output/ground_truth/`.
-
-2. **PostgreSQL (Port 5432):**
-   - Lưu trữ dữ liệu hồ sơ đăng ký xe (`vehicle_registrations`), sự kiện camera (`camera_observations`) và trạng thái tiến trình phát (`camera_publisher_state`).
-
-3. **Vehicle Lookup API (Port 8000):**
-   - Tra cứu hồ sơ đăng ký xe theo biển số, CCCD chủ xe, khoảng thời gian đăng ký và hỗ trợ phân trang. Xác thực qua header `X-API-Key`.
-
-4. **Camera Publisher API (Port 8001):**
-   - Đọc dữ liệu từ `camera_observations` theo thứ tự thời gian (`source_updated_at`, `observation_id`), chia thành các batch nhỏ và phát tới Webhook receiver theo tốc độ cấu hình.
-   - Hỗ trợ quản lý checkpoint, retry lỗi tạm thời, xác thực `X-Admin-Key` và cơ chế replay dữ liệu từ đầu sang MongoDB.
-
-5. **Camera Query API (Port 8002):**
-   - Truy vấn lịch sử sự kiện camera quan sát từ PostgreSQL theo mã camera, khoảng thời gian và phân trang. Xác thực qua header `X-API-Key`.
-
-6. **Camera Webhook API (Port 8080):**
-   - Tiếp nhận luồng sự kiện camera từ Publisher qua endpoint `POST /api/camera/events` (hỗ trợ cả bản ghi đơn lẻ và batch).
-   - Hỗ trợ 2 chế độ lưu trữ: **In-Memory (RAM)** và **MongoDB**. Xác thực tùy chọn qua Bearer Token.
-
-7. **MongoDB (Port 27017, Optional):**
-   - Lưu trữ bền vững các sự kiện camera đã nhận từ Webhook. Sử dụng `observation_id` làm khóa duy nhất `_id` để chống ghi trùng lặp tự nhiên.
+**Intended users:** Data engineers, entity-resolution researchers, ETL/streaming developers, and QA teams testing ingestion pipelines.
 
 ---
 
-## 2. Cấu trúc thư mục
+## 2. Current Implementation Status (`CODE-VERIFIED`)
+
+| Capability | Status | Evidence |
+|---|---|---|
+| Canonical Person Master + 3-way Venn source membership | **IMPLEMENTED** | `generator/notebooks/generate.ipynb` (Cells 01–08) |
+| 4 Source Generators (Vehicle, Telecom, BHXH/BHYT, Camera AI) | **IMPLEMENTED** | `generator/notebooks/generate.ipynb` (Cells 10–16) |
+| Vectorized BHXH ∩ Telecom Identity Match Manifest | **IMPLEMENTED** | `generator/notebooks/generate.ipynb` (Cell 18) |
+| Atomic CSV Export (12 files: 4 sources + 8 ground truth) | **IMPLEMENTED** | `generator/notebooks/generate.ipynb` (Cell 20) |
+| PostgreSQL 17 Bulk Loaders (Vehicle & Camera) | **IMPLEMENTED** | `database/loaders/*.ipynb` |
+| Vehicle Lookup API (`:8000`) & Camera Query API (`:8002`) | **IMPLEMENTED** | `services/vehicle_api/`, `services/camera_query_api/` |
+| Stateful Camera Publisher (`:8001`) with Replay & Readiness | **IMPLEMENTED** | `services/camera_publisher/main.py` |
+| Camera Webhook API (`:8080`) with RAM FIFO / MongoDB 8 | **IMPLEMENTED** | `services/camera_webhook_api/main.py` |
+| Source-specific Noise, Typos, OCR Errors & Hard Negatives | **NOT IMPLEMENTED** | All source records currently copy exact canonical fields |
+| Modular Python Package / CLI / Automated CI | **NOT IMPLEMENTED** | Generation runs strictly inside `generate.ipynb` |
+| Operational Helper Scripts & Unit Test Suite | **PARTIAL / LOCAL STATE** | Committed in `fad9168` (`scripts/`, `tests/`, `conftest.py`), currently deleted in local working tree |
+
+See [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md) and [`docs/KNOWN_ISSUES.md`](docs/KNOWN_ISSUES.md) for full details.
+
+---
+
+## 3. Technology Stack
+
+- **Data Generation & Loaders:** Python 3.13, Jupyter Notebook, `pandas`, `numpy`, `psycopg` (v3), `python-dotenv`.
+- **Microservices:** FastAPI, Uvicorn, `psycopg[binary]`, `httpx`, `pymongo`, Pydantic.
+- **Infrastructure:** Docker Compose, PostgreSQL 17 (`postgres:17`), MongoDB 8 (`mongo:8`, optional `mongo` profile).
+
+---
+
+## 4. Minimal Repository Structure
 
 ```text
 synthetic-cross-source-generator/
-├── docker-compose.yml              # Khai báo các dịch vụ Docker (PostgreSQL, MongoDB, APIs)
-├── .env.example                    # Cấu hình môi trường mẫu
-├── .env                            # Cấu hình môi trường thực tế (chứa secret)
-├── README.md                       # Tài liệu hướng dẫn sử dụng và vận hành
-├── scripts/                        # Các script quản trị và chuyển đổi môi trường
-│   ├── switch_storage_mode.sh      # Chuyển đổi giữa chế độ RAM và MongoDB
-│   └── replay_to_mongo.sh          # Replay dữ liệu từ PostgreSQL vào MongoDB
-├── generator/                      # Notebook và script sinh dữ liệu
-│   ├── notebooks/
-│   │   └── generate.ipynb
-│   └── data/reference/             # Dữ liệu tham chiếu chuẩn (địa chỉ, nghề nghiệp, xe...)
-├── database/                       # Notebooks nạp dữ liệu vào PostgreSQL
-│   └── loaders/
-│       ├── load_camera_observation.ipynb
-│       └── load_vehicle_registration.ipynb
-├── services/                       # Source code các dịch vụ backend
-│   ├── camera_publisher/           # Dịch vụ phát sự kiện camera (:8001)
-│   ├── camera_query_api/           # Dịch vụ truy vấn camera (:8002)
-│   ├── camera_webhook_api/         # Dịch vụ webhook tiếp nhận camera (:8080)
-│   └── vehicle_api/                # Dịch vụ tra cứu hồ sơ phương tiện (:8000)
-└── output/                         # Thư mục chứa dữ liệu CSV đầu ra
-    ├── sources/
-    └── ground_truth/
+├── AGENTS.md                         # Master instructions for AI coding agents
+├── ARCHITECTURE.md                   # System architecture (AS-IS vs Intended vs Future)
+├── README.md                         # Project entry point (this file)
+├── CONTRIBUTING.md                   # Contribution guidelines
+├── CHANGELOG.md                      # Evidence-based change history
+├── docker-compose.yml                # 6-service Docker stack (Postgres, Mongo optional, 4 APIs)
+├── .env.example                      # Environment variable template (no real secrets)
+├── docs/                             # Comprehensive AI-first knowledge base (see docs/INDEX.md)
+├── generator/
+│   ├── notebooks/generate.ipynb      # Main multi-source synthetic data generator (21 cells)
+│   └── data/reference/               # 19 reference catalogues (names, geography, jobs, roads, etc.)
+├── database/loaders/
+│   ├── load_vehicle_registration.ipynb
+│   └── load_camera_observation.ipynb
+├── services/
+│   ├── vehicle_api/                  # Port 8000: Vehicle registration lookup API
+│   ├── camera_publisher/             # Port 8001: Stateful Postgres -> Webhook streamer
+│   ├── camera_query_api/             # Port 8002: Camera observation history query API
+│   └── camera_webhook_api/           # Port 8080: Webhook receiver (RAM or MongoDB)
+└── output/                           # Gitignored generated CSVs (sources/ and ground_truth/)
 ```
+
+Full navigation and cell/function inventory: [`docs/REPOSITORY_MAP.md`](docs/REPOSITORY_MAP.md).
 
 ---
 
-## 3. Cài đặt và Khởi chạy
+## 5. Prerequisites & Installation
 
-### Bước 1: Chuẩn bị file cấu hình môi trường
+### Prerequisites
+- **Docker Desktop / Docker Engine** with Docker Compose v2 (for databases and microservices).
+- **Python 3.11+** (tested on Python 3.13) + **Jupyter** (for running generator and loader notebooks locally).
 
-Sao chép file `.env.example` thành `.env` và cập nhật các mật khẩu, secret key theo nhu cầu:
+### Python Environment for Notebooks
+There is currently no root `requirements.txt` (`ISS-018`). Install the packages imported by the notebooks into a virtual environment:
+
+```bash
+python -m venv .venv
+# Activate (.venv\Scripts\activate on Windows or source .venv/bin/activate on Linux/macOS)
+pip install pandas numpy "psycopg[binary]" python-dotenv jupyter
+```
+
+### Environment Configuration
+Copy `.env.example` to `.env` and replace all placeholder passwords/keys (minimum 16 characters for API keys and admin keys):
 
 ```bash
 cp .env.example .env
 ```
 
-### Bước 2: Khởi động hệ thống với Docker Compose
+> **Storage Mode Precedence Note:** In `docker-compose.yml`, `WEBHOOK_STORAGE_MODE` resolves as `${WEBHOOK_STORAGE_MODE:-${COMPOSE_PROFILES:-memory}}`. Because `.env.example` explicitly sets `WEBHOOK_STORAGE_MODE=memory`, switching to MongoDB mode requires setting **both** `COMPOSE_PROFILES=mongo` and `WEBHOOK_STORAGE_MODE=mongo` (or unsetting `WEBHOOK_STORAGE_MODE`). See [`docs/CONFIGURATION.md`](docs/CONFIGURATION.md).
 
-Kiểm tra cú pháp cấu hình và khởi động các container cơ sở:
+---
+
+## 6. Quick Start & Execution Workflow
+
+### Step 1 — Generate Synthetic Datasets
+1. Open `generator/notebooks/generate.ipynb` in Jupyter / VS Code.
+2. Adjust `USER_CONFIG` in **Cell 01** if desired (current default: `50_000` persons, `50_000` vehicles, `50_000` camera observations, `seed=42`).
+3. Execute **all cells sequentially from top to bottom** (Cells 01 → 20).
+4. Outputs are written atomically (UTF-8 with BOM) to `output/sources/` (4 CSVs) and `output/ground_truth/` (8 CSVs).
+
+### Step 2 — Start Infrastructure & Microservices
+Validate Compose config and start services:
 
 ```bash
 docker compose config --quiet
@@ -100,254 +128,114 @@ docker compose up -d --build
 docker compose ps
 ```
 
-Danh sách các cổng dịch vụ mặc định:
+| Service | Container | Host Port | Mode / Notes |
+|---|---|---|---|
+| PostgreSQL 17 | `synthetic-postgres` | `127.0.0.1:5432` | Always started |
+| Vehicle Lookup API | `vehicle-api` | `127.0.0.1:8000` | Read-only PostgreSQL query |
+| Camera Publisher | `camera-publisher` | `127.0.0.1:8001` | Starts safely even before data import (`--workers 1`) |
+| Camera Query API | `camera-query-api` | `127.0.0.1:8002` | Read-only PostgreSQL query |
+| Camera Webhook API | `camera-webhook-api` | `127.0.0.1:8080` | `memory` (default) or `mongo` |
+| MongoDB 8 | `synthetic-mongodb` | `127.0.0.1:27017` | Optional (`COMPOSE_PROFILES=mongo`) |
 
-| Service | Container Name | Port nội bộ | Port máy chủ | Mô tả |
-|:---|:---|:---:|:---:|:---|
-| **PostgreSQL** | `synthetic-postgres` | 5432 | `5432` | CSDL nguồn chính |
-| **Vehicle API** | `vehicle-api` | 8000 | `8000` | API tra cứu xe |
-| **Camera Publisher** | `camera-publisher` | 8001 | `8001` | API phát sự kiện |
-| **Camera Query API** | `camera-query-api` | 8002 | `8002` | API truy vấn camera |
-| **Camera Webhook API** | `camera-webhook-api` | 8080 | `8080` | Webhook tiếp nhận sự kiện |
-| **MongoDB (Optional)** | `synthetic-mongodb` | 27017 | `27017` | CSDL NoSQL lưu sự kiện |
+### Step 3 — Import CSVs into PostgreSQL
+Run both loader notebooks sequentially (can be launched from repository root or `database/loaders/`):
+1. `database/loaders/load_vehicle_registration.ipynb` → populates `public.vehicle_registrations` (28 columns).
+2. `database/loaders/load_camera_observation.ipynb` → populates `public.camera_observations` (21 columns) and creates query/publisher indexes.
 
----
+Both loaders refuse to overwrite non-empty tables.
 
-## 4. Quản lý Chế độ Lưu trữ: RAM vs MongoDB
-
-Camera Webhook API hỗ trợ 2 chế độ lưu trữ:
-
-### Chế độ 1: In-Memory (RAM Mode) — Mặc định
-
-* **Đặc điểm:** Không cần chạy MongoDB, tiết kiệm tối đa tài nguyên máy chủ.
-* **Giới hạn bộ nhớ & FIFO Eviction:**
-  * Giữ tối đa `MEMORY_MAX_SEEN_IDS` (mặc định: `10000`) ID sự kiện gần nhất trong hàng đợi FIFO để kiểm tra trùng lặp tạm thời.
-  * Khi danh sách vượt quá ngưỡng, ID cũ nhất sẽ bị đẩy ra ngoài (`evicted_ids`).
-  * Chỉ lưu **5 payload đầy đủ gần nhất** trong bộ nhớ để phục vụ xem nhanh qua endpoint `/received`.
-  * **Lưu ý:** Dữ liệu RAM chỉ mang tính tạm thời và sẽ mất khi restart container Webhook.
-
-### Chế độ 2: MongoDB Mode
-
-* **Đặc điểm:** Lưu trữ bền vững toàn bộ sự kiện vào collection `camera_events` của MongoDB.
-* **Chống trùng lặp:** Tự động sử dụng `observation_id` làm trường `_id` trong MongoDB. Khi Publisher gửi lại hoặc retry một batch, MongoDB sẽ bỏ qua các bản ghi đã tồn tại mà không phát sinh lỗi hay tạo bản ghi trùng lặp.
-
-### Cách chuyển đổi an toàn giữa 2 chế độ
-
-Project cung cấp script [`scripts/switch_storage_mode.sh`](scripts/switch_storage_mode.sh) tương thích Windows Git Bash / Linux / macOS:
-
-#### Bật MongoDB Mode:
-```bash
-./scripts/switch_storage_mode.sh mongo
-```
-Script sẽ:
-1. Cập nhật `.env` (`COMPOSE_PROFILES=mongo`, `WEBHOOK_STORAGE_MODE=mongo`).
-2. Khởi động container `synthetic-mongodb` và chờ kiểm tra healthcheck hoàn tất.
-3. Recreate container `camera-webhook-api` ở chế độ kết nối MongoDB.
-4. Kiểm tra endpoint `/health` trả về `storage: mongodb`.
-
-#### Tắt MongoDB và chuyển về RAM Mode:
-```bash
-./scripts/switch_storage_mode.sh memory
-```
-Script sẽ:
-1. Tạm dừng Camera Publisher để tránh mất mát các request đang gửi dở dang.
-2. Cập nhật `.env` (`COMPOSE_PROFILES=`, `WEBHOOK_STORAGE_MODE=memory`).
-3. Dừng container `synthetic-mongodb`. **(Lưu ý: Volume `mongo_data` vẫn được giữ nguyên vẹn, không hề bị xóa dữ liệu)**.
-4. Recreate container `camera-webhook-api` ở chế độ RAM.
-5. Kiểm tra endpoint `/health` trả về `storage: memory`.
-
----
-
-## 5. Cơ chế Replay dữ liệu sang MongoDB
-
-### Tại sao cần Replay?
-
-1. **Dữ liệu RAM là tạm thời:** Các sự kiện đã gửi trong chế độ RAM không tự động chuyển vào MongoDB.
-2. **PostgreSQL đã lưu Checkpoint:** Khi chạy ở chế độ RAM, Publisher đã cập nhật con trỏ `cursor_observation_id` và `sent_count`.
-3. **MongoDB không tự có dữ liệu lịch sử:** Khi bạn chuyển sang MongoDB, nếu Publisher tiếp tục chạy, nó chỉ gửi các sự kiện tiếp theo từ vị trí checkpoint trở đi.
-
-### Cách thực hiện Replay từ PostgreSQL sang MongoDB
-
-Trước khi replay, đảm bảo Webhook đang chạy ở Mongo mode (`./scripts/switch_storage_mode.sh mongo`).
-
-Bạn có thể kích hoạt replay bằng 1 trong 2 cách:
-
-#### Cách 1: Sử dụng script quản trị (Khuyến nghị)
-```bash
-./scripts/replay_to_mongo.sh
-```
-Hoặc bỏ qua bước xác nhận interactive:
-```bash
-./scripts/replay_to_mongo.sh --confirm
-```
-
-#### Cách 2: Gọi trực tiếp API
-Gửi HTTP POST tới Publisher API kèm header `X-Admin-Key`:
+### Step 4 — Verify & Stream Events via APIs (`CODE-VERIFIED`)
 
 ```bash
+# 1. Check Webhook storage mode ("memory" or "mongodb")
+curl http://localhost:8080/health
+
+# 2. Check Camera Publisher readiness (requires X-Admin-Key)
+curl -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/status
+
+# 3. Configure Publisher target and rate (e.g., 5 req/s x 20 records/req = 100 obs/s)
+curl -X POST http://localhost:8001/publisher/config \
+  -H "Content-Type: application/json" \
+  -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" \
+  -d '{"target_url":"http://camera-webhook-api:8080/api/camera/events","requests_per_second":5,"records_per_request":20,"reset_checkpoint":false}'
+
+# 4. Start / Stop streaming
+curl -X POST -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/start
+curl -X POST -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/stop
+
+# 5. Replay all historical events from PostgreSQL into MongoDB (requires Webhook in mongo mode)
 curl -X POST http://localhost:8001/publisher/replay \
   -H "Content-Type: application/json" \
   -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" \
-  -d '{"confirm": true}'
+  -d '{"confirm":true}'
+
+# 6. Query Vehicle Registrations (filters: plate_number, cccd, created_at_from, created_at_to, limit, offset)
+curl -H "X-API-Key: $VEHICLE_API_KEY" "http://localhost:8000/api/v1/vehicles?plate_number=30A12345&limit=20&offset=0"
+
+# 7. Query Camera Observations (filters: camera_id [required], observed_at_from, observed_at_to, limit, offset)
+curl -H "X-API-Key: $CAMERA_QUERY_API_KEY" "http://localhost:8002/api/v1/camera/observations?camera_id=CAM_HN_PVD_01&limit=20&offset=0"
 ```
 
-* **Cơ chế an toàn của Replay:**
-  * Endpoint sẽ tự động kiểm tra Webhook `/health`. Nếu Webhook vẫn đang ở chế độ `memory` hoặc MongoDB chưa sẵn sàng, request sẽ bị từ chối với mã lỗi `409 Conflict`.
-  * Yêu cầu bắt buộc `confirm: true` để tránh vô tình chạy lại toàn bộ dữ liệu.
-  * Khi được xác nhận, Publisher sẽ đưa checkpoint về đầu (`NULL`) và bắt đầu gửi lại toàn bộ dữ liệu từ PostgreSQL.
-  * Tại Webhook, nhờ MongoDB sử dụng `_id = observation_id`, các bản ghi đã có sẵn sẽ được nhận diện là duplicate và bỏ qua an toàn, không sinh duplicate records.
+### Switching Webhook Storage Mode (RAM ↔ MongoDB)
+- **RAM → MongoDB:** Set `COMPOSE_PROFILES=mongo` and `WEBHOOK_STORAGE_MODE=mongo` in `.env`, then run `docker compose up -d --build`. Previous RAM events are ephemeral; call `POST /publisher/replay` with `{"confirm": true}` to backfill PostgreSQL history into MongoDB (deduplicated via `_id = observation_id`).
+- **MongoDB → RAM:** Stop the Publisher first, set `COMPOSE_PROFILES=` and `WEBHOOK_STORAGE_MODE=memory` in `.env`, then run:
+  ```bash
+  docker compose --profile mongo stop mongodb
+  docker compose up -d --force-recreate camera-webhook-api
+  ```
+  Stopping the container preserves the `mongo_data` Docker volume intact.
 
 ---
 
-## 6. Hướng dẫn sử dụng API
+## 7. Generated Outputs (`ARTIFACT-OBSERVED` — 50,000-scale snapshot)
 
-### 6.1. Camera Webhook API (Port 8080)
+- **Operational Sources (`output/sources/`):** `src_social_insurance.csv` (26 cols), `src_telecom_customers.csv` (32 cols), `src_vehicle_registrations.csv` (28 cols), `src_camera_observation.csv` (21 cols).
+- **Ground Truth (`output/ground_truth/`):** `gt_person_master.csv` (40 cols), `gt_source_membership.csv` (4 cols), `gt_vehicles.csv` (8 cols), `gt_vehicle_registrations.csv` (6 cols), `gt_plate_assignments.csv` (9 cols), `gt_cameras.csv` (24 cols), `gt_camera_observations.csv` (26 cols), `gt_identity_matches.csv` (14 cols).
 
-* **Kiểm tra trạng thái dịch vụ & chế độ lưu trữ:**
-  ```bash
-  curl http://localhost:8080/health
-  ```
-  *Phản hồi mẫu (RAM mode):* `{"status": "ok", "storage": "memory"}`  
-  *Phản hồi mẫu (Mongo mode):* `{"status": "ok", "storage": "mongodb"}`
-
-* **Xem thống kê dữ liệu đã nhận:**
-  ```bash
-  curl http://localhost:8080/received
-  ```
-
-* **Gửi sự kiện camera thủ công (Event Ingestion):**
-  ```bash
-  curl -X POST http://localhost:8080/api/camera/events \
-    -H "Content-Type: application/json" \
-    -H "Idempotency-Key: OBS0000001" \
-    -H "Authorization: Bearer $CAMERA_WEBHOOK_BEARER_TOKEN" \
-    -d '{
-      "observation_id": "OBS0000001",
-      "camera_id": "CAM_HN_PVD_01",
-      "location_code": "LOC_CAM_0001",
-      "camera_name": "Camera AI - Đường Phạm Văn Đồng",
-      "road_name": "Đường Phạm Văn Đồng",
-      "province_name": "Thành phố Hà Nội",
-      "latitude": 21.045,
-      "longitude": 105.783,
-      "observed_at": "20-10-2026 06:00:02",
-      "detected_plate_number": "30A12345",
-      "detected_plate_color": "Trắng",
-      "detected_vehicle_type": "Ô tô",
-      "confidence_score": 0.985,
-      "speed_kph": 45.2,
-      "lane_number": 1,
-      "image_snapshot_path": "synthetic://camera-ai/2026/10/20/CAM_HN_PVD_01/OBS0000001/frame.jpg",
-      "observation_direction": "Bắc → Nam",
-      "camera_location_address": "Phạm Văn Đồng, Cầu Giấy, Hà Nội",
-      "camera_managing_agency": "Công an Thành phố Hà Nội",
-      "source_updated_at": "20-10-2026 06:00:50",
-      "plate_crop_image_path": "synthetic://camera-ai/2026/10/20/CAM_HN_PVD_01/OBS0000001/plate_crop.jpg"
-    }'
-  ```
+Full schemas and column definitions: [`docs/DATA_CONTRACTS.md`](docs/DATA_CONTRACTS.md) and [`docs/DATA_DICTIONARY.md`](docs/DATA_DICTIONARY.md).
 
 ---
 
-### 6.2. Camera Publisher API (Port 8001)
+## 8. Testing & Validation
 
-Tất cả các endpoint quản trị Publisher yêu cầu header `X-Admin-Key`.
-
-* **Xem trạng thái phát và độ sẵn sàng dữ liệu nguồn:**
-  ```bash
-  curl -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/status
-  ```
-  Trường `data_source` sẽ cho biết bảng `camera_observations` đã được import vào PostgreSQL hay chưa, số lượng bản ghi và tính hợp lệ của schema.
-
-* **Cấu hình địa chỉ đích và tốc độ gửi:**
-  ```bash
-  curl -X POST http://localhost:8001/publisher/config \
-    -H "Content-Type: application/json" \
-    -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" \
-    -d '{
-      "target_url": "http://camera-webhook-api:8080/api/camera/events",
-      "requests_per_second": 5,
-      "records_per_request": 20
-    }'
-  ```
-  *(Cấu hình trên tương đương tốc độ phát: 5 requests/s × 20 records/request = 100 observations/giây).*
-
-* **Bắt đầu phát sự kiện:**
-  ```bash
-  curl -X POST -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/start
-  ```
-  *Lưu ý:* Nếu bảng camera chưa được nạp vào PostgreSQL, endpoint sẽ trả về lỗi `503 Service Unavailable` kèm hướng dẫn nạp dữ liệu rõ ràng thay vì làm crash service.
-
-* **Tạm dừng phát:**
-  ```bash
-  curl -X POST -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/stop
-  ```
-
-* **Đặt lại Checkpoint về ban đầu:**
-  ```bash
-  curl -X POST -H "X-Admin-Key: $PUBLISHER_ADMIN_KEY" http://localhost:8001/publisher/reset
-  ```
+- **Inline Notebook Assertions:** Cells 05, 08, 10, 12, 14, 16, and 18 of `generate.ipynb` enforce schema, key uniqueness, formatting, Venn counts, employer-occupation rules, and vectorized camera trip sequencing checks on every run.
+- **Automated Unit Tests:** A 17-test `pytest` suite was added in commit `fad9168` (`tests/test_camera_publisher.py`, `tests/test_camera_webhook_api.py`, `tests/test_loader_path.py`) but is currently deleted in the local working tree. See [`docs/TESTING.md`](docs/TESTING.md) for full details and API/Docker verification commands.
 
 ---
 
-### 6.3. Vehicle Lookup API (Port 8000)
+## 9. Key Known Limitations
 
-* **Tra cứu hồ sơ phương tiện:**
-  ```bash
-  curl -H "X-API-Key: $VEHICLE_API_KEY" \
-    "http://localhost:8000/api/v1/vehicles?plate_number=30A12345"
-  ```
-  Hỗ trợ các tham số lọc: `plate_number`, `owner_document_number`, `created_from`, `created_to`, `page`, `page_size`.
+1. **Clean exact-match data only:** No noise, typos, OCR errors, or hard negatives are generated yet.
+2. **Several `LOGIC_CONFIG` keys are bypassed by hardcoded values** in `generate.ipynb` (e.g., `bhxh_multi_period_rate=0.15` vs hardcoded `0.20`, `birth_year_min/max`, `cccd_issue_start/end`, `bhxh_salary_*`, `telecom_plan_*`).
+3. **Partial nondeterminism:** `gt_person_master.created_at` uses wall-clock `datetime.now()`.
+4. **In-memory GT tables not exported:** `gt_telecom_customers`, `gt_subscriptions`, `gt_sim_cards`, and `gt_insurance_records` are built during generation but omitted from CSV export.
+5. **Unauthenticated `GET /received`:** Camera Webhook's inspection endpoint does not enforce Bearer authentication.
 
----
-
-### 6.4. Camera Query API (Port 8002)
-
-* **Truy vấn lịch sử quan sát theo camera:**
-  ```bash
-  curl -H "X-API-Key: $CAMERA_QUERY_API_KEY" \
-    "http://localhost:8002/api/v1/camera/observations?camera_id=CAM_HN_PVD_01&page=1&page_size=50"
-  ```
+Full issue register: [`docs/KNOWN_ISSUES.md`](docs/KNOWN_ISSUES.md).
 
 ---
 
-## 7. Giám sát & Vận hành
+## 10. Documentation Navigation
 
-### Xem log Docker
-
-```bash
-# Xem log Camera Webhook API
-docker compose logs -f camera-webhook-api
-
-# Xem log Camera Publisher API
-docker compose logs -f camera-publisher
-
-# Xem log MongoDB
-docker compose logs -f mongodb
-```
-
-### Kiểm tra dữ liệu trong MongoDB (khi bật Mongo mode)
-
-Bạn có thể kết nối vào MongoDB bằng công cụ dòng lệnh `mongosh` qua Docker:
-
-```bash
-docker exec -it synthetic-mongodb mongosh \
-  -u camera_admin -p $MONGO_INITDB_ROOT_PASSWORD \
-  --authenticationDatabase admin \
-  synthetic_camera
-```
-
-Một số câu lệnh hữu ích trong `mongosh`:
-
-```javascript
-// Đếm tổng số sự kiện camera đã nhận
-db.camera_events.countDocuments();
-
-// Xem 3 sự kiện mới nhất
-db.camera_events.find().sort({ received_at: -1 }).limit(3).pretty();
-
-// Xem chỉ mục (Index) đã tạo
-db.camera_events.getIndexes();
-
-// Xem thống kê từ collection webhook_stats
-db.webhook_stats.find().pretty();
-```
+| Document | Purpose |
+|---|---|
+| [`AGENTS.md`](AGENTS.md) | Actionable engineering rules & routing for AI agents |
+| [`ARCHITECTURE.md`](ARCHITECTURE.md) | System architecture, Mermaid diagrams, AS-IS vs Future |
+| [`docs/INDEX.md`](docs/INDEX.md) | Master index and role-based reading paths |
+| [`docs/AI_HANDOFF.md`](docs/AI_HANDOFF.md) | Compact AI session bootstrap context |
+| [`docs/CONFIGURATION.md`](docs/CONFIGURATION.md) | Full config parameter audit (declared vs effective) |
+| [`docs/DATA_MODEL.md`](docs/DATA_MODEL.md) | Domain entities, keys, cardinalities, ERD |
+| [`docs/DATA_CONTRACTS.md`](docs/DATA_CONTRACTS.md) | CSV, DB, and HTTP API interface specifications |
+| [`docs/GROUND_TRUTH.md`](docs/GROUND_TRUTH.md) | Identity linkage, Venn allocation, leakage rules |
+| [`docs/KNOWN_ISSUES.md`](docs/KNOWN_ISSUES.md) | Verified bugs, discrepancies, and technical debt |
+| [`docs/ROADMAP.md`](docs/ROADMAP.md) | Incremental P0–P3 engineering roadmap |
+| [`docs/API_STANDARD.md`](docs/API_STANDARD.md) | Standardized BHXH & Camera v2 query API contract |
+| [`docs/SCHEMA_INITIALIZATION.md`](docs/SCHEMA_INITIALIZATION.md) | One-shot PostgreSQL schema, index & read-only role bootstrap |
+| [`docs/NODE_GATEWAY.md`](docs/NODE_GATEWAY.md) | Central authenticated NODE Gateway API & routing spec |
+| [`docs/NETWORK_SECURITY.md`](docs/NETWORK_SECURITY.md) | 5-network Docker isolation, port restrictions & secure delivery mode |
+| [`docs/S3_OBJECT_STORAGE.md`](docs/S3_OBJECT_STORAGE.md) | Private MinIO object storage, bucket initializer & manual CSV uploader |
+| [`docs/BATCH_DELIVERY_API.md`](docs/BATCH_DELIVERY_API.md) | Telecom & Vehicle batch listing, metadata, streaming download & SHA-256 |
+| [`docs/OUT_CONSUMER.md`](docs/OUT_CONSUMER.md) | Independent OUT Consumer CLI (Gateway-only retrieval for all 4 sources) |
+| [`docs/OUT_DATABASE.md`](docs/OUT_DATABASE.md) | Optional independent OUT PostgreSQL 17 persistence & snapshot schemas |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | Contribution rules and Definition of Done |
+| [`CHANGELOG.md`](CHANGELOG.md) | Git-verified repository history |

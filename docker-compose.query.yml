@@ -1,0 +1,107 @@
+# ============================================================
+# Docker Compose Override — Standardized Query Services & Automatic Schema Init
+# ============================================================
+# Intended startup command (do NOT run against populated main DB without approval):
+#
+#   docker compose -f docker-compose.yml -f docker-compose.query.yml up -d
+#
+# Preserves all legacy services (postgres, optional mongodb, vehicle-api,
+# camera-publisher, camera-webhook-api, and legacy Camera v1 on camera-query-api).
+# Adds one-shot schema-initializer, internal bhxh-query-api, and enables Camera v2.
+# ============================================================
+
+services:
+  schema-initializer:
+    build:
+      context: .
+      dockerfile: services/schema_initializer/Dockerfile
+    container_name: schema-initializer
+    restart: "no"
+    environment:
+      SCHEMA_INIT_DB_HOST: ${SCHEMA_INIT_DB_HOST:-postgres}
+      SCHEMA_INIT_DB_PORT: ${SCHEMA_INIT_DB_PORT:-5432}
+      SCHEMA_INIT_DB_NAME: ${SCHEMA_INIT_DB_NAME:-${POSTGRES_DB:?Set POSTGRES_DB in .env}}
+      SCHEMA_INIT_DB_USER: ${SCHEMA_INIT_DB_USER:-${POSTGRES_USER:?Set POSTGRES_USER in .env}}
+      SCHEMA_INIT_DB_PASSWORD: ${SCHEMA_INIT_DB_PASSWORD:-${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}}
+      BHXH_DB_READER_USER: ${BHXH_DB_READER_USER:-bhxh_query_ro}
+      BHXH_DB_READER_PASSWORD: ${BHXH_DB_READER_PASSWORD:?Set BHXH_DB_READER_PASSWORD in .env}
+      CAMERA_DB_READER_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
+      CAMERA_DB_READER_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
+      SCHEMA_INIT_MAX_RETRIES: ${SCHEMA_INIT_MAX_RETRIES:-20}
+      SCHEMA_INIT_RETRY_DELAY_SECONDS: ${SCHEMA_INIT_RETRY_DELAY_SECONDS:-2.0}
+      SCHEMA_INIT_CONNECT_TIMEOUT: ${SCHEMA_INIT_CONNECT_TIMEOUT:-5}
+      SCHEMA_INIT_LOCK_TIMEOUT_MS: ${SCHEMA_INIT_LOCK_TIMEOUT_MS:-30000}
+      SCHEMA_INIT_STATEMENT_TIMEOUT_MS: ${SCHEMA_INIT_STATEMENT_TIMEOUT_MS:-300000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  bhxh-query-api:
+    build:
+      context: ./services/bhxh_query_api
+    container_name: bhxh-query-api
+    restart: unless-stopped
+    # Internal-only port (no host port published; Node Gateway will route in STEP-08)
+    expose:
+      - "8005"
+    environment:
+      POSTGRES_HOST: postgres
+      POSTGRES_PORT: 5432
+      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      POSTGRES_USER: ${BHXH_DB_READER_USER:-bhxh_query_ro}
+      POSTGRES_PASSWORD: ${BHXH_DB_READER_PASSWORD:?Set BHXH_DB_READER_PASSWORD in .env}
+      BHXH_API_BEARER_TOKEN: ${BHXH_API_BEARER_TOKEN:?Set BHXH_API_BEARER_TOKEN in .env}
+      DB_POOL_MIN_SIZE: ${DB_POOL_MIN_SIZE:-2}
+      DB_POOL_MAX_SIZE: ${DB_POOL_MAX_SIZE:-10}
+      DB_POOL_TIMEOUT: ${DB_POOL_TIMEOUT:-5}
+      DB_CONNECT_TIMEOUT: ${DB_CONNECT_TIMEOUT:-5}
+      DB_STATEMENT_TIMEOUT_MS: ${DB_STATEMENT_TIMEOUT_MS:-5000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      schema-initializer:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8005/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  camera-query-api:
+    # Extends existing camera-query-api from docker-compose.yml (preserves v1 env & port)
+    environment:
+      CAMERA_QUERY_V2_ENABLED: "true"
+      CAMERA_QUERY_V2_DB_HOST: postgres
+      CAMERA_QUERY_V2_DB_PORT: 5432
+      CAMERA_QUERY_V2_DB_NAME: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
+      CAMERA_QUERY_V2_DB_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
+      CAMERA_QUERY_V2_DB_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
+      CAMERA_QUERY_V2_BEARER_TOKEN: ${CAMERA_QUERY_V2_BEARER_TOKEN:?Set CAMERA_QUERY_V2_BEARER_TOKEN in .env}
+      CAMERA_QUERY_V2_POOL_MIN_SIZE: ${CAMERA_QUERY_V2_POOL_MIN_SIZE:-2}
+      CAMERA_QUERY_V2_POOL_MAX_SIZE: ${CAMERA_QUERY_V2_POOL_MAX_SIZE:-10}
+      CAMERA_QUERY_V2_POOL_TIMEOUT: ${CAMERA_QUERY_V2_POOL_TIMEOUT:-5}
+      CAMERA_QUERY_V2_CONNECT_TIMEOUT: ${CAMERA_QUERY_V2_CONNECT_TIMEOUT:-5}
+      CAMERA_QUERY_V2_STATEMENT_TIMEOUT_MS: ${CAMERA_QUERY_V2_STATEMENT_TIMEOUT_MS:-5000}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    depends_on:
+      postgres:
+        condition: service_healthy
+      schema-initializer:
+        condition: service_completed_successfully
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/api/v2/camera/health', timeout=3)"
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s

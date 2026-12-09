@@ -1,0 +1,25 @@
+# ============================================================
+# Optional Same-Host Edge Network Override for OUT Consumer (OUT-001)
+# ============================================================
+# Attaches ONLY `out-consumer` to the existing Source System `gateway_edge`
+# network so OUT reaches NODE Gateway via service DNS (`http://node-gateway:8000`)
+# without ever joining query_internal, database_internal, batch_internal, or
+# storage_internal.
+#
+# Usage:
+#   docker compose --env-file .env.delivery.local -p synthetic-out \
+#     -f docker-compose.out.yml -f docker-compose.out.edge.yml \
+#     --profile cli run --rm out-consumer health
+# ============================================================
+
+services:
+  out-consumer:
+    environment:
+      OUT_GATEWAY_URL: http://node-gateway:8000
+    networks:
+      - gateway_edge
+
+networks:
+  gateway_edge:
+    external: true
+    name: ${OUT_GATEWAY_EDGE_NETWORK:-synthetic-delivery_gateway_edge}

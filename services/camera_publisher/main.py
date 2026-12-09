@@ -357,40 +357,107 @@ class ReplayConfig(BaseModel):
     records_per_request: int | None = Field(default=None, ge=1, le=MAX_RECORDS_PER_REQUEST)
 
 
-async def post_batch(client, semaphore, target, batch, delay, batch_mode):
+async def post_batch(
+    client, semaphore, target, batch, delay, batch_mode
+):
     await asyncio.sleep(delay)
-    payload, key = build_payload(batch, batch_mode=batch_mode)
+
+    payload, key = build_payload(
+        batch, batch_mode=batch_mode
+    )
+
     headers = {"Idempotency-Key": key}
+
     if TARGET_BEARER_TOKEN:
-        headers["Authorization"] = "Bearer " + TARGET_BEARER_TOKEN
+        headers["Authorization"] = (
+            "Bearer " + TARGET_BEARER_TOKEN
+        )
 
     async with semaphore:
         for attempt in range(1, MAX_RETRIES + 1):
             try:
-                response = await client.post(target, json=payload, headers=headers)
-                if 200 <= response.status_code < 300 and response.status_code != 207:
-                    # If the receiver reports an accepted count, don't silently
-                    # acknowledge a partially accepted batch.
-                    if batch_mode:
-                        try:
-                            receipt = response.json()
-                        except ValueError:
-                            receipt = None
-                        if (isinstance(receipt, dict)
-                                and "accepted_count" in receipt
-                                and receipt["accepted_count"] != len(batch)):
-                            return f"Partial batch acknowledgement: {receipt['accepted_count']}/{len(batch)}"
+                response = await client.post(
+                    target,
+                    json=payload,
+                    headers=headers,
+                )
+
+                # Only accept a confirmed success response.
+                if response.status_code == 200:
+                    try:
+                        receipt = response.json()
+                    except ValueError:
+                        return "Invalid ACK: response is not JSON"
+
+                    # ACK must explicitly confirm success.
+                    if (
+                        not isinstance(receipt, dict)
+                        or receipt.get("ok") is not True
+                    ):
+                        return "Invalid ACK: ok must be true"
+
+                    # All counters are mandatory.
+                    counts = [
+                        receipt.get(k)
+                        for k in (
+                            "accepted_count",
+                            "inserted_count",
+                            "duplicates",
+                        )
+                    ]
+
+                    # Reject missing, negative, boolean,
+                    # string and floating-point counters.
+                    if any(
+                        type(n) is not int or n < 0
+                        for n in counts
+                    ):
+                        return (
+                            "Invalid ACK: counts must be "
+                            "non-negative integers"
+                        )
+
+                    accepted, inserted, duplicates = counts
+
+                    # Ensure all sent events are acknowledged.
+                    if (
+                        accepted != len(batch)
+                        or inserted + duplicates != accepted
+                    ):
+                        return (
+                            "Invalid ACK: "
+                            "inconsistent event counts"
+                        )
+
                     return None
 
-                error = f"HTTP {response.status_code} for batch starting {batch[0]['observation_id']}"
-                retryable = response.status_code == 429 or response.status_code >= 500
+                error = (
+                    f"HTTP {response.status_code} "
+                    f"for batch starting "
+                    f"{batch[0]['observation_id']}"
+                )
+
+                retryable = (
+                    response.status_code == 429
+                    or response.status_code >= 500
+                )
+
             except httpx.RequestError as exc:
-                error = f"{type(exc).__name__} for batch starting {batch[0]['observation_id']}"
+                error = (
+                    f"{type(exc).__name__} "
+                    f"for batch starting "
+                    f"{batch[0]['observation_id']}"
+                )
+
                 retryable = True
 
             if not retryable or attempt == MAX_RETRIES:
                 return error
-            await asyncio.sleep(min(2 ** (attempt - 1), 4))
+
+            await asyncio.sleep(
+                min(2 ** (attempt - 1), 4)
+            )
+
     return "Unexpected send failure"
 
 
@@ -401,9 +468,13 @@ async def worker_loop():
             state = None
             try:
                 state = await asyncio.to_thread(get_state)
+
                 if state["status"] != "running":
                     await asyncio.sleep(0.5)
                     continue
+
+                # Validate persisted target before sending data.
+                verify_target(state["target_url"])
 
                 rows = await asyncio.to_thread(get_rows, state)
                 if not rows:
