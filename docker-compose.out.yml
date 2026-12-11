@@ -1,6 +1,7 @@
 services:
   out-runner:
-    image: synthetic-out-runner:v2
+    image: ${OUT_IMAGE:-kientn2003/synthetic-cross-source-generator:out-v2-b450cb5}
+    pull_policy: ${OUT_PULL_POLICY:-missing}
     build:
       context: ./services/out_runner
       dockerfile: Dockerfile
