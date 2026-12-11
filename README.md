@@ -61,48 +61,40 @@ Each `synthetic-query-api:v2` instance serves a single PostgreSQL table defined 
 
 ### Published Docker Hub Images (V2 Release)
 
-Repository: `kientn2003/synthetic-cross-source-generator` (platform: `linux/amd64`)
+Platform: `linux/amd64` (pull-ready; no local source build required).
 
-| Component | Versioned Tag (Immutable) | Floating Tag | Registry Digest |
-|---|---|---|---|
-| **IN — Generic Query / Batch API** | `kientn2003/synthetic-cross-source-generator:in-v2-b450cb5` | `kientn2003/synthetic-cross-source-generator:in-v2` | `sha256:ed4e8e3be9e4f017a98c8544d8a789170005dbf4aa666018f1d0b48774a29a5b` |
-| **OUT — Generic OUT Runner (+ k6 v2.4.0)** | `kientn2003/synthetic-cross-source-generator:out-v2-b450cb5` | `kientn2003/synthetic-cross-source-generator:out-v2` | `sha256:5757249d665ed1181825d3509147119762c8d30723ce495a783e4fc8c7422a93` |
+| Component | Published Image | Registry Digest |
+|---|---|---|
+| **IN — Generic Query / Batch API** | `kientn2003/api-host:v2` | `sha256:ed4e8e3be9e4f017a98c8544d8a789170005dbf4aa666018f1d0b48774a29a5b` |
+| **OUT — Generic OUT Runner (+ k6 v2.4.0)** | `kientn2003/api-client:v2` | `sha256:5757249d665ed1181825d3509147119762c8d30723ce495a783e4fc8c7422a93` |
 
 Third-party infrastructure images: `postgres:17`, `rustfs/rustfs:1.0.7`, optional `mongo:8`.
 
 ```powershell
-# Pull prebuilt custom images directly from Docker Hub
-docker pull kientn2003/synthetic-cross-source-generator:in-v2-b450cb5
-docker pull kientn2003/synthetic-cross-source-generator:out-v2-b450cb5
+# Pull published custom images directly from Docker Hub
+docker pull kientn2003/api-host:v2
+docker pull kientn2003/api-client:v2
 ```
 
-### Start IN System (Registry Pull by Default, or Local `--build`)
+### Start IN System
 
 ```powershell
-# Deploy using published Docker Hub image (no local build required):
-docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml up -d
+# Deploy directly from published registry images:
+docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml up -d --no-build
 
-# Or rebuild locally from source:
-docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml up -d --build
-```
-
-Include optional HTTP Batch APIs (reusing the exact same IN image in `SERVICE_MODE=batch`):
-
-```powershell
-docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml --profile batch up -d
+# Include optional HTTP Batch APIs (reusing kientn2003/api-host:v2 in SERVICE_MODE=batch):
+docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml --profile batch up -d --no-build
 ```
 
 ### Start OUT System
 
 ```powershell
-# Default (no MongoDB, pulls published Docker Hub image):
-docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml up -d
+# Default (no MongoDB):
+docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml up -d --no-build
 
 # With optional MongoDB sink:
-docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml --profile mongo up -d
+docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml --profile mongo up -d --no-build
 ```
-
-*(Override `IN_IMAGE` / `OUT_IMAGE` in `.env.in` / `.env.out` to pin a different tag or local build tag.)*
 
 ---
 

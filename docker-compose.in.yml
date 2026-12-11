@@ -42,11 +42,7 @@ services:
       - in_storage_internal
 
   bhxh-api:
-    image: ${IN_IMAGE:-kientn2003/synthetic-cross-source-generator:in-v2-b450cb5}
-    pull_policy: ${IN_PULL_POLICY:-missing}
-    build:
-      context: ./services/query_api
-      dockerfile: Dockerfile
+    image: kientn2003/api-host:v2
     restart: unless-stopped
     depends_on:
       postgres:
@@ -78,8 +74,7 @@ services:
       retries: 6
 
   camera-api:
-    image: ${IN_IMAGE:-kientn2003/synthetic-cross-source-generator:in-v2-b450cb5}
-    pull_policy: ${IN_PULL_POLICY:-missing}
+    image: kientn2003/api-host:v2
     restart: unless-stopped
     depends_on:
       postgres:
@@ -115,8 +110,7 @@ services:
   # Optional HTTP Batch API instances reusing the EXACT SAME IN custom image (--profile batch)
   telecom-batch-api:
     profiles: ["batch"]
-    image: ${IN_IMAGE:-kientn2003/synthetic-cross-source-generator:in-v2-b450cb5}
-    pull_policy: ${IN_PULL_POLICY:-missing}
+    image: kientn2003/api-host:v2
     restart: unless-stopped
     depends_on:
       - rustfs
@@ -138,8 +132,7 @@ services:
 
   vehicle-batch-api:
     profiles: ["batch"]
-    image: ${IN_IMAGE:-kientn2003/synthetic-cross-source-generator:in-v2-b450cb5}
-    pull_policy: ${IN_PULL_POLICY:-missing}
+    image: kientn2003/api-host:v2
     restart: unless-stopped
     depends_on:
       - rustfs
