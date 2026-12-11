@@ -1,4 +1,4 @@
-"""FastAPI router for Camera Query API v2 (mounted only when CAMERA_QUERY_V2_ENABLED=true)."""
+"""FastAPI router for Camera Query API readiness and observation query endpoints."""
 
 from __future__ import annotations
 

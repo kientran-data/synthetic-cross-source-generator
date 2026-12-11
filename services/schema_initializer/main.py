@@ -37,14 +37,10 @@ MIN_READER_PASSWORD_LENGTH = 12
 # Deterministic 64-bit advisory lock key exclusive to schema-initializer.
 ADVISORY_LOCK_KEY = 7_070_701_001
 
-# Explicit allowlist of trusted SQL artifacts (relative to sql_dir).
-TABLE_DDL_ARTIFACTS: tuple[str, ...] = (
+# Explicit allowlist of trusted canonical SQL initialization artifacts (relative to sql_dir).
+INIT_SQL_ARTIFACTS: tuple[str, ...] = (
     "init/001_social_insurance.sql",
     "init/002_camera_observations.sql",
-)
-
-INDEX_MIGRATION_ARTIFACTS: tuple[str, ...] = (
-    "migrations/002_camera_query_indexes.sql",
 )
 
 FORBIDDEN_GROUND_TRUTH_COLUMNS = frozenset(
@@ -824,23 +820,19 @@ def run_initialization(settings: InitializerSettings) -> None:
             cur.execute("SELECT pg_advisory_lock(%s)", (ADVISORY_LOCK_KEY,))
             lock_acquired = True
 
-        # 1. Apply approved table DDL artifacts (non-destructive IF NOT EXISTS)
-        for artifact in TABLE_DDL_ARTIFACTS:
+        # 1. Apply approved canonical initialization SQL artifacts (non-destructive IF NOT EXISTS)
+        for artifact in INIT_SQL_ARTIFACTS:
             execute_sql_artifact(conn, settings.sql_dir, artifact)
 
-        # 2. Validate existing/created table schemas before creating additional indexes
+        # 2. Validate existing/created table schemas (columns, types, nullability, PK, zero GT)
         for spec in ALL_TABLE_SPECS:
             validate_table_schema(conn, spec)
 
-        # 3. Apply approved index migration artifacts (non-destructive IF NOT EXISTS)
-        for artifact in INDEX_MIGRATION_ARTIFACTS:
-            execute_sql_artifact(conn, settings.sql_dir, artifact)
-
-        # 4. Validate all required primary keys and secondary index definitions
+        # 3. Validate all required primary keys and secondary index definitions
         for spec in ALL_TABLE_SPECS:
             validate_table_indexes(conn, spec)
 
-        # 5. Create (if missing), grant, and audit least-privilege API reader roles
+        # 4. Create (if missing), grant, and audit least-privilege API reader roles
         ensure_and_audit_reader_role(
             conn,
             role_name=settings.bhxh_reader_user,

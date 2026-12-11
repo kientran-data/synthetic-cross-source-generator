@@ -13,7 +13,6 @@ RUN pip install --no-cache-dir -r requirements.txt \
 COPY services/schema_initializer/main.py ./main.py
 COPY database/init/001_social_insurance.sql ./sql/init/001_social_insurance.sql
 COPY database/init/002_camera_observations.sql ./sql/init/002_camera_observations.sql
-COPY database/migrations/002_camera_query_indexes.sql ./sql/migrations/002_camera_query_indexes.sql
 
 USER appuser
 

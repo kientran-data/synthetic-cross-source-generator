@@ -4,9 +4,10 @@
 -- Source: output/sources/src_camera_observation.csv
 -- Verified against: database/loaders/load_camera_observation.ipynb
 -- PostgreSQL: 17
--- Note: Secondary v2 query indexes live in
---       database/migrations/002_camera_query_indexes.sql
---       and are intentionally not duplicated here.
+-- Note: Canonical source schema and all approved secondary indexes
+--       (including legacy v1, Camera Publisher checkpoint, and v2 query
+--       indexes previously stored in database/migrations/002_camera_query_indexes.sql)
+--       are consolidated here in one idempotent transaction.
 -- ============================================================
 
 BEGIN;
@@ -65,7 +66,33 @@ ON public.camera_observations (
 );
 
 -- ============================================================
--- 4. TABLE AND COLUMN DOCUMENTATION
+-- 4. INDEX FOR ROAD NAME + TIME-RANGE QUERIES (CAMERA API V2)
+-- ============================================================
+-- Supports road_name-only, road_name + observed_at time-range filtering,
+-- deterministic pagination (ORDER BY observed_at DESC, observation_id ASC),
+-- and Index Only Scan for COUNT(*) with road_name predicates.
+
+CREATE INDEX IF NOT EXISTS idx_camera_observations_road_observed
+ON public.camera_observations (
+    road_name,
+    observed_at DESC,
+    observation_id ASC
+);
+
+-- ============================================================
+-- 5. INDEX FOR GLOBAL TIME-RANGE QUERIES (CAMERA API V2)
+-- ============================================================
+-- Supports observed_at time-range-only queries, deterministic pagination
+-- without Sort nodes, and Index Only Scan for COUNT(*) over observed_at ranges.
+
+CREATE INDEX IF NOT EXISTS idx_camera_observations_observed
+ON public.camera_observations (
+    observed_at DESC,
+    observation_id ASC
+);
+
+-- ============================================================
+-- 6. TABLE AND COLUMN DOCUMENTATION
 -- ============================================================
 
 COMMENT ON TABLE public.camera_observations IS

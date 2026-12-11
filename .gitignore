@@ -221,14 +221,32 @@ __marimo__/
 
 scratch/
 
-# Environments
+# Environments & Secrets (never ignore .env.example)
+.env
 .env.*
 !.env.example
+*.pem
+*.key
 
-# Large Data & Output Artifacts
+# Local Debug Compose Overrides
+docker-compose.*.debug.yml
+
+# Large Data, Output, Test Reports, Archives & Backups
 output/
 out_data/
+tests/reports/
+logs/
+tmp/
 *.osm.pbf
+*.tar
+*.zip
+*.dump
+*.bak
+*.tmp
+
+# IDE Configuration
+.idea/
+.vscode/
 
 data/reference/addresses/processed/street_location_catalog.json
 data/reference/addresses/processed/street_location_catalog_enriched.json

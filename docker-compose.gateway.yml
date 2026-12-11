@@ -1,8 +1,7 @@
 # ============================================================
-# Standalone Secure Delivery Compose Configuration (STEP-08 + STEP-09 + STEP-10 + STEP-11)
+# Official Source System Delivery Compose Configuration
 # ============================================================
-# Intended startup command (do NOT run concurrently with docker-compose.yml
-# and do NOT run against a populated main DB without operator approval):
+# Intended startup command:
 #
 #   docker compose -f docker-compose.gateway.yml up -d
 #
@@ -136,13 +135,6 @@ services:
     expose:
       - "8002"
     environment:
-      POSTGRES_HOST: postgres
-      POSTGRES_PORT: 5432
-      POSTGRES_DB: ${POSTGRES_DB:?Set POSTGRES_DB in .env}
-      POSTGRES_USER: ${CAMERA_DB_READER_USER:-camera_query_ro}
-      POSTGRES_PASSWORD: ${CAMERA_DB_READER_PASSWORD:?Set CAMERA_DB_READER_PASSWORD in .env}
-      CAMERA_QUERY_API_KEY: ${CAMERA_QUERY_API_KEY:?Set CAMERA_QUERY_API_KEY in .env}
-      CAMERA_QUERY_V2_ENABLED: "true"
       CAMERA_QUERY_V2_DB_HOST: postgres
       CAMERA_QUERY_V2_DB_PORT: 5432
       CAMERA_QUERY_V2_DB_NAME: ${POSTGRES_DB:?Set POSTGRES_DB in .env}

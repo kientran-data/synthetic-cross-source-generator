@@ -1,4 +1,4 @@
-"""Environment configuration and feature flag for Camera Query API v2."""
+"""Environment configuration for Camera Query API."""
 
 from __future__ import annotations
 
@@ -12,22 +12,6 @@ from typing import Any
 VALID_LOG_LEVELS = frozenset({"CRITICAL", "ERROR", "WARNING", "INFO", "DEBUG"})
 MIN_BEARER_TOKEN_LENGTH = 32
 BEARER_TOKEN_RE = re.compile(r"^[A-Za-z0-9\-._~+/]+=*$")
-TRUTHY_FLAGS = frozenset({"true", "1", "yes"})
-FALSY_FLAGS = frozenset({"", "false", "0", "no"})
-
-
-def is_v2_enabled(environ: Mapping[str, str] | None = None) -> bool:
-    """Parse CAMERA_QUERY_V2_ENABLED (defaults to False to preserve legacy behavior)."""
-    env = os.environ if environ is None else environ
-    raw = env.get("CAMERA_QUERY_V2_ENABLED")
-    if raw is None:
-        return False
-    normalized = raw.strip().lower()
-    if normalized in TRUTHY_FLAGS:
-        return True
-    if normalized in FALSY_FLAGS:
-        return False
-    raise ValueError("Invalid CAMERA_QUERY_V2_ENABLED: expected true or false")
 
 
 def is_valid_bearer_token_syntax(value: str) -> bool:
@@ -109,7 +93,7 @@ def _read_log_level(environ: Mapping[str, str], name: str = "LOG_LEVEL", default
 
 @dataclass(frozen=True)
 class CameraV2Settings:
-    """Immutable runtime settings for Camera Query API v2 (required only when v2 is enabled)."""
+    """Immutable runtime settings for Camera Query API."""
 
     db_host: str
     db_port: int
@@ -206,7 +190,7 @@ class CameraV2Settings:
 
     @classmethod
     def from_env(cls, environ: Mapping[str, str] | None = None) -> CameraV2Settings:
-        """Load and validate explicit v2 environment settings without inheriting legacy credentials."""
+        """Load and validate explicit Camera Query API environment settings."""
         env = os.environ if environ is None else environ
         return cls(
             db_host=_read_required_str(env, "CAMERA_QUERY_V2_DB_HOST"),
