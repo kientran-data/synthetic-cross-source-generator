@@ -203,11 +203,30 @@ def write_job_artifacts(
     html_content = build_offline_html_report(job_config=job_config, summary=summary, timeseries=timeseries)
     html_path.write_text(html_content, encoding="utf-8")
 
+    log_path = output_dir / "execution.log"
+    if not log_path.exists():
+        lat = summary.get("latency_ms", {})
+        log_lines = [
+            f"job_id={summary.get('job_id')}",
+            f"job_type={summary.get('job_type')}",
+            f"started_at={summary.get('started_at')}",
+            f"finished_at={summary.get('finished_at')}",
+            f"duration_sec={summary.get('duration_sec')}",
+            f"total_requests={summary.get('total_requests')}",
+            f"failed_requests={summary.get('failed_requests')}",
+            f"actual_rps={summary.get('actual_rps')}",
+            f"total_records={summary.get('total_records')}",
+            f"total_bytes={summary.get('total_bytes')}",
+            f"latency_ms_p50={lat.get('p50')} p95={lat.get('p95')} p99={lat.get('p99')}",
+        ]
+        log_path.write_text("\n".join(log_lines) + "\n", encoding="utf-8")
+
     return {
         "job_config": str(cfg_path),
         "summary": str(sum_path),
         "metrics_csv": str(csv_path),
         "errors_jsonl": str(err_path),
+        "execution_log": str(log_path),
         "report_html": str(html_path),
     }
 
