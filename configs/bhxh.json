@@ -1,0 +1,90 @@
+{
+  "config_version": 1,
+  "source_name": "bhxh",
+  "endpoint": "/api/v1/bhxh",
+  "alias_endpoints": [
+    "/query"
+  ],
+  "database": {
+    "schema": "public",
+    "table": "social_insurance"
+  },
+  "input_parameters": [
+    {
+      "name": "from_date",
+      "column": "insurance_start_date",
+      "type": "date",
+      "operator": "gte",
+      "required": false
+    },
+    {
+      "name": "to_date",
+      "column": "insurance_start_date",
+      "type": "date",
+      "operator": "lte",
+      "required": false,
+      "range_start_param": "from_date"
+    },
+    {
+      "name": "province",
+      "column": "residence_province",
+      "type": "string",
+      "operator": "eq",
+      "required": false,
+      "max_length": 128
+    }
+  ],
+  "output_fields": [
+    "insurance_start_date",
+    "medical_facility_code",
+    "initial_care_facility",
+    "insurance_agency_name",
+    "full_name",
+    "date_of_birth",
+    "gender",
+    "insurance_number",
+    "health_insurance_number",
+    "ethnicity",
+    "residence_commune",
+    "residence_province",
+    "residence_commune_old",
+    "residence_district_old",
+    "residence_province_old",
+    "residence_commune_new",
+    "residence_province_new",
+    "residence_address_old",
+    "residence_address_new",
+    "identity_document_number",
+    "identity_document_type",
+    "nationality",
+    "insurance_salary",
+    "occupation",
+    "employer_name",
+    "employer_tax_token"
+  ],
+  "pagination": {
+    "enabled": true,
+    "default_page_size": 50,
+    "max_page_size": 100,
+    "supports_cursor": true
+  },
+  "validation": {
+    "require_at_least_one_filter": true,
+    "reject_unknown_parameters": true,
+    "reject_duplicate_parameters": true
+  },
+  "order_by": [
+    {
+      "column": "insurance_start_date",
+      "direction": "desc"
+    },
+    {
+      "column": "insurance_number",
+      "direction": "asc"
+    },
+    {
+      "column": "employer_tax_token",
+      "direction": "asc"
+    }
+  ]
+}
