@@ -1,0 +1,38 @@
+{
+  "job_id": "p11_batch_s3_telecom",
+  "job_type": "s3_download",
+  "started_at": "2026-12-11T15:09:38.699956+00:00",
+  "finished_at": "2026-12-11T15:09:39.308189+00:00",
+  "duration_sec": 0.608,
+  "target_rps": null,
+  "total_requests": 1,
+  "succeeded_requests": 1,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 1.644,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 24716839,
+  "bytes_per_sec": 40638099.16,
+  "mb_per_sec": 38.7555,
+  "latency_ms": {
+    "min": 608.202,
+    "avg": 608.202,
+    "p50": 608.202,
+    "p95": 608.202,
+    "p99": 608.202,
+    "max": 608.202
+  },
+  "status_counts": {
+    "200": 1
+  },
+  "action": "download",
+  "endpoint_url": "http://host.docker.internal:19000",
+  "bucket": "synthetic-batches",
+  "key": "batches/telecom/v2-test-001/src_telecom_customers.csv",
+  "save_data": false,
+  "saved_path": null,
+  "sha256": "c3ca69ba5fb352b0754f016853f9233b844670d9cf4581614f5c52f9e85802d3",
+  "expected_sha256": "c3ca69ba5fb352b0754f016853f9233b844670d9cf4581614f5c52f9e85802d3",
+  "sha256_verified": true
+}

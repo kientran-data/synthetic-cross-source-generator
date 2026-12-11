@@ -1,0 +1,30 @@
+{
+  "job_id": "handover_smoke_k6",
+  "job_type": "k6",
+  "k6_exit_code": 0,
+  "started_at": "2026-12-11T15:34:20.201992+00:00",
+  "finished_at": "2026-12-11T15:34:25.638055+00:00",
+  "duration_sec": 5.436,
+  "target_rps": null,
+  "vus": 2,
+  "k6_duration": "5s",
+  "total_requests": 88,
+  "succeeded_requests": 88,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 17.414,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 5247352,
+  "bytes_per_sec": 965285.35,
+  "mb_per_sec": 0.9206,
+  "latency_ms": {
+    "min": 9.943,
+    "avg": 13.927,
+    "p50": 12.713,
+    "p95": 23.137,
+    "p99": 32.543,
+    "max": 39.147
+  },
+  "status_counts": {}
+}

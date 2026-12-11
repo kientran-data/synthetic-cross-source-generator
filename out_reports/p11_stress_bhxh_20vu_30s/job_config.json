@@ -1,0 +1,13 @@
+{
+  "job_id": "p11_stress_bhxh_20vu_30s",
+  "job_type": "k6",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01",
+    "to_date": "2026-12-31",
+    "page_size": "50"
+  },
+  "vus": 20,
+  "duration": "30s",
+  "target_rps": null
+}

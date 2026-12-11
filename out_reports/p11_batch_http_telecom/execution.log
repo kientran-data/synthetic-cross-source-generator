@@ -1,0 +1,11 @@
+job_id=p11_batch_http_telecom
+job_type=batch
+started_at=2026-12-11T15:06:08.063711+00:00
+finished_at=2026-12-11T15:06:08.664540+00:00
+duration_sec=0.601
+total_requests=1
+failed_requests=0
+actual_rps=1.664
+total_records=0
+total_bytes=24716839
+latency_ms_p50=600.788 p95=600.788 p99=600.788

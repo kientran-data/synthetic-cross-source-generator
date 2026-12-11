@@ -1,0 +1,30 @@
+{
+  "job_id": "p11_stress_bhxh_20vu_30s",
+  "job_type": "k6",
+  "k6_exit_code": 0,
+  "started_at": "2026-12-11T15:03:33.704040+00:00",
+  "finished_at": "2026-12-11T15:04:04.111265+00:00",
+  "duration_sec": 30.407,
+  "target_rps": null,
+  "vus": 20,
+  "k6_duration": "30s",
+  "total_requests": 4647,
+  "succeeded_requests": 4647,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 154.549,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 277095963,
+  "bytes_per_sec": 9112832.99,
+  "mb_per_sec": 8.6907,
+  "latency_ms": {
+    "min": 0.948,
+    "avg": 28.484,
+    "p50": 23.688,
+    "p95": 60.666,
+    "p99": 94.617,
+    "max": 147.791
+  },
+  "status_counts": {}
+}

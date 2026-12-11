@@ -1,0 +1,11 @@
+job_id=p11_batch_conc_veh
+job_type=batch
+started_at=2026-12-11T15:06:11.341356+00:00
+finished_at=2026-12-11T15:06:12.588868+00:00
+duration_sec=1.247
+total_requests=1
+failed_requests=0
+actual_rps=0.802
+total_records=0
+total_bytes=31946771
+latency_ms_p50=1247.393 p95=1247.393 p99=1247.393

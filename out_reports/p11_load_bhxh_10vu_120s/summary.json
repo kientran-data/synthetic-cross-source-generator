@@ -1,0 +1,30 @@
+{
+  "job_id": "p11_load_bhxh_10vu_120s",
+  "job_type": "k6",
+  "k6_exit_code": 0,
+  "started_at": "2026-12-11T14:59:58.143978+00:00",
+  "finished_at": "2026-12-11T15:01:58.461904+00:00",
+  "duration_sec": 120.318,
+  "target_rps": null,
+  "vus": 10,
+  "k6_duration": "120s",
+  "total_requests": 10480,
+  "succeeded_requests": 10480,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 87.376,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 624911920,
+  "bytes_per_sec": 5193838.86,
+  "mb_per_sec": 4.9532,
+  "latency_ms": {
+    "min": -24.392,
+    "avg": 13.77,
+    "p50": 12.382,
+    "p95": 23.208,
+    "p99": 34.907,
+    "max": 68.837
+  },
+  "status_counts": {}
+}

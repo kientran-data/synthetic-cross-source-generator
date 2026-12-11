@@ -1,0 +1,30 @@
+{
+  "job_id": "p11_spike_2_burst",
+  "job_type": "k6",
+  "k6_exit_code": 0,
+  "started_at": "2026-12-11T15:05:27.400286+00:00",
+  "finished_at": "2026-12-11T15:05:47.880644+00:00",
+  "duration_sec": 20.48,
+  "target_rps": null,
+  "vus": 40,
+  "k6_duration": "20s",
+  "total_requests": 3353,
+  "succeeded_requests": 3353,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 166.721,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 199936037,
+  "bytes_per_sec": 9762331.16,
+  "mb_per_sec": 9.3101,
+  "latency_ms": {
+    "min": 9.896,
+    "avg": 138.258,
+    "p50": 133.047,
+    "p95": 212.972,
+    "p99": 268.126,
+    "max": 435.103
+  },
+  "status_counts": {}
+}

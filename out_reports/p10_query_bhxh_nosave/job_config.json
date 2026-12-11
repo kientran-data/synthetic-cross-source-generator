@@ -1,0 +1,23 @@
+{
+  "job_id": "p10_query_bhxh_nosave",
+  "job_type": "query",
+  "source_name": "bhxh",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01",
+    "to_date": "2026-12-31"
+  },
+  "pagination": "offset",
+  "page_size": 50,
+  "max_pages": 3,
+  "target_rps": null,
+  "save_data": false,
+  "sink": "none",
+  "mongo": {
+    "enabled": false,
+    "database": null,
+    "collection": null,
+    "mode": null,
+    "batch_size": null
+  }
+}

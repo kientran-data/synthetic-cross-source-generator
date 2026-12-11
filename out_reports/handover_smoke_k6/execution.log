@@ -1,0 +1,66 @@
+exit_code=0
+--- stdout ---
+
+         /\      Grafana   /‾‾/  
+    /\  /  \     |\  __   /  /   
+   /  \/    \    | |/ /  /   ‾‾\ 
+  /          \   |   (  |  (‾)  |
+ / __________ \  |_|\_\  \_____/ 
+
+
+     execution: local
+        script: /app/performance/query_benchmark.js
+        output: -
+
+     scenarios: (100.00%) 1 scenario, 2 max VUs, 35s max duration (incl. graceful stop):
+              * default: 2 looping VUs for 5s (gracefulStop: 30s)
+
+
+running (01.0s), 2/2 VUs, 16 complete and 0 interrupted iterations
+default   [  20% ] 2 VUs  1.0s/5s
+
+running (02.0s), 2/2 VUs, 34 complete and 0 interrupted iterations
+default   [  40% ] 2 VUs  2.0s/5s
+
+running (03.0s), 2/2 VUs, 52 complete and 0 interrupted iterations
+default   [  60% ] 2 VUs  3.0s/5s
+
+running (04.0s), 2/2 VUs, 68 complete and 0 interrupted iterations
+default   [  80% ] 2 VUs  4.0s/5s
+
+running (05.0s), 2/2 VUs, 86 complete and 0 interrupted iterations
+default   [ 100% ] 2 VUs  5.0s/5s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 88      17.414149/s
+    checks_succeeded...: 100.00% 88 out of 88
+    checks_failed......: 0.00%   0 out of 88
+
+    ✓ status is 200
+
+    HTTP
+    http_req_duration..............: min=9.94ms   avg=13.92ms  med=12.71ms p(95)=23.13ms  p(99)=32.54ms max=39.14ms 
+      { expected_response:true }...: min=9.94ms   avg=13.92ms  med=12.71ms p(95)=23.13ms  p(99)=32.54ms max=39.14ms 
+    http_req_failed................: 0.00%  0 out of 88
+    http_reqs......................: 88     17.414149/s
+
+    EXECUTION
+    iteration_duration.............: min=110.56ms avg=114.71ms med=113.6ms p(95)=124.22ms p(99)=133.4ms max=139.64ms
+    iterations.....................: 88     17.414149/s
+    vus............................: 2      min=2       max=2
+    vus_max........................: 2      min=2       max=2
+
+    NETWORK
+    data_received..................: 5.2 MB 1.0 MB/s
+    data_sent......................: 19 kB  3.8 kB/s
+
+
+
+
+running (05.1s), 0/2 VUs, 88 complete and 0 interrupted iterations
+default ✓ [ 100% ] 2 VUs  5s
+
+--- stderr ---
+

@@ -1,0 +1,11 @@
+job_id=p10_query_bhxh_mongo_rec
+job_type=query
+started_at=2026-12-11T09:48:03.795545+00:00
+finished_at=2026-12-11T09:48:04.023778+00:00
+duration_sec=0.053
+total_requests=2
+failed_requests=0
+actual_rps=37.805
+total_records=50
+total_bytes=59732
+latency_ms_p50=11.154 p95=13.172 p99=13.352

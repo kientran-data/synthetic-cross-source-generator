@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>OUT Runner Report — p11_mongo_nosave</title>
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: #020617; color: #e2e8f0; }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 24px; }
+    h1 { margin: 0 0 6px 0; font-size: 22px; color: #f8fafc; }
+    .sub { color: #94a3b8; font-size: 13px; margin-bottom: 20px; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin-bottom: 20px; }
+    .kpi { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 12px 14px; }
+    .kpi-label { font-size: 11px; color: #94a3b8; text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-val { font-size: 16px; font-weight: 600; color: #f8fafc; margin-top: 4px; word-break: break-word; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(560px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .card { background: #0f172a; border: 1px solid #1e293b; border-radius: 10px; padding: 12px; }
+    .chart { width: 100%; height: auto; display: block; }
+    details { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 12px; margin-bottom: 12px; }
+    summary { cursor: pointer; font-weight: 600; color: #38bdf8; }
+    pre { overflow-x: auto; font-size: 12px; color: #cbd5e1; margin: 10px 0 0 0; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Synthetic Data Platform V2 — OUT Runner Performance Report</h1>
+    <div class="sub">Offline self-contained report (zero external CDN dependencies). Generated UTC: 2026-12-11T15:06:28.606191+00:00</div>
+    <div class="kpis"><div class="kpi"><div class="kpi-label">Job ID</div><div class="kpi-val">p11_mongo_nosave</div></div>
+<div class="kpi"><div class="kpi-label">Job Type</div><div class="kpi-val">benchmark</div></div>
+<div class="kpi"><div class="kpi-label">Duration</div><div class="kpi-val">15.02 s</div></div>
+<div class="kpi"><div class="kpi-label">Total Requests</div><div class="kpi-val">2,209</div></div>
+<div class="kpi"><div class="kpi-label">Actual Throughput</div><div class="kpi-val">147.074 req/s</div></div>
+<div class="kpi"><div class="kpi-label">Error Rate</div><div class="kpi-val">0.0 %</div></div>
+<div class="kpi"><div class="kpi-label">Records Fetched</div><div class="kpi-val">110,450</div></div>
+<div class="kpi"><div class="kpi-label">Data Transferred</div><div class="kpi-val">125.35 MiB (8.3457 MB/s)</div></div>
+<div class="kpi"><div class="kpi-label">Latency P50 / P95 / P99</div><div class="kpi-val">25.067 / 40.329 / 49.863 ms</div></div></div>
+    <div class="grid">
+      <div class="card"><svg viewBox="0 0 640 230" class="chart" role="img" aria-label="Throughput Over Time (Requests/sec)">
+<rect x="0" y="0" width="640" height="230" rx="8" fill="#0f172a"/>
+<text x="58" y="22" fill="#e2e8f0" font-size="13" font-weight="600">Throughput Over Time (Requests/sec)</text>
+<line x1="58" y1="34.0" x2="620" y2="34.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="38.0" fill="#94a3b8" font-size="10" text-anchor="end">189.3</text>
+<line x1="58" y1="74.5" x2="620" y2="74.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="78.5" fill="#94a3b8" font-size="10" text-anchor="end">142.0</text>
+<line x1="58" y1="115.0" x2="620" y2="115.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="119.0" fill="#94a3b8" font-size="10" text-anchor="end">94.6</text>
+<line x1="58" y1="155.5" x2="620" y2="155.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="159.5" fill="#94a3b8" font-size="10" text-anchor="end">47.3</text>
+<line x1="58" y1="196.0" x2="620" y2="196.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="200.0" fill="#94a3b8" font-size="10" text-anchor="end">0.0</text>
+<text x="58" y="222" fill="#94a3b8" font-size="10">0s</text>
+<text x="620" y="222" fill="#94a3b8" font-size="10" text-anchor="end">14s (req/s)</text>
+<polyline fill="none" stroke="#38bdf8" stroke-width="2" points="58.0,71.0 98.1,83.0 138.3,89.0 178.4,77.0 218.6,80.5 258.7,64.2 298.9,58.2 339.0,66.8 379.1,63.3 419.3,85.6 459.4,66.8 499.6,65.1 539.7,69.3 579.9,58.2 620.0,51.4"/>
+<text x="620" y="22" fill="#38bdf8" font-size="10" text-anchor="end">■ Actual req/s</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 640 230" class="chart" role="img" aria-label="Latency Over Time (ms)">
+<rect x="0" y="0" width="640" height="230" rx="8" fill="#0f172a"/>
+<text x="58" y="22" fill="#e2e8f0" font-size="13" font-weight="600">Latency Over Time (ms)</text>
+<line x1="58" y1="34.0" x2="620" y2="34.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="38.0" fill="#94a3b8" font-size="10" text-anchor="end">54.0</text>
+<line x1="58" y1="74.5" x2="620" y2="74.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="78.5" fill="#94a3b8" font-size="10" text-anchor="end">40.5</text>
+<line x1="58" y1="115.0" x2="620" y2="115.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="119.0" fill="#94a3b8" font-size="10" text-anchor="end">27.0</text>
+<line x1="58" y1="155.5" x2="620" y2="155.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="159.5" fill="#94a3b8" font-size="10" text-anchor="end">13.5</text>
+<line x1="58" y1="196.0" x2="620" y2="196.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="200.0" fill="#94a3b8" font-size="10" text-anchor="end">0.0</text>
+<text x="58" y="222" fill="#94a3b8" font-size="10">0s</text>
+<text x="620" y="222" fill="#94a3b8" font-size="10" text-anchor="end">14s (ms)</text>
+<polyline fill="none" stroke="#f472b6" stroke-width="2" points="58.0,69.9 98.1,67.9 138.3,51.4 178.4,70.9 218.6,73.3 258.7,96.2 298.9,84.5 339.0,90.0 379.1,74.7 419.3,67.3 459.4,77.5 499.6,78.3 539.7,81.3 579.9,96.8 620.0,106.4"/>
+<text x="620" y="22" fill="#f472b6" font-size="10" text-anchor="end">■ P95 ms</text>
+<polyline fill="none" stroke="#34d399" stroke-width="2" points="58.0,117.1 98.1,108.3 138.3,102.7 178.4,111.1 218.6,110.2 258.7,120.4 298.9,122.8 339.0,119.2 379.1,120.0 419.3,106.3 459.4,118.9 499.6,119.9 539.7,116.9 579.9,123.7 620.0,127.3"/>
+<text x="535" y="22" fill="#34d399" font-size="10" text-anchor="end">■ Avg ms</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 640 220" class="chart" role="img" aria-label="Latency Distribution (ms)">
+<rect x="0" y="0" width="640" height="220" rx="8" fill="#0f172a"/>
+<text x="58" y="22" fill="#e2e8f0" font-size="13" font-weight="600">Latency Distribution (ms)</text>
+<rect x="77.7" y="169.4" width="54.3" height="16.6" rx="4" fill="#22c55e"/>
+<text x="104.8" y="163.4" fill="#e2e8f0" font-size="10" text-anchor="middle">10.49 ms</text>
+<text x="104.8" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">Min</text>
+<rect x="171.3" y="144.2" width="54.3" height="41.8" rx="4" fill="#38bdf8"/>
+<text x="198.5" y="138.2" fill="#e2e8f0" font-size="10" text-anchor="middle">26.36 ms</text>
+<text x="198.5" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">Avg</text>
+<rect x="265.0" y="146.3" width="54.3" height="39.7" rx="4" fill="#818cf8"/>
+<text x="292.2" y="140.3" fill="#e2e8f0" font-size="10" text-anchor="middle">25.07 ms</text>
+<text x="292.2" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">P50</text>
+<rect x="358.7" y="122.1" width="54.3" height="63.9" rx="4" fill="#f59e0b"/>
+<text x="385.8" y="116.1" fill="#e2e8f0" font-size="10" text-anchor="middle">40.33 ms</text>
+<text x="385.8" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">P95</text>
+<rect x="452.3" y="107.0" width="54.3" height="79.0" rx="4" fill="#fb7185"/>
+<text x="479.5" y="101.0" fill="#e2e8f0" font-size="10" text-anchor="middle">49.86 ms</text>
+<text x="479.5" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">P99</text>
+<rect x="546.0" y="57.2" width="54.3" height="128.8" rx="4" fill="#ef4444"/>
+<text x="573.2" y="51.2" fill="#e2e8f0" font-size="10" text-anchor="middle">81.29 ms</text>
+<text x="573.2" y="208" fill="#94a3b8" font-size="11" text-anchor="middle">Max</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 640 230" class="chart" role="img" aria-label="Error Rate Over Time (%)">
+<rect x="0" y="0" width="640" height="230" rx="8" fill="#0f172a"/>
+<text x="58" y="22" fill="#e2e8f0" font-size="13" font-weight="600">Error Rate Over Time (%)</text>
+<line x1="58" y1="34.0" x2="620" y2="34.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="38.0" fill="#94a3b8" font-size="10" text-anchor="end">1.1</text>
+<line x1="58" y1="74.5" x2="620" y2="74.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="78.5" fill="#94a3b8" font-size="10" text-anchor="end">0.8</text>
+<line x1="58" y1="115.0" x2="620" y2="115.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="119.0" fill="#94a3b8" font-size="10" text-anchor="end">0.6</text>
+<line x1="58" y1="155.5" x2="620" y2="155.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="159.5" fill="#94a3b8" font-size="10" text-anchor="end">0.3</text>
+<line x1="58" y1="196.0" x2="620" y2="196.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="200.0" fill="#94a3b8" font-size="10" text-anchor="end">0.0</text>
+<text x="58" y="222" fill="#94a3b8" font-size="10">0s</text>
+<text x="620" y="222" fill="#94a3b8" font-size="10" text-anchor="end">14s (%)</text>
+<polyline fill="none" stroke="#ef4444" stroke-width="2" points="58.0,196.0 98.1,196.0 138.3,196.0 178.4,196.0 218.6,196.0 258.7,196.0 298.9,196.0 339.0,196.0 379.1,196.0 419.3,196.0 459.4,196.0 499.6,196.0 539.7,196.0 579.9,196.0 620.0,196.0"/>
+<text x="620" y="22" fill="#ef4444" font-size="10" text-anchor="end">■ Error %</text>
+</svg></div>
+      <div class="card"><svg viewBox="0 0 640 230" class="chart" role="img" aria-label="Download / Transfer Throughput (MB/s)">
+<rect x="0" y="0" width="640" height="230" rx="8" fill="#0f172a"/>
+<text x="58" y="22" fill="#e2e8f0" font-size="13" font-weight="600">Download / Transfer Throughput (MB/s)</text>
+<line x1="58" y1="34.0" x2="620" y2="34.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="38.0" fill="#94a3b8" font-size="10" text-anchor="end">10.7</text>
+<line x1="58" y1="74.5" x2="620" y2="74.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="78.5" fill="#94a3b8" font-size="10" text-anchor="end">8.1</text>
+<line x1="58" y1="115.0" x2="620" y2="115.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="119.0" fill="#94a3b8" font-size="10" text-anchor="end">5.4</text>
+<line x1="58" y1="155.5" x2="620" y2="155.5" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="159.5" fill="#94a3b8" font-size="10" text-anchor="end">2.7</text>
+<line x1="58" y1="196.0" x2="620" y2="196.0" stroke="#1e293b" stroke-width="1"/>
+<text x="50" y="200.0" fill="#94a3b8" font-size="10" text-anchor="end">0.0</text>
+<text x="58" y="222" fill="#94a3b8" font-size="10">0s</text>
+<text x="620" y="222" fill="#94a3b8" font-size="10" text-anchor="end">14s (MB/s)</text>
+<polyline fill="none" stroke="#a78bfa" stroke-width="2" points="58.0,71.0 98.1,83.0 138.3,89.0 178.4,77.0 218.6,80.5 258.7,64.2 298.9,58.2 339.0,66.8 379.1,63.3 419.3,85.6 459.4,66.8 499.6,65.1 539.7,69.3 579.9,58.2 620.0,51.4"/>
+<text x="620" y="22" fill="#a78bfa" font-size="10" text-anchor="end">■ MB/s</text>
+</svg></div>
+    </div>
+    <details open>
+      <summary>Summary JSON</summary>
+      <pre>{
+  &quot;job_id&quot;: &quot;p11_mongo_nosave&quot;,
+  &quot;job_type&quot;: &quot;benchmark&quot;,
+  &quot;started_at&quot;: &quot;2026-12-11T15:06:13.649146+00:00&quot;,
+  &quot;finished_at&quot;: &quot;2026-12-11T15:06:28.606191+00:00&quot;,
+  &quot;duration_sec&quot;: 15.02,
+  &quot;target_rps&quot;: null,
+  &quot;total_requests&quot;: 2209,
+  &quot;succeeded_requests&quot;: 2209,
+  &quot;failed_requests&quot;: 0,
+  &quot;error_rate_pct&quot;: 0.0,
+  &quot;actual_rps&quot;: 147.074,
+  &quot;total_records&quot;: 110450,
+  &quot;records_per_sec&quot;: 7353.719,
+  &quot;total_bytes&quot;: 131437709,
+  &quot;bytes_per_sec&quot;: 8751072.8,
+  &quot;mb_per_sec&quot;: 8.3457,
+  &quot;latency_ms&quot;: {
+    &quot;min&quot;: 10.492,
+    &quot;avg&quot;: 26.356,
+    &quot;p50&quot;: 25.067,
+    &quot;p95&quot;: 40.329,
+    &quot;p99&quot;: 49.863,
+    &quot;max&quot;: 81.288
+  },
+  &quot;status_counts&quot;: {
+    &quot;200&quot;: 2209
+  },
+  &quot;source_name&quot;: &quot;bhxh&quot;,
+  &quot;workers&quot;: 4,
+  &quot;save_data&quot;: false,
+  &quot;mongo_sink&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;database&quot;: null,
+    &quot;collection&quot;: null,
+    &quot;mode&quot;: null,
+    &quot;documents_written&quot;: 0,
+    &quot;records_persisted&quot;: 0,
+    &quot;oversized_chunks_split&quot;: 0
+  }
+}</pre>
+    </details>
+    <details>
+      <summary>Sanitized Job Configuration</summary>
+      <pre>{
+  &quot;job_id&quot;: &quot;p11_mongo_nosave&quot;,
+  &quot;job_type&quot;: &quot;benchmark&quot;,
+  &quot;source_name&quot;: &quot;bhxh&quot;,
+  &quot;url&quot;: &quot;http://host.docker.internal:18001/api/v1/bhxh&quot;,
+  &quot;params&quot;: {
+    &quot;from_date&quot;: &quot;2015-01-01&quot;,
+    &quot;to_date&quot;: &quot;2026-12-31&quot;,
+    &quot;page&quot;: &quot;1&quot;,
+    &quot;page_size&quot;: &quot;50&quot;
+  },
+  &quot;duration_sec&quot;: 15.0,
+  &quot;workers&quot;: 4,
+  &quot;target_rps&quot;: null,
+  &quot;save_data&quot;: false,
+  &quot;sink&quot;: &quot;none&quot;,
+  &quot;mongo&quot;: {
+    &quot;enabled&quot;: false,
+    &quot;database&quot;: null,
+    &quot;collection&quot;: null,
+    &quot;mode&quot;: null,
+    &quot;batch_size&quot;: null
+  }
+}</pre>
+    </details>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+job_id=p11_mongo_nosave
+job_type=benchmark
+started_at=2026-12-11T15:06:13.649146+00:00
+finished_at=2026-12-11T15:06:28.606191+00:00
+duration_sec=15.02
+total_requests=2209
+failed_requests=0
+actual_rps=147.074
+total_records=110450
+total_bytes=131437709
+latency_ms_p50=25.067 p95=40.329 p99=49.863

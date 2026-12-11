@@ -1,0 +1,42 @@
+{
+  "job_id": "handover_smoke_bhxh",
+  "job_type": "query",
+  "started_at": "2026-12-11T15:34:11.821408+00:00",
+  "finished_at": "2026-12-11T15:34:11.868262+00:00",
+  "duration_sec": 0.047,
+  "target_rps": null,
+  "total_requests": 1,
+  "succeeded_requests": 1,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 21.354,
+  "total_records": 10,
+  "records_per_sec": 213.543,
+  "total_bytes": 12019,
+  "bytes_per_sec": 256657.29,
+  "mb_per_sec": 0.2448,
+  "latency_ms": {
+    "min": 21.076,
+    "avg": 21.076,
+    "p50": 21.076,
+    "p95": 21.076,
+    "p99": 21.076,
+    "max": 21.076
+  },
+  "status_counts": {
+    "200": 1
+  },
+  "source_name": "bhxh",
+  "pages_fetched": 1,
+  "save_data": false,
+  "sink": "none",
+  "mongo_sink": {
+    "enabled": false,
+    "database": null,
+    "collection": null,
+    "mode": null,
+    "documents_written": 0,
+    "records_persisted": 0,
+    "oversized_chunks_split": 0
+  }
+}

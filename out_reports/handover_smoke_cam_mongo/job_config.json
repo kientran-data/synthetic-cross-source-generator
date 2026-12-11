@@ -1,0 +1,22 @@
+{
+  "job_id": "handover_smoke_cam_mongo",
+  "job_type": "query",
+  "source_name": "camera",
+  "url": "http://host.docker.internal:18002/api/v1/camera/observations",
+  "params": {
+    "observed_at_from": "2025-01-01"
+  },
+  "pagination": "offset",
+  "page_size": 10,
+  "max_pages": 1,
+  "target_rps": null,
+  "save_data": true,
+  "sink": "mongo",
+  "mongo": {
+    "enabled": true,
+    "database": "out_sink",
+    "collection": "handover_smoke_cam",
+    "mode": "record",
+    "batch_size": 500
+  }
+}

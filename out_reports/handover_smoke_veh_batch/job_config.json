@@ -1,0 +1,7 @@
+{
+  "job_id": "handover_smoke_veh_batch",
+  "job_type": "batch",
+  "url": "http://host.docker.internal:18004/api/v1/batches/v2-test-001/download",
+  "save_data": false,
+  "save_path": null
+}

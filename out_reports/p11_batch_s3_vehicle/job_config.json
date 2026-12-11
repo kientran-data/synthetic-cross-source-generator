@@ -1,0 +1,9 @@
+{
+  "job_id": "p11_batch_s3_vehicle",
+  "job_type": "s3_download",
+  "endpoint_url": "http://host.docker.internal:19000",
+  "bucket": "synthetic-batches",
+  "key": "batches/vehicle/v2-test-001/src_vehicle_registrations.csv",
+  "prefix": null,
+  "save_data": false
+}

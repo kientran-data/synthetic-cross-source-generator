@@ -1,0 +1,11 @@
+job_id=p11_batch_s3_telecom
+job_type=s3_download
+started_at=2026-12-11T15:09:38.699956+00:00
+finished_at=2026-12-11T15:09:39.308189+00:00
+duration_sec=0.608
+total_requests=1
+failed_requests=0
+actual_rps=1.644
+total_records=0
+total_bytes=24716839
+latency_ms_p50=608.202 p95=608.202 p99=608.202

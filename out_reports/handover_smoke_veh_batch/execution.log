@@ -1,0 +1,11 @@
+job_id=handover_smoke_veh_batch
+job_type=batch
+started_at=2026-12-11T15:34:16.554287+00:00
+finished_at=2026-12-11T15:34:17.584080+00:00
+duration_sec=1.03
+total_requests=1
+failed_requests=0
+actual_rps=0.971
+total_records=0
+total_bytes=31946771
+latency_ms_p50=1029.747 p95=1029.747 p99=1029.747

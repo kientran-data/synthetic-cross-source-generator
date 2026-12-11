@@ -1,0 +1,23 @@
+{
+  "job_id": "p10_query_cam_mongo_resp",
+  "job_type": "query",
+  "source_name": "camera",
+  "url": "http://host.docker.internal:18002/api/v1/camera/observations",
+  "params": {
+    "observed_at_from": "2025-01-01",
+    "observed_at_to": "2026-12-31"
+  },
+  "pagination": "cursor",
+  "page_size": 25,
+  "max_pages": 2,
+  "target_rps": null,
+  "save_data": true,
+  "sink": "mongo",
+  "mongo": {
+    "enabled": true,
+    "database": "out_sink",
+    "collection": "p10_cam_responses",
+    "mode": "response",
+    "batch_size": 500
+  }
+}

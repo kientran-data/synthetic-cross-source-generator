@@ -1,0 +1,11 @@
+job_id=handover_smoke_s3_list
+job_type=s3_list
+started_at=2026-12-11T15:34:18.722826+00:00
+finished_at=2026-12-11T15:34:18.757508+00:00
+duration_sec=0.035
+total_requests=1
+failed_requests=0
+actual_rps=28.844
+total_records=4
+total_bytes=0
+latency_ms_p50=34.652 p95=34.652 p99=34.652

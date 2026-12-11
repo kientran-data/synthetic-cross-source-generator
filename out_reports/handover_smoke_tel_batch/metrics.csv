@@ -1,0 +1,2 @@
+second,requests,errors,error_rate_pct,avg_latency_ms,p95_latency_ms,records,bytes,mb_per_sec
+0,1,0,0.0,843.108,843.108,0,24716839,23.5718

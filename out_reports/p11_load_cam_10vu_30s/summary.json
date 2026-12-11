@@ -1,0 +1,30 @@
+{
+  "job_id": "p11_load_cam_10vu_30s",
+  "job_type": "k6",
+  "k6_exit_code": 0,
+  "started_at": "2026-12-11T15:01:59.372001+00:00",
+  "finished_at": "2026-12-11T15:02:29.808360+00:00",
+  "duration_sec": 30.436,
+  "target_rps": null,
+  "vus": 10,
+  "k6_duration": "30s",
+  "total_requests": 2588,
+  "succeeded_requests": 2588,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 86.14,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 126159824,
+  "bytes_per_sec": 4145036.66,
+  "mb_per_sec": 3.953,
+  "latency_ms": {
+    "min": 0.888,
+    "avg": 15.343,
+    "p50": 13.836,
+    "p95": 24.714,
+    "p99": 40.977,
+    "max": 90.252
+  },
+  "status_counts": {}
+}

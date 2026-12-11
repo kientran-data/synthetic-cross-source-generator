@@ -1,0 +1,34 @@
+{
+  "job_id": "p11_batch_http_telecom",
+  "job_type": "batch",
+  "started_at": "2026-12-11T15:06:08.063711+00:00",
+  "finished_at": "2026-12-11T15:06:08.664540+00:00",
+  "duration_sec": 0.601,
+  "target_rps": null,
+  "total_requests": 1,
+  "succeeded_requests": 1,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 1.664,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 24716839,
+  "bytes_per_sec": 41140734.25,
+  "mb_per_sec": 39.2349,
+  "latency_ms": {
+    "min": 600.788,
+    "avg": 600.788,
+    "p50": 600.788,
+    "p95": 600.788,
+    "p99": 600.788,
+    "max": 600.788
+  },
+  "status_counts": {
+    "200": 1
+  },
+  "save_data": false,
+  "saved_path": null,
+  "sha256": "c3ca69ba5fb352b0754f016853f9233b844670d9cf4581614f5c52f9e85802d3",
+  "expected_sha256": "c3ca69ba5fb352b0754f016853f9233b844670d9cf4581614f5c52f9e85802d3",
+  "sha256_verified": true
+}

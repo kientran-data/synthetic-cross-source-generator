@@ -1,0 +1,11 @@
+job_id=handover_smoke_cam_mongo
+job_type=query
+started_at=2026-12-11T15:34:12.798410+00:00
+finished_at=2026-12-11T15:34:13.028231+00:00
+duration_sec=0.046
+total_requests=1
+failed_requests=0
+actual_rps=21.657
+total_records=10
+total_bytes=9889
+latency_ms_p50=14.35 p95=14.35 p99=14.35

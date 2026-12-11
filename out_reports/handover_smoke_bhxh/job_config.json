@@ -1,0 +1,22 @@
+{
+  "job_id": "handover_smoke_bhxh",
+  "job_type": "query",
+  "source_name": "bhxh",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01"
+  },
+  "pagination": "offset",
+  "page_size": 10,
+  "max_pages": 1,
+  "target_rps": null,
+  "save_data": false,
+  "sink": "none",
+  "mongo": {
+    "enabled": false,
+    "database": null,
+    "collection": null,
+    "mode": null,
+    "batch_size": null
+  }
+}

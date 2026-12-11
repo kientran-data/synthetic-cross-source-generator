@@ -1,0 +1,41 @@
+{
+  "job_id": "p11_mongo_response",
+  "job_type": "benchmark",
+  "started_at": "2026-12-11T15:06:46.232988+00:00",
+  "finished_at": "2026-12-11T15:07:01.520535+00:00",
+  "duration_sec": 15.1,
+  "target_rps": null,
+  "total_requests": 2162,
+  "succeeded_requests": 2162,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 143.177,
+  "total_records": 108100,
+  "records_per_sec": 7158.873,
+  "total_bytes": 128641162,
+  "bytes_per_sec": 8519202.12,
+  "mb_per_sec": 8.1245,
+  "latency_ms": {
+    "min": 10.923,
+    "avg": 24.931,
+    "p50": 23.512,
+    "p95": 37.893,
+    "p99": 48.125,
+    "max": 67.325
+  },
+  "status_counts": {
+    "200": 2162
+  },
+  "source_name": "bhxh",
+  "workers": 4,
+  "save_data": true,
+  "mongo_sink": {
+    "enabled": true,
+    "database": "out_sink",
+    "collection": "p11_bench_response",
+    "mode": "response",
+    "documents_written": 2162,
+    "records_persisted": 108100,
+    "oversized_chunks_split": 0
+  }
+}

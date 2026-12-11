@@ -1,0 +1,11 @@
+job_id=p10_query_bhxh_nosave
+job_type=query
+started_at=2026-12-11T09:48:02.790594+00:00
+finished_at=2026-12-11T09:48:02.879904+00:00
+duration_sec=0.089
+total_requests=3
+failed_requests=0
+actual_rps=33.6
+total_records=150
+total_bytes=178048
+latency_ms_p50=17.839 p95=27.133 p99=27.959

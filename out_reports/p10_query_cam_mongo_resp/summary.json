@@ -1,0 +1,42 @@
+{
+  "job_id": "p10_query_cam_mongo_resp",
+  "job_type": "query",
+  "started_at": "2026-12-11T14:56:37.375940+00:00",
+  "finished_at": "2026-12-11T14:56:37.688862+00:00",
+  "duration_sec": 0.147,
+  "target_rps": null,
+  "total_requests": 2,
+  "succeeded_requests": 2,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 13.565,
+  "total_records": 50,
+  "records_per_sec": 339.12,
+  "total_bytes": 48848,
+  "bytes_per_sec": 331306.79,
+  "mb_per_sec": 0.316,
+  "latency_ms": {
+    "min": 19.581,
+    "avg": 54.726,
+    "p50": 54.726,
+    "p95": 86.357,
+    "p99": 89.168,
+    "max": 89.871
+  },
+  "status_counts": {
+    "200": 2
+  },
+  "source_name": "camera",
+  "pages_fetched": 2,
+  "save_data": true,
+  "sink": "mongo",
+  "mongo_sink": {
+    "enabled": true,
+    "database": "out_sink",
+    "collection": "p10_cam_responses",
+    "mode": "response",
+    "documents_written": 2,
+    "records_persisted": 50,
+    "oversized_chunks_split": 0
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "job_id": "handover_smoke_k6",
+  "job_type": "k6",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01",
+    "page_size": "50"
+  },
+  "vus": 2,
+  "duration": "5s",
+  "target_rps": null
+}

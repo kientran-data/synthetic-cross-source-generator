@@ -1,0 +1,38 @@
+{
+  "job_id": "p11_batch_s3_vehicle",
+  "job_type": "s3_download",
+  "started_at": "2026-12-11T15:06:06.365530+00:00",
+  "finished_at": "2026-12-11T15:06:07.142144+00:00",
+  "duration_sec": 0.777,
+  "target_rps": null,
+  "total_requests": 1,
+  "succeeded_requests": 1,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 1.288,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 31946771,
+  "bytes_per_sec": 41136888.93,
+  "mb_per_sec": 39.2312,
+  "latency_ms": {
+    "min": 776.582,
+    "avg": 776.582,
+    "p50": 776.582,
+    "p95": 776.582,
+    "p99": 776.582,
+    "max": 776.582
+  },
+  "status_counts": {
+    "200": 1
+  },
+  "action": "download",
+  "endpoint_url": "http://host.docker.internal:19000",
+  "bucket": "synthetic-batches",
+  "key": "batches/vehicle/v2-test-001/src_vehicle_registrations.csv",
+  "save_data": false,
+  "saved_path": null,
+  "sha256": "067cb36ea38355f8e2ffcbfc2dddcd47fccb95aa19e37b8bbc884e7d865b8bba",
+  "expected_sha256": "067cb36ea38355f8e2ffcbfc2dddcd47fccb95aa19e37b8bbc884e7d865b8bba",
+  "sha256_verified": true
+}

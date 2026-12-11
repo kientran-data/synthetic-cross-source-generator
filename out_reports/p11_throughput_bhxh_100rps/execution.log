@@ -1,0 +1,11 @@
+job_id=p11_throughput_bhxh_100rps
+job_type=benchmark
+started_at=2026-12-11T15:03:12.635298+00:00
+finished_at=2026-12-11T15:03:32.582699+00:00
+duration_sec=20.008
+total_requests=1994
+failed_requests=0
+actual_rps=99.66
+total_records=99700
+total_bytes=118644994
+latency_ms_p50=10.824 p95=27.494 p99=57.29

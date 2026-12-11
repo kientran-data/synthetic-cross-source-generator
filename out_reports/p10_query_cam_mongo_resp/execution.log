@@ -1,0 +1,11 @@
+job_id=p10_query_cam_mongo_resp
+job_type=query
+started_at=2026-12-11T09:48:05.329586+00:00
+finished_at=2026-12-11T09:48:05.563135+00:00
+duration_sec=0.05
+total_requests=2
+failed_requests=0
+actual_rps=40.018
+total_records=50
+total_bytes=48848
+latency_ms_p50=9.79 p95=13.163 p99=13.463

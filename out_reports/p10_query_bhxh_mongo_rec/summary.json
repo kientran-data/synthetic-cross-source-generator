@@ -1,0 +1,42 @@
+{
+  "job_id": "p10_query_bhxh_mongo_rec",
+  "job_type": "query",
+  "started_at": "2026-12-11T14:56:35.799695+00:00",
+  "finished_at": "2026-12-11T14:56:36.093019+00:00",
+  "duration_sec": 0.068,
+  "target_rps": null,
+  "total_requests": 2,
+  "succeeded_requests": 2,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 29.224,
+  "total_records": 50,
+  "records_per_sec": 730.593,
+  "total_bytes": 59732,
+  "bytes_per_sec": 872795.11,
+  "mb_per_sec": 0.8324,
+  "latency_ms": {
+    "min": 10.326,
+    "avg": 12.914,
+    "p50": 12.914,
+    "p95": 15.244,
+    "p99": 15.451,
+    "max": 15.503
+  },
+  "status_counts": {
+    "200": 2
+  },
+  "source_name": "bhxh",
+  "pages_fetched": 2,
+  "save_data": true,
+  "sink": "mongo",
+  "mongo_sink": {
+    "enabled": true,
+    "database": "out_sink",
+    "collection": "p10_bhxh_records",
+    "mode": "record",
+    "documents_written": 50,
+    "records_persisted": 50,
+    "oversized_chunks_split": 0
+  }
+}

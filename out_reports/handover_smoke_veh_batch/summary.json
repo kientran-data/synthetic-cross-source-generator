@@ -1,0 +1,34 @@
+{
+  "job_id": "handover_smoke_veh_batch",
+  "job_type": "batch",
+  "started_at": "2026-12-11T15:34:16.554287+00:00",
+  "finished_at": "2026-12-11T15:34:17.584080+00:00",
+  "duration_sec": 1.03,
+  "target_rps": null,
+  "total_requests": 1,
+  "succeeded_requests": 1,
+  "failed_requests": 0,
+  "error_rate_pct": 0.0,
+  "actual_rps": 0.971,
+  "total_records": 0,
+  "records_per_sec": 0.0,
+  "total_bytes": 31946771,
+  "bytes_per_sec": 31023888.17,
+  "mb_per_sec": 29.5867,
+  "latency_ms": {
+    "min": 1029.747,
+    "avg": 1029.747,
+    "p50": 1029.747,
+    "p95": 1029.747,
+    "p99": 1029.747,
+    "max": 1029.747
+  },
+  "status_counts": {
+    "200": 1
+  },
+  "save_data": false,
+  "saved_path": null,
+  "sha256": "067cb36ea38355f8e2ffcbfc2dddcd47fccb95aa19e37b8bbc884e7d865b8bba",
+  "expected_sha256": "067cb36ea38355f8e2ffcbfc2dddcd47fccb95aa19e37b8bbc884e7d865b8bba",
+  "sha256_verified": true
+}

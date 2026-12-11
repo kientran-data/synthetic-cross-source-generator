@@ -1,0 +1,13 @@
+{
+  "job_id": "p11_baseline_cam_1vu_30s",
+  "job_type": "k6",
+  "url": "http://host.docker.internal:18002/api/v1/camera/observations",
+  "params": {
+    "observed_at_from": "2025-01-01",
+    "observed_at_to": "2026-12-31",
+    "page_size": "50"
+  },
+  "vus": 1,
+  "duration": "30s",
+  "target_rps": null
+}

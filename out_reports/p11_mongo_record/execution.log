@@ -1,0 +1,11 @@
+job_id=p11_mongo_record
+job_type=benchmark
+started_at=2026-12-11T15:06:29.611813+00:00
+finished_at=2026-12-11T15:06:44.839917+00:00
+duration_sec=15.013
+total_requests=1993
+failed_requests=0
+actual_rps=132.751
+total_records=99650
+total_bytes=118585493
+latency_ms_p50=25.224 p95=42.318 p99=54.396

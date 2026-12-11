@@ -1,0 +1,9 @@
+{
+  "job_id": "handover_smoke_s3_list",
+  "job_type": "s3_list",
+  "endpoint_url": "http://host.docker.internal:19000",
+  "bucket": "synthetic-batches",
+  "key": null,
+  "prefix": "batches/",
+  "save_data": true
+}

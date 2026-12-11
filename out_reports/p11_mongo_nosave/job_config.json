@@ -1,0 +1,24 @@
+{
+  "job_id": "p11_mongo_nosave",
+  "job_type": "benchmark",
+  "source_name": "bhxh",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01",
+    "to_date": "2026-12-31",
+    "page": "1",
+    "page_size": "50"
+  },
+  "duration_sec": 15.0,
+  "workers": 4,
+  "target_rps": null,
+  "save_data": false,
+  "sink": "none",
+  "mongo": {
+    "enabled": false,
+    "database": null,
+    "collection": null,
+    "mode": null,
+    "batch_size": null
+  }
+}

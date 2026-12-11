@@ -1,0 +1,13 @@
+{
+  "job_id": "p11_spike_1_base",
+  "job_type": "k6",
+  "url": "http://host.docker.internal:18001/api/v1/bhxh",
+  "params": {
+    "from_date": "2015-01-01",
+    "to_date": "2026-12-31",
+    "page_size": "50"
+  },
+  "vus": 2,
+  "duration": "15s",
+  "target_rps": null
+}
