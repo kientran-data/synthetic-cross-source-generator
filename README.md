@@ -1,202 +1,322 @@
-# Synthetic Cross-Source Identity Data Generator (Vietnam)
+# Synthetic Cross-Source Data Platform (V2)
 
-## 1. Project Overview
-
-`synthetic-cross-source-generator` generates fully synthetic, configurable, reproducible Vietnamese multi-source identity datasets across four operational domains—**Social/Health Insurance (BHXH/BHYT)**, **AI Traffic Camera (ANPR) Observations**, **Mobile Telecommunications**, and **Vehicle Registrations**—with isolated ground truth, and delivers them through a Dockerized architecture separating internal Query/Batch backends behind a single authenticated **NODE Gateway** for independent **OUT Consumer** retrieval.
-
-- **Synthetic-only:** Contains zero real personal data.
-- **Ground Truth isolation:** Ground-truth files (`output/ground_truth/*.csv`) and canonical IDs (`person_id`, `vehicle_id`, `trip_id`, etc.) are never loaded into operational databases, object storage, or API responses.
+Config-driven synthetic cross-source data generation, delivery, and benchmarking platform built around **strictly two custom Docker images** (`synthetic-query-api:v2` for IN and `synthetic-out-runner:v2` for OUT) plus official third-party infrastructure images (`postgres:17`, `rustfs/rustfs:1.0.7`, and optional `mongo:8`).
 
 ---
 
-## 2. System Architecture
+## 1. Architecture Overview
 
 ```text
-Synthetic Data Generator (generator/notebooks/generate.ipynb)
-        |
-        +-- PostgreSQL 17 (BHXH / Camera) + schema-initializer (database/init/)
-        |       +-- bhxh-query-api (:8005, internal)
-        |       +-- camera-query-api (:8002, internal)
-        |
-        +-- MinIO / S3 (Telecom / Vehicle) + storage-initializer + batch-uploader
-                +-- batch-api (:8006, internal)
-                       |
-                  node-gateway (127.0.0.1:8088 -> :8000, single external access point)
-                       |
-                  out-consumer (independent CLI)
-                       |
-             Local Files (out_data) / Optional OUT PostgreSQL 17 (database/out_init/)
+                           ┌───────────────────────────────────────────────┐
+                           │             IN SYSTEM (docker-compose.in.yml) │
+                           │                                               │
+  Generator V2             │  ┌─────────────────────┐  ┌────────────────┐ │
+  (10M rows/dataset) ──────┼─▶│ postgres:17         │  │ rustfs:1.0.7   │ │
+                           │  │ (/initdb.d/*.sql,sh)│  │ (S3 + Console) │ │
+                           │  └──────────┬──────────┘  └───────┬────────┘ │
+                           │             │ in_db_internal      │          │
+                           │    ┌────────┴────────┐            │          │
+                           │    ▼                 ▼            ▼          │
+                           │  bhxh-api       camera-api   (opt) batch-api │
+                           │  [synthetic-query-api:v2 — single IN image]  │
+                           └────┬─────────────────┬────────────┬──────────┘
+                                │ HTTP + Bearer   │            │ S3 / HTTP
+                                ▼                 ▼            ▼
+                           ┌───────────────────────────────────────────────┐
+                           │            OUT SYSTEM (docker-compose.out.yml)│
+                           │                                               │
+                           │  out-runner [synthetic-out-runner:v2]         │
+                           │  (idle container; jobs via `docker exec`)     │
+                           │   • query / benchmark / k6 / batch / s3       │
+                           │   • offline HTML + SVG reports (/data/reports)│
+                           │                      │ (optional --profile    │
+                           │                      ▼  mongo, save-data=true)│
+                           │                   mongo:8                     │
+                           └───────────────────────────────────────────────┘
 ```
 
-### Official Components
+### Design Guarantees
 
-- **Source System (`docker-compose.gateway.yml`):** `postgres`, `schema-initializer`, `bhxh-query-api`, `camera-query-api`, `object-storage` (MinIO), `storage-initializer`, `batch-api`, `node-gateway`, and operator CLI `batch-uploader` (`--profile tools`). Uses 5 isolated Docker networks (`gateway_edge` + 4 `internal: true` networks); only `node-gateway` publishes a host port.
-- **OUT System (`docker-compose.out.yml`, optional `docker-compose.out.edge.yml`):** Independent `out-consumer` CLI (`--profile cli`) and optional `out-postgres` + `out-schema-initializer` (`--profile persistence`). Connects exclusively to `node-gateway` using only the external Bearer token.
-
----
-
-## 3. Prerequisites
-
-- **Docker Engine / Docker Desktop** with **Docker Compose v2**.
-- **Python 3.11+** (tested on Python 3.13) with Jupyter for running the generator and Camera CSV loader notebooks:
-  ```bash
-  python -m venv .venv
-  pip install pandas numpy "psycopg[binary]" python-dotenv jupyter
-  ```
-- **PostgreSQL `psql` client** (or `docker exec` into `postgres`) for manual BHXH CSV `COPY` loading.
+- **Strictly two custom Docker images:**
+  1. `synthetic-query-api:v2` (`services/query_api/Dockerfile`) — generic config-driven FastAPI Query API (also supports `SERVICE_MODE=batch` for optional HTTP batch delivery without adding a 3rd image).
+  2. `synthetic-out-runner:v2` (`services/out_runner/Dockerfile`) — generic CLI job execution engine with bundled pinned Grafana `k6 v2.4.0`, optional MongoDB sink, and standalone offline HTML visualization.
+- **Official third-party images only:** `postgres:17`, `rustfs/rustfs:1.0.7`, `mongo:8` (optional).
+- **Zero hardcoded dataset schemas** in API code; every source table, filter parameter, output column, and sort order is declared in `config.json` and validated against `pg_catalog` at startup.
+- **Decoupled IN / OUT deployments:** neither stack depends on the other's internal network or credentials.
 
 ---
 
-## 4. Environment Configuration
+## 2. Repository Structure
 
-Copy `.env.example` to a local operator environment file (for example `.env.delivery.local` or `.env`) and replace **every `CHANGE_ME_*` placeholder** with strong unique secrets:
-
-```bash
-cp .env.example .env.delivery.local
+```text
+synthetic-cross-source-generator/
+├── configs/
+│   ├── bhxh.json                    # Generic Query API config for public.social_insurance (26 cols)
+│   └── camera.json                  # Generic Query API config for public.camera_observations (21 cols)
+├── database/
+│   ├── init/
+│   │   ├── 001_social_insurance.sql # Official postgres:17 initdb table & indexes
+│   │   ├── 002_camera_observations.sql
+│   │   └── 003_init_roles.sh        # Least-privilege read-only role bootstrap (ENV-driven)
+│   └── loaders/
+│       └── load_camera_observation.ipynb
+├── generator/
+│   ├── data/reference/              # Vietnamese reference catalogs (names, addresses, jobs, plates, roads)
+│   ├── notebooks/generate.ipynb     # Interactive notebook generator
+│   └── scripts/generate_scaled.py   # Memory-bounded streaming generator (10K -> 10M rows/dataset)
+├── services/
+│   ├── query_api/                   # Custom Image #1: synthetic-query-api:v2
+│   └── out_runner/                  # Custom Image #2: synthetic-out-runner:v2 (+ pinned k6 v2.4.0)
+├── tests/v2/                        # Automated V2 unit, negative & cross-source integrity tests
+├── docker-compose.in.yml            # IN stack (PostgreSQL, RustFS, bhxh-api, camera-api, optional batch)
+├── docker-compose.out.yml           # OUT stack (out-runner, optional --profile mongo)
+├── .env.in.example                  # IN environment template (placeholders only)
+├── .env.out.example                 # OUT environment template (placeholders only)
+└── README.md
 ```
 
-Key requirements:
-- **PostgreSQL reader passwords** (`BHXH_DB_READER_PASSWORD`, `CAMERA_DB_READER_PASSWORD`): minimum 12 characters.
-- **Bearer tokens** (`NODE_GATEWAY_BEARER_TOKEN`, `BHXH_API_BEARER_TOKEN`, `CAMERA_QUERY_V2_BEARER_TOKEN`, `BATCH_API_BEARER_TOKEN`): minimum 32 RFC 6750 ASCII characters, **distinct per service**.
-- **OUT token** (`OUT_GATEWAY_BEARER_TOKEN`): matches `NODE_GATEWAY_BEARER_TOKEN` only (never pass internal backend, source DB, or S3 credentials to OUT).
-- **Never commit** `.env`, `.env.delivery.local`, or real secrets to Git.
-
 ---
 
-## 5. Data Generation
+## 3. Environment Configuration
 
-1. Open `generator/notebooks/generate.ipynb` in Jupyter or VS Code.
-2. Review/adjust `USER_CONFIG` in **Cell 01** (default: `50_000` persons, `50_000` vehicles, `50_000` camera observations, `seed=42`).
-3. Run **Cells 01 → 20** sequentially.
-4. Generated CSVs (UTF-8 with BOM) are written atomically to:
-   - `output/sources/`: `src_social_insurance.csv` (26 cols), `src_camera_observation.csv` (21 cols), `src_telecom_customers.csv` (32 cols), `src_vehicle_registrations.csv` (28 cols).
-   - `output/ground_truth/`: 8 ground-truth CSVs (keep strictly off operational systems).
+Copy the templates and replace all `CHANGE_ME_*` placeholders before starting containers. Never commit `.env.in` or `.env.out`.
 
----
-
-## 6. Source System Deployment
-
-Validate configuration and start the Source System stack:
-
-```bash
-docker compose --env-file .env.delivery.local -p synthetic-delivery -f docker-compose.gateway.yml config --quiet
-docker compose --env-file .env.delivery.local -p synthetic-delivery -f docker-compose.gateway.yml up -d --build
-docker compose --env-file .env.delivery.local -p synthetic-delivery -f docker-compose.gateway.yml ps -a
+```powershell
+Copy-Item .env.in.example .env.in
+Copy-Item .env.out.example .env.out
 ```
 
-Startup automatically executes:
-- `schema-initializer`: applies `database/init/001_social_insurance.sql` and `database/init/002_camera_observations.sql`, validates columns and all 8 indexes, and configures least-privilege `bhxh_query_ro` / `camera_query_ro` roles.
-- `storage-initializer`: creates private `telecom-batches` and `vehicle-batches` buckets on MinIO and configures scoped uploader/reader IAM accounts.
+Key environment variables:
 
-Automatic CSV import is disabled by design; load data manually in Steps 7 and 8.
+- **IN (`.env.in`):** `POSTGRES_DB`, `POSTGRES_USER`, `POSTGRES_PASSWORD`, `BHXH_DB_READER_USER`, `BHXH_DB_READER_PASSWORD`, `CAMERA_DB_READER_USER`, `CAMERA_DB_READER_PASSWORD`, `BHXH_AUTH_TOKENS` (JSON array), `CAMERA_AUTH_TOKENS` (JSON array), `RUSTFS_ACCESS_KEY`, `RUSTFS_SECRET_KEY`.
+- **OUT (`.env.out`):** `BHXH_API_TOKEN`, `CAMERA_API_TOKEN`, `BATCH_API_TOKEN`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`, `MONGO_INITDB_ROOT_USERNAME`, `MONGO_INITDB_ROOT_PASSWORD`, `MONGO_URI`.
 
 ---
 
-## 7. PostgreSQL Data Loading
+## 4. Starting the IN System (`docker-compose.in.yml`)
 
-### BHXH (`output/sources/src_social_insurance.csv`)
-Load via explicit-column client-side `COPY FROM STDIN`:
+Build `synthetic-query-api:v2` once and start PostgreSQL, RustFS, BHXH API, and Camera API:
 
-```bash
-docker exec -i synthetic-delivery-postgres-1 psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB" -c \
-  "\copy public.social_insurance (insurance_start_date, medical_facility_code, initial_care_facility, insurance_agency_name, full_name, date_of_birth, gender, insurance_number, health_insurance_number, ethnicity, residence_commune, residence_province, residence_commune_old, residence_district_old, residence_province_old, residence_commune_new, residence_province_new, residence_address_old, residence_address_new, identity_document_number, identity_document_type, nationality, insurance_salary, occupation, employer_name, employer_tax_token) FROM STDIN WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')" \
-  < output/sources/src_social_insurance.csv
+```powershell
+docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml up -d --build
 ```
 
-### Camera AI (`output/sources/src_camera_observation.csv`)
-Run `database/loaders/load_camera_observation.ipynb` or `psql \copy` inside a transaction with `SET LOCAL DateStyle TO 'ISO, DMY'; SET LOCAL TIME ZONE 'Asia/Ho_Chi_Minh';`:
+Optional HTTP batch APIs (reusing the same `synthetic-query-api:v2` image):
 
-```bash
+```powershell
+docker compose -p synthetic-v2-in --env-file .env.in -f docker-compose.in.yml --profile batch up -d
+```
+
+Verify health:
+
+```powershell
+Invoke-RestMethod http://127.0.0.1:8001/health
+Invoke-RestMethod http://127.0.0.1:8002/health
+```
+
+- **PostgreSQL** runs on isolated internal network `in_db_internal` (not exposed publicly). Official `/docker-entrypoint-initdb.d/` scripts create both tables, indexes, and least-privilege read-only roles automatically on fresh volumes.
+- **RustFS** (`rustfs/rustfs:1.0.7`) listens on `127.0.0.1:9000` (S3 API) and `127.0.0.1:9001` (Web Console).
+
+---
+
+## 5. Starting the OUT System (`docker-compose.out.yml`)
+
+### Without MongoDB (default — pure retrieval / benchmark / local files)
+
+```powershell
+docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml up -d --build
+```
+
+### With optional MongoDB sink (`--profile mongo`)
+
+```powershell
+docker compose -p synthetic-v2-out --env-file .env.out -f docker-compose.out.yml --profile mongo up -d --build
+```
+
+`out-runner` stays running cleanly (`sleep infinity`) and accepts runtime jobs via `docker exec`.
+
+---
+
+## 6. Generic Query API `config.json` Guide
+
+Every API instance serves a single PostgreSQL table configured by a read-only mounted JSON file (`CONFIG_PATH=/config/config.json`). On startup, the API introspects `pg_catalog` and fails closed if any table, column, type, or `SELECT` privilege is invalid.
+
+Example — adding a brand-new table `public.products` with **zero code changes and zero image rebuild**:
+
+```json
 {
-  printf "BEGIN;\nSET LOCAL DateStyle TO 'ISO, DMY';\nSET LOCAL TIME ZONE 'Asia/Ho_Chi_Minh';\n"
-  printf "\\copy public.camera_observations (observation_id, camera_id, location_code, camera_name, road_name, province_name, latitude, longitude, observed_at, detected_plate_number, detected_plate_color, detected_vehicle_type, confidence_score, speed_kph, lane_number, image_snapshot_path, observation_direction, camera_location_address, camera_managing_agency, source_updated_at, plate_crop_image_path) FROM STDIN WITH (FORMAT csv, HEADER true, ENCODING 'UTF8')\n"
-  cat output/sources/src_camera_observation.csv
-  printf "\n\\.\nCOMMIT;\n"
-} | docker exec -i synthetic-delivery-postgres-1 psql -v ON_ERROR_STOP=1 -U "$POSTGRES_USER" -d "$POSTGRES_DB"
+  "config_version": 1,
+  "source_name": "products",
+  "endpoint": "/api/v1/products",
+  "database": { "schema": "public", "table": "products" },
+  "input_parameters": [
+    { "name": "category", "column": "category", "type": "string", "operator": "eq" },
+    { "name": "min_price", "column": "price", "type": "decimal", "operator": "gte" }
+  ],
+  "output_fields": ["product_id", { "column": "product_name", "alias": "name" }, "price"],
+  "pagination": { "enabled": true, "default_page_size": 50, "max_page_size": 100, "supports_cursor": true },
+  "validation": { "require_at_least_one_filter": true, "reject_unknown_parameters": true, "reject_duplicate_parameters": true },
+  "order_by": [{ "column": "product_id", "direction": "asc" }]
+}
+```
+
+Supported parameter types: `string`, `integer`, `decimal`, `boolean`, `date`, `timestamp` (with optional `accept_date_only`, `date_only_timezone`, `date_only_upper_exclusive`, `range_start_param`). Supported operators: `eq`, `gte`, `lte`, `gt`, `lt`, `in`. Both classic `page`/`page_size` and high-scale keyset `cursor`/`page_size` pagination are supported.
+
+---
+
+## 7. Manual Data Loading (PostgreSQL & RustFS)
+
+### Load CSV / CSV.GZ into PostgreSQL (example using `docker exec`)
+
+```powershell
+# Uncompressed CSV example:
+Get-Content -Raw -Encoding Byte output\sources\src_social_insurance.csv | `
+  docker exec -i synthetic-v2-in-postgres-1 psql -U postgres_admin -d synthetic_db -c `
+  "COPY public.social_insurance FROM STDIN WITH (FORMAT csv, HEADER true)"
+```
+
+### Initialize RustFS Bucket & Upload Telecom / Vehicle Batches via `out-runner`
+
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner s3 `
+  --action init-bucket --endpoint-url http://host.docker.internal:9000 --bucket synthetic-batches
+
+docker exec synthetic-v2-out-out-runner-1 out-runner s3 `
+  --action upload --endpoint-url http://host.docker.internal:9000 `
+  --bucket synthetic-batches --key batches/telecom/v2/src_telecom_customers.csv.gz `
+  --file /data/downloads/src_telecom_customers.csv.gz
 ```
 
 ---
 
-## 8. S3 Batch Publishing
+## 8. Running OUT Jobs via `docker exec`
 
-Publish Telecom and Vehicle source CSVs as immutable SHA-256-verified batches to MinIO using the operator CLI:
+Tokens are always referenced by environment variable name (`--token-env`), never passed as literal CLI arguments.
 
-```bash
-docker compose --env-file .env.delivery.local -p synthetic-delivery -f docker-compose.gateway.yml \
-  --profile tools run --rm batch-uploader upload --dataset telecom
+### Query Job (benchmark / no persistence: `--save-data false`)
 
-docker compose --env-file .env.delivery.local -p synthetic-delivery -f docker-compose.gateway.yml \
-  --profile tools run --rm batch-uploader upload --dataset vehicle
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner query `
+  --url http://host.docker.internal:8001/api/v1/bhxh `
+  --source-name bhxh `
+  --token-env BHXH_API_TOKEN `
+  --param from_date=2020-01-01 `
+  --param to_date=2026-10-26 `
+  --pagination cursor `
+  --page-size 100 `
+  --max-pages 50 `
+  --target-rps 20 `
+  --save-data false
+```
+
+### Query Job with Optional MongoDB Persistence (`--save-data true --sink mongo`)
+
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner query `
+  --url http://host.docker.internal:8001/api/v1/bhxh `
+  --source-name bhxh `
+  --token-env BHXH_API_TOKEN `
+  --param from_date=2025-01-01 `
+  --pagination cursor --page-size 100 --max-pages 20 `
+  --save-data true --sink mongo --mongo-collection bhxh_records --mongo-mode record
+```
+
+### Direct S3/RustFS Streaming Download (with SHA-256 verification)
+
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner s3 `
+  --action download --endpoint-url http://host.docker.internal:9000 `
+  --bucket synthetic-batches --key batches/telecom/v2/src_telecom_customers.csv.gz `
+  --save-data true --file /data/downloads/src_telecom_customers.csv.gz
 ```
 
 ---
 
-## 9. API Access
+## 9. Performance Testing (`benchmark` and Bundled `k6`)
 
-All external access goes exclusively through **NODE Gateway** (`http://127.0.0.1:8088` locally; terminate TLS at an external reverse proxy/load balancer for remote deployments):
+### Python Multi-Worker Target-RPS Benchmark
 
-| Method & Route | Auth | Purpose |
-|---|---|---|
-| `GET /live` | None | Gateway liveness check |
-| `GET /health` | None | Aggregated readiness (`bhxh`, `camera`, `batch`) |
-| `GET /api/v1/bhxh` | Bearer | Paginated BHXH query (`from_date`, `to_date`, `province`, `page`, `page_size`) |
-| `GET /api/v1/camera/observations` | Bearer | Paginated Camera query (`camera_id`, `road_name`, `observed_at_from`, `observed_at_to`, `page`, `page_size`) |
-| `GET /api/v1/batches/{dataset}` | Bearer | List published batches (`telecom` \| `vehicle`) |
-| `GET /api/v1/batches/{dataset}/{batch_id}` | Bearer | Batch manifest metadata & SHA-256 |
-| `GET /api/v1/batches/{dataset}/{batch_id}/download` | Bearer | Streaming CSV download with `X-Content-SHA256` |
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner benchmark `
+  --url http://host.docker.internal:8002/api/v1/camera/observations `
+  --source-name camera `
+  --token-env CAMERA_API_TOKEN `
+  --param observed_at_from=2026-10-20 `
+  --param observed_at_to=2026-10-26 `
+  --workers 8 --duration 30 --target-rps 50 --save-data false
+```
 
-Example requests:
+### Bundled Grafana k6 (`v2.4.0`, SHA-256 verified at image build)
 
-```bash
-curl -sf http://127.0.0.1:8088/health
-
-curl -sf -H "Authorization: Bearer $NODE_GATEWAY_BEARER_TOKEN" \
-  "http://127.0.0.1:8088/api/v1/bhxh?from_date=2026-01-01&to_date=2026-09-30&page=1&page_size=100"
-
-curl -sf -H "Authorization: Bearer $NODE_GATEWAY_BEARER_TOKEN" \
-  "http://127.0.0.1:8088/api/v1/camera/observations?observed_at_from=2026-10-20&observed_at_to=2026-10-26&page=1&page_size=100"
-
-curl -sf -H "Authorization: Bearer $NODE_GATEWAY_BEARER_TOKEN" \
-  "http://127.0.0.1:8088/api/v1/batches/telecom"
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner k6 `
+  --url http://host.docker.internal:8001/api/v1/bhxh `
+  --token-env BHXH_API_TOKEN `
+  --param from_date=2020-01-01 --param page_size=100 `
+  --vus 10 --duration 30s --target-rps 40
 ```
 
 ---
 
-## 10. OUT Consumer Usage
+## 10. Viewing Performance Reports (Offline HTML)
 
-### File-Only Mode (Default — No OUT Database Required)
-For same-host Docker execution through `gateway_edge` (for remote hosts, omit `-f docker-compose.out.edge.yml` and set `OUT_GATEWAY_URL=https://<gateway-host>`):
+Every job writes artifacts to `./out_reports/<job_id>/`:
 
-```bash
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml -f docker-compose.out.edge.yml \
-  --profile cli run --rm out-consumer health
+- `job_config.json` (sanitized — zero tokens or passwords)
+- `summary.json` (latency min/avg/P50/P95/P99/max, RPS, error rate, records/s, MB/s)
+- `metrics.csv` (1-second time-series)
+- `errors.jsonl` (error event log)
+- `report.html` — **standalone offline HTML with inline SVG charts** (open directly in any browser with zero internet/CDN required).
 
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml -f docker-compose.out.edge.yml \
-  --profile cli run --rm out-consumer query bhxh --from-date 2010-01-01 --to-date 2026-12-31 --page-size 100
+To regenerate HTML from an existing report directory:
 
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml -f docker-compose.out.edge.yml \
-  --profile cli run --rm out-consumer query camera --observed-at-from 2026-10-19T00:00:00Z --observed-at-to 2026-10-27T00:00:00Z --page-size 100
-
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml -f docker-compose.out.edge.yml \
-  --profile cli run --rm out-consumer batches download --dataset telecom --all
-
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml -f docker-compose.out.edge.yml \
-  --profile cli run --rm out-consumer batches download --dataset vehicle --all
+```powershell
+docker exec synthetic-v2-out-out-runner-1 out-runner report --dir /data/reports/<job_id>
 ```
 
-### Optional Independent OUT PostgreSQL Persistence
-Start `out-postgres` and `out-schema-initializer` (applies `database/out_init/001..005.sql`), then persist downloaded artifacts:
+---
 
-```bash
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml --profile persistence up -d
+## 11. Generating Large Datasets (Up to 10M Rows/Dataset)
 
-docker compose --env-file .env.delivery.local -p synthetic-out \
-  -f docker-compose.out.yml --profile cli --profile persistence run --rm \
-  -e OUT_PERSISTENCE_ENABLED=true out-consumer persist --dataset telecom --batch-id <batch_uuid>
+Use the memory-bounded streaming generator `generator/scripts/generate_scaled.py`:
+
+```powershell
+# 100K rows per dataset (400K total) smoke/small-scale run with validation:
+.\.venv\Scripts\python.exe -B generator\scripts\generate_scaled.py `
+  --target-rows 100000 --format gz --validate --output-dir output\v2_100k
+
+# Full 10M rows per dataset (40M rows total, ~4.3 GB compressed .csv.gz + SHA-256 manifest):
+.\.venv\Scripts\python.exe -B generator\scripts\generate_scaled.py `
+  --target-rows 10000000 --format gz --compresslevel 3 --output-dir D:\synthetic_v2_40m
+```
+
+Key scalability properties:
+- Exact target row counts (`TARGET_ROWS` per dataset).
+- O(1)-memory bijective permutations for globally unique CCCD, BHXH numbers, MSISDNs, and license plates (zero in-memory 10M hash sets).
+- Streaming GZIP compression + on-the-fly SHA-256 + `dataset_manifest.json`.
+- Zero Ground Truth columns leaked into `src_*.csv.gz`.
+
+---
+
+## 12. Security & Hardening Notes
+
+- **Static Bearer Tokens:** configured as JSON arrays via `AUTH_TOKENS`; checked in constant time across all configured tokens; duplicate `Authorization` headers rejected; tokens never logged.
+- **SQL Injection Protection:** every SQL identifier (schema, table, column) is validated by strict allowlist regex + `pg_catalog` introspection and wrapped in `psycopg.sql.Identifier`; all filter/cursor/pagination values use parameterized binds.
+- **Least Privilege:** API containers run as non-root `appuser` and use read-only PostgreSQL roles inside `REPEATABLE READ, READ ONLY` transactions.
+- **Network Isolation:** PostgreSQL (`in_db_internal`) and optional MongoDB (`out_mongo_internal`) are on `internal: true` Docker networks with no public host ports.
+- **RustFS:** private buckets by default; authenticated S3v4 path-style requests required.
+
+---
+
+## 13. Troubleshooting
+
+- **API exits on startup with `SchemaValidationError`:** verify the table exists in PostgreSQL, column names and types match `config.json`, and the configured read-only DB user has `SELECT` permission.
+- **`401 UNAUTHORIZED`:** check that the OUT `--token-env` value matches one element inside the IN `AUTH_TOKENS` JSON array and has length ≥ 16 ASCII characters.
+- **MongoDB connection failure:** confirm OUT stack was started with `--profile mongo` and `MONGO_URI` points to `out-mongo:27017` with `?authSource=admin`.
+- **Running V2 automated unit tests locally:**
+
+```powershell
+.\.venv\Scripts\python.exe -B -m pytest -v tests/v2/test_query_api_v2.py
+.\.venv\Scripts\python.exe -B -m pytest -v tests/v2/test_out_runner_v2.py
+.\.venv\Scripts\python.exe -B -m pytest -v tests/v2/test_generator_scaled_v2.py
 ```
