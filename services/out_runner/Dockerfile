@@ -14,7 +14,7 @@ WORKDIR /app
 
 # Install pinned Grafana k6 with mandatory SHA-256 verification
 RUN set -eux; \
-    apt-get update && apt-get install -y --no-install-recommends ca-certificates curl tar; \
+    apt-get update && apt-get upgrade -y --no-install-recommends && apt-get install -y --no-install-recommends ca-certificates curl tar; \
     if [ "${TARGETARCH}" = "amd64" ]; then \
         K6_ARCH="linux-amd64"; \
         K6_EXPECTED_SHA="${K6_SHA256_AMD64}"; \
@@ -36,7 +36,8 @@ RUN set -eux; \
     k6 version
 
 COPY requirements.txt /app/requirements.txt
-RUN pip install --no-cache-dir -r /app/requirements.txt
+RUN pip install --no-cache-dir -r /app/requirements.txt \
+    && (pip uninstall -y pip setuptools wheel || true)
 
 COPY app /app/app
 COPY performance /app/performance
