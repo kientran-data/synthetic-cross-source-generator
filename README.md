@@ -2,7 +2,7 @@
 
 ## 1. Project Overview
 
-Synthetic cross-source data delivery and benchmarking platform built around **strictly two custom Docker images** (`synthetic-query-api:v2` for IN and `synthetic-out-runner:v2` for OUT) plus official third-party infrastructure images (`postgres:17`, `rustfs/rustfs:1.0.7`, and optional `mongo:8`).
+Synthetic cross-source data delivery and benchmarking platform built around **strictly two custom Docker images** (`synthetic-query-api:v2` for IN and `synthetic-out-runner:v2` for OUT) plus official third-party infrastructure images (`postgres:17`, `rustfs/rustfs:1.0.7`, and optional `mongo:9.0.9`).
 
 The original synthetic data generator ([generator/notebooks/generate.ipynb](generator/notebooks/generate.ipynb)) and reference datasets ([generator/data/](generator/data/)) are preserved unchanged.
 
@@ -20,7 +20,7 @@ The original synthetic data generator ([generator/notebooks/generate.ipynb](gene
   │   ▼            ▼                       │ Bearer  │  • offline HTML + SVG reports        │
   │ bhxh-api    camera-api                 │         │              │                       │
   │ [synthetic-query-api:v2 — single image]│         │              ▼ (--profile mongo)     │
-  │                                        │  S3v4   │          mongo:8                     │
+  │                                        │  S3v4   │          mongo:9.0.9                 │
   │ rustfs:1.0.7 (+ opt. --profile batch)  │ ──────▶ │    (out_mongo_internal only)         │
   └────────────────────────────────────────┘  or HTTP└──────────────────────────────────────┘
 ```
@@ -28,7 +28,7 @@ The original synthetic data generator ([generator/notebooks/generate.ipynb](gene
 ### Connectivity (Local vs Two-Host Deployment)
 
 - **Single-host local deployment:** OUT reaches IN APIs/RustFS via `http://host.docker.internal:<port>` (configured via `extra_hosts` in `docker-compose.out.yml`).
-- **Two-host remote deployment:** Place a TLS reverse proxy (HTTPS/443) in front of the IN API/S3 endpoints on Host A, keep `postgres:17` (`in_db_internal`) and `mongo:8` (`out_mongo_internal`) strictly private, and pass the remote `https://<in-host>/...` URLs to `out-runner` on Host B.
+- **Two-host remote deployment:** Place a TLS reverse proxy (HTTPS/443) in front of the IN API/S3 endpoints on Host A, keep `postgres:17` (`in_db_internal`) and `mongo:9.0.9` (`out_mongo_internal`) strictly private, and pass the remote `https://<in-host>/...` URLs to `out-runner` on Host B.
 - **Batch retrieval options:** Both **Direct S3 (`out-runner s3`)** with dedicated read-only RustFS IAM credentials and **HTTP Batch Mode (`--profile batch`, `out-runner batch`)** are supported inside the two-image architecture without adding a third custom image.
 
 ---
@@ -68,7 +68,7 @@ Platform: `linux/amd64` (pull-ready; no local source build required).
 | **IN — Generic Query / Batch API** | `kientn2003/api-host:v2` | `sha256:ed4e8e3be9e4f017a98c8544d8a789170005dbf4aa666018f1d0b48774a29a5b` |
 | **OUT — Generic OUT Runner (+ k6 v2.4.0)** | `kientn2003/api-client:v2` | `sha256:5757249d665ed1181825d3509147119762c8d30723ce495a783e4fc8c7422a93` |
 
-Third-party infrastructure images: `postgres:17`, `rustfs/rustfs:1.0.7`, optional `mongo:8`.
+Third-party infrastructure images: `postgres:17`, `rustfs/rustfs:1.0.7`, optional `mongo:9.0.9`.
 
 ```powershell
 # Pull published custom images directly from Docker Hub

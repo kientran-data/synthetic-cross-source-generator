@@ -24,7 +24,7 @@ services:
   # Optional MongoDB sink — enabled ONLY with: docker compose -f docker-compose.out.yml --profile mongo up -d
   out-mongo:
     profiles: ["mongo"]
-    image: mongo:8
+    image: mongo:9.0.9
     restart: unless-stopped
     environment:
       MONGO_INITDB_ROOT_USERNAME: ${MONGO_INITDB_ROOT_USERNAME:?Set MONGO_INITDB_ROOT_USERNAME in .env.out}
