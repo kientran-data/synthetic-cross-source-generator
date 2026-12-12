@@ -6,6 +6,8 @@ Synthetic cross-source data delivery and benchmarking platform built around **st
 
 The original synthetic data generator ([generator/notebooks/generate.ipynb](generator/notebooks/generate.ipynb)) and reference datasets ([generator/data/](generator/data/)) are preserved unchanged.
 
+- **API & CLI Reference Documentation:** [docs/README.md](docs/README.md) ([IN APIs](docs/in/README.md) | [OUT Commands](docs/out/README.md))
+
 ---
 
 ## 2. IN / OUT Architecture
